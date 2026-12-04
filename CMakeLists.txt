@@ -48,6 +48,8 @@ target_link_libraries(diagnostics_core PUBLIC diagnostics_compile_options)
 add_library(diagnostics_cli STATIC src/cli/arguments.cpp)
 target_link_libraries(diagnostics_cli PUBLIC diagnostics_core)
 
+add_library(diagnostics_reporting STATIC src/reporting/report_formatter.cpp)
+target_link_libraries(diagnostics_reporting PUBLIC diagnostics_core)
 # ---------------------------------------------------------------------------
 # Executable
 # ---------------------------------------------------------------------------
@@ -77,8 +79,13 @@ if(DIAGNOSTICS_BUILD_TESTS)
         tests/unit/test_log_parser.cpp
         tests/unit/test_log_analyzer.cpp
         tests/unit/test_arguments.cpp
+        tests/unit/test_report_formatter.cpp
+  )
+    target_link_libraries(unit_tests PRIVATE
+        diagnostics_cli
+        diagnostics_reporting
+        GTest::gtest_main
     )
-        target_link_libraries(unit_tests PRIVATE diagnostics_cli GTest::gtest_main)
     include(GoogleTest)
     gtest_discover_tests(unit_tests)
 endif()
