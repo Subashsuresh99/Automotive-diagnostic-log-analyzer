@@ -72,6 +72,7 @@ if(DIAGNOSTICS_BUILD_TESTS)
     add_executable(unit_tests
         tests/unit/test_log_entry.cpp
         tests/unit/test_log_parser.cpp
+        tests/unit/test_log_analyzer.cpp
     )
     target_link_libraries(unit_tests PRIVATE diagnostics_core GTest::gtest_main)
     include(GoogleTest)
