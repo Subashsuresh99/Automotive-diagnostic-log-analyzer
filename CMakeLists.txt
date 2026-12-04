@@ -19,6 +19,7 @@ if(NOT CMAKE_BUILD_TYPE AND NOT CMAKE_CONFIGURATION_TYPES)
     set(CMAKE_BUILD_TYPE Debug CACHE STRING "Build type" FORCE)
 endif()
 
+option(DIAGNOSTICS_BUILD_TESTS "Build unit and component tests" ON)
 option(DIAGNOSTICS_WARNINGS_AS_ERRORS "Treat compiler warnings as errors" OFF)
 option(DIAGNOSTICS_ENABLE_SANITIZERS "Build with AddressSanitizer and UBSan" OFF)
 
@@ -48,3 +49,30 @@ target_link_libraries(diagnostics_core PUBLIC diagnostics_compile_options)
 # ---------------------------------------------------------------------------
 add_executable(diagnostic_analyzer src/main.cpp)
 target_link_libraries(diagnostic_analyzer PRIVATE diagnostics_core)
+
+# ---------------------------------------------------------------------------
+# Tests
+# ---------------------------------------------------------------------------
+if(DIAGNOSTICS_BUILD_TESTS)
+    enable_testing()
+
+    # GoogleTest is downloaded at configure time, pinned to a release for reproducible builds.
+    include(FetchContent)
+    if(POLICY CMP0135)
+        cmake_policy(SET CMP0135 NEW)
+    endif()
+    FetchContent_Declare(
+        googletest
+        URL https://github.com/google/googletest/archive/refs/tags/v1.15.2.tar.gz
+    )
+    set(INSTALL_GTEST OFF CACHE BOOL "" FORCE)
+    FetchContent_MakeAvailable(googletest)
+
+    add_executable(unit_tests
+        tests/unit/test_log_entry.cpp
+        tests/unit/test_log_parser.cpp
+    )
+    target_link_libraries(unit_tests PRIVATE diagnostics_core GTest::gtest_main)
+    include(GoogleTest)
+    gtest_discover_tests(unit_tests)
+endif()
