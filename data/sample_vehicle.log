@@ -1,0 +1,17 @@
+2026-12-04T08:00:00 INFO ECU Ignition on
+2026-12-04T08:00:01 INFO BCM Doors locked
+2026-12-04T08:00:02 INFO ECU Engine started
+2026-12-04T08:00:05 WARN BMS Battery voltage low: 11.6 V
+2026-12-04T08:01:10 ERROR ECU P0133 O2 Sensor Circuit Slow Response (Bank 1 Sensor 1)
+2026-12-04T08:02:00 INFO TCU Gear changed to D
+2026-12-04T08:03:41 WARN ABS Wheel speed signal noisy
+2026-12-04T08:04:12 ERROR ABS C0035 Left Front Wheel Speed Sensor Circuit
+2026-12-04T08:05:00 ERROR ECU P0133 O2 Sensor Circuit Slow Response (Bank 1 Sensor 1)
+2026-12-04T08:06:30 INFO HVAC Cabin temperature set to 21 C
+2026-12-04T08:07:15 ERROR ABS C0035 Left Front Wheel Speed Sensor Circuit
+2026-12-04T08:08:02 WARN ECU P0128 Coolant Temperature Below Thermostat Regulating Temperature
+2026-12-04T08:09:45 ERROR ECU P0420 Catalyst System Efficiency Below Threshold (Bank 1)
+2026-12-04T08:10:30 ERROR ECU P0133 O2 Sensor Circuit Slow Response (Bank 1 Sensor 1)
+2026-12-04T08:11:00 CRITICAL ECU P0300 Random/Multiple Cylinder Misfire Detected
+2026-12-04T08:12:00 INFO TCU Gear changed to P
+2026-12-04T08:12:05 INFO ECU Engine stopped

@@ -1,0 +1,10 @@
+2026-12-04T10:00:01 INFO ECU Engine started
+2026-12-04T10:00:02 WARN ABS Low voltage
+2026-12-04T10:00:03 ERROR ECU Sensor failure
+2026-12-04T10:00:04 ERROR ECU Sensor failure
+2026-12-04T10:00:05 INFO BCM Door closed
+2026-12-04T10:00:06 ERROR ABS Wheel speed sensor timeout
+2026-12-04T10:00:07 WARN ECU Coolant temperature high
+2026-12-04T10:00:08 ERROR ECU Sensor failure
+2026-12-04T10:00:09 ERROR ABS Wheel speed sensor timeout
+2026-12-04T10:00:10 INFO BCM Door opened

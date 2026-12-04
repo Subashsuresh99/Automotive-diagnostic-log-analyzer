@@ -54,7 +54,8 @@ target_link_libraries(diagnostics_reporting PUBLIC diagnostics_core)
 # Executable
 # ---------------------------------------------------------------------------
 add_executable(diagnostic_analyzer src/main.cpp)
-target_link_libraries(diagnostic_analyzer PRIVATE diagnostics_core)
+target_link_libraries(diagnostic_analyzer PRIVATE diagnostics_cli diagnostics_reporting)
+target_compile_definitions(diagnostic_analyzer PRIVATE DIAGNOSTICS_VERSION="${PROJECT_VERSION}")
 
 # ---------------------------------------------------------------------------
 # Tests

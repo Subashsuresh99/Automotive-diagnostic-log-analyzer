@@ -1,0 +1,7 @@
+2026-12-04T10:00:01 INFO ECU Engine started
+this line is not a log entry
+2026-12-04T10:00:03 FATAL ECU Sensor failure
+2026-13-04T10:00:04 ERROR ECU Sensor failure
+2026-12-04T10:00:05 ERROR ECU
+
+2026-12-04T10:00:07 ERROR ECU Sensor failure
