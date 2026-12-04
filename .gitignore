@@ -39,4 +39,5 @@ Thumbs.db
 # Test coverage
 *.gcda
 *.gcno
-coverage/
+coverage//data/raw/
+/data/raw/

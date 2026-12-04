@@ -1,0 +1,2390 @@
+2017-07-08T17:56:11 ERROR car6 DTC P0133
+2017-07-08T18:00:37 ERROR car6 DTC P0133
+2017-07-08T18:06:22 ERROR car6 DTC P0133
+2017-07-08T19:11:49 ERROR car6 DTC P0133
+2017-07-08T19:15:49 ERROR car6 DTC P0133
+2017-07-08T19:19:49 ERROR car6 DTC P0133
+2017-07-08T19:23:55 ERROR car6 DTC P0133
+2017-07-08T19:27:56 ERROR car6 DTC P0133
+2017-07-08T19:31:56 ERROR car6 DTC P0133
+2017-07-08T19:35:56 ERROR car6 DTC P0133
+2017-07-08T19:39:57 ERROR car6 DTC P0133
+2017-07-08T19:44:17 ERROR car6 DTC P0133
+2017-07-08T22:58:36 ERROR car6 DTC P0133
+2017-07-08T23:02:36 ERROR car6 DTC P0133
+2017-07-08T23:06:37 ERROR car6 DTC P0133
+2017-07-08T23:10:37 ERROR car6 DTC P0133
+2017-07-08T23:14:37 ERROR car6 DTC P0133
+2017-07-08T23:18:37 ERROR car6 DTC P0133
+2017-07-08T23:22:38 ERROR car6 DTC P0133
+2017-07-08T23:26:38 ERROR car6 DTC P0133
+2017-07-08T23:30:38 ERROR car6 DTC P0133
+2017-07-11T11:26:10 ERROR car6 DTC P0133
+2017-07-12T02:15:54 ERROR car6 DTC P0133
+2017-07-12T02:19:54 ERROR car6 DTC P0133
+2017-07-12T02:23:54 ERROR car6 DTC P0133
+2017-07-12T03:12:58 INFO car11 OBD snapshot speed=51 km/h rpm=2178 coolant=86 C
+2017-07-12T03:15:20 INFO car11 OBD snapshot speed=50 km/h rpm=1763 coolant=88 C
+2017-07-12T03:18:20 INFO car11 OBD snapshot speed=44 km/h rpm=1728 coolant=87 C
+2017-07-12T03:22:24 INFO car11 OBD snapshot speed=65 km/h rpm=1958 coolant=88 C
+2017-07-12T03:25:54 INFO car11 OBD snapshot speed=55 km/h rpm=1631 coolant=86 C
+2017-07-12T03:30:19 INFO car11 OBD snapshot speed=66 km/h rpm=1810 coolant=86 C
+2017-07-12T04:02:10 ERROR car6 DTC P0133
+2017-07-12T04:05:10 ERROR car6 DTC P0133
+2017-07-12T04:08:10 ERROR car6 DTC P0133
+2017-07-12T04:11:10 ERROR car6 DTC P0133
+2017-07-12T04:14:11 ERROR car6 DTC P0133
+2017-07-12T04:17:11 ERROR car6 DTC P0133
+2017-07-12T04:20:11 ERROR car6 DTC P0133
+2017-07-12T04:23:11 ERROR car6 DTC P0133
+2017-07-12T04:26:11 ERROR car6 DTC P0133
+2017-07-12T04:29:11 ERROR car6 DTC P0133
+2017-07-12T05:57:14 ERROR car6 DTC P0133
+2017-07-12T06:00:15 ERROR car6 DTC P0133
+2017-07-12T06:03:15 ERROR car6 DTC P0133
+2017-07-12T06:06:15 ERROR car6 DTC P0133
+2017-07-12T06:09:15 ERROR car6 DTC P0133
+2017-07-12T06:12:15 ERROR car6 DTC P0133
+2017-07-12T06:15:15 ERROR car6 DTC P0133
+2017-07-13T11:04:12 ERROR car6 DTC P0133
+2017-07-13T11:07:12 ERROR car6 DTC P0133
+2017-07-13T11:11:22 ERROR car6 DTC P0133
+2017-07-13T11:18:44 ERROR car6 DTC P0133
+2017-07-13T11:24:07 ERROR car6 DTC P0133
+2017-07-13T11:31:01 ERROR car6 DTC P0133
+2017-07-13T11:35:25 ERROR car6 DTC P0133
+2017-07-14T00:38:43 ERROR car6 DTC P0133
+2017-07-14T11:00:24 ERROR car6 DTC P0133
+2017-07-14T11:03:24 ERROR car6 DTC P0133
+2017-07-14T11:06:24 ERROR car6 DTC P0133
+2017-07-14T11:09:24 ERROR car6 DTC P0133
+2017-07-14T11:12:24 ERROR car6 DTC P0133
+2017-07-14T11:15:24 ERROR car6 DTC P0133
+2017-07-14T11:18:24 ERROR car6 DTC P0133
+2017-07-14T11:21:25 ERROR car6 DTC P0133
+2017-07-14T11:24:25 ERROR car6 DTC P0133
+2017-07-14T11:27:25 ERROR car6 DTC P0133
+2017-07-14T11:49:56 INFO car11 OBD snapshot speed=0 km/h rpm=847 coolant=70 C
+2017-07-14T11:53:35 INFO car11 OBD snapshot speed=0 km/h rpm=802 coolant=85 C
+2017-07-14T11:58:11 INFO car11 OBD snapshot speed=45 km/h rpm=1915 coolant=89 C
+2017-07-14T12:01:39 INFO car11 OBD snapshot speed=40 km/h rpm=1578 coolant=90 C
+2017-07-14T12:05:16 INFO car11 OBD snapshot speed=54 km/h rpm=2528 coolant=86 C
+2017-07-14T12:08:55 INFO car11 OBD snapshot speed=36 km/h rpm=1957 coolant=93 C
+2017-07-14T12:12:27 INFO car11 OBD snapshot speed=26 km/h rpm=1757 coolant=93 C
+2017-07-14T12:16:17 INFO car11 OBD snapshot speed=42 km/h rpm=1346 coolant=93 C
+2017-07-14T12:31:33 INFO car11 OBD snapshot speed=0 km/h rpm=833 coolant=91 C
+2017-07-14T12:35:41 INFO car11 OBD snapshot speed=39 km/h rpm=2185 coolant=85 C
+2017-07-14T12:39:37 INFO car11 OBD snapshot speed=36 km/h rpm=1146 coolant=87 C
+2017-07-14T12:43:18 INFO car11 OBD snapshot speed=33 km/h rpm=1967 coolant=88 C
+2017-07-14T12:47:37 INFO car11 OBD snapshot speed=21 km/h rpm=1030 coolant=88 C
+2017-07-14T12:51:08 INFO car11 OBD snapshot speed=86 km/h rpm=2183 coolant=88 C
+2017-07-14T12:55:02 INFO car11 OBD snapshot speed=103 km/h rpm=2589 coolant=88 C
+2017-07-14T12:58:55 INFO car11 OBD snapshot speed=47 km/h rpm=1426 coolant=86 C
+2017-07-14T13:02:40 INFO car11 OBD snapshot speed=66 km/h rpm=1703 coolant=88 C
+2017-07-14T13:06:25 INFO car11 OBD snapshot speed=72 km/h rpm=1815 coolant=86 C
+2017-07-14T13:09:55 INFO car11 OBD snapshot speed=86 km/h rpm=2226 coolant=87 C
+2017-07-14T13:12:57 INFO car11 OBD snapshot speed=93 km/h rpm=2328 coolant=86 C
+2017-07-14T13:17:08 INFO car11 OBD snapshot speed=99 km/h rpm=2553 coolant=87 C
+2017-07-14T13:20:52 INFO car11 OBD snapshot speed=119 km/h rpm=3081 coolant=88 C
+2017-07-14T13:25:07 INFO car11 OBD snapshot speed=93 km/h rpm=2107 coolant=87 C
+2017-07-14T13:28:47 INFO car11 OBD snapshot speed=96 km/h rpm=2356 coolant=88 C
+2017-07-14T13:32:48 INFO car11 OBD snapshot speed=95 km/h rpm=2484 coolant=87 C
+2017-07-14T13:36:28 INFO car11 OBD snapshot speed=105 km/h rpm=2674 coolant=88 C
+2017-07-14T13:40:08 INFO car11 OBD snapshot speed=30 km/h rpm=2110 coolant=86 C
+2017-07-14T13:43:50 INFO car11 OBD snapshot speed=89 km/h rpm=2291 coolant=88 C
+2017-07-14T13:47:48 INFO car11 OBD snapshot speed=76 km/h rpm=1969 coolant=88 C
+2017-07-14T13:51:34 INFO car11 OBD snapshot speed=20 km/h rpm=1675 coolant=88 C
+2017-07-14T17:36:22 INFO car11 OBD snapshot speed=22 km/h rpm=1467 coolant=75 C
+2017-07-14T17:41:05 INFO car11 OBD snapshot speed=61 km/h rpm=2449 coolant=86 C
+2017-07-14T17:44:58 INFO car11 OBD snapshot speed=49 km/h rpm=1289 coolant=87 C
+2017-07-14T17:48:33 INFO car11 OBD snapshot speed=95 km/h rpm=2380 coolant=86 C
+2017-07-14T17:51:38 INFO car11 OBD snapshot speed=65 km/h rpm=2031 coolant=86 C
+2017-07-14T18:01:24 INFO car11 OBD snapshot speed=5 km/h rpm=621 coolant=90 C
+2017-07-14T18:06:49 INFO car11 OBD snapshot speed=89 km/h rpm=2262 coolant=85 C
+2017-07-14T18:10:50 INFO car11 OBD snapshot speed=32 km/h rpm=1257 coolant=88 C
+2017-07-14T18:35:06 INFO car11 OBD snapshot speed=26 km/h rpm=1914 coolant=85 C
+2017-07-14T18:37:41 INFO car11 OBD snapshot speed=27 km/h rpm=1992 coolant=88 C
+2017-07-14T18:40:15 INFO car11 OBD snapshot speed=31 km/h rpm=1413 coolant=86 C
+2017-07-14T18:42:42 INFO car11 OBD snapshot speed=39 km/h rpm=1208 coolant=88 C
+2017-07-14T18:45:24 INFO car11 OBD snapshot speed=63 km/h rpm=2467 coolant=86 C
+2017-07-14T18:47:55 INFO car11 OBD snapshot speed=92 km/h rpm=2375 coolant=86 C
+2017-07-14T18:50:23 INFO car11 OBD snapshot speed=92 km/h rpm=2332 coolant=85 C
+2017-07-14T18:52:59 INFO car11 OBD snapshot speed=97 km/h rpm=2504 coolant=85 C
+2017-07-14T18:55:35 INFO car11 OBD snapshot speed=83 km/h rpm=2150 coolant=86 C
+2017-07-14T18:58:08 INFO car11 OBD snapshot speed=89 km/h rpm=2303 coolant=86 C
+2017-07-14T19:01:25 INFO car11 OBD snapshot speed=98 km/h rpm=2647 coolant=86 C
+2017-07-14T19:05:17 INFO car11 OBD snapshot speed=84 km/h rpm=2096 coolant=85 C
+2017-07-14T19:09:11 INFO car11 OBD snapshot speed=69 km/h rpm=1908 coolant=85 C
+2017-07-14T19:12:48 INFO car11 OBD snapshot speed=60 km/h rpm=1953 coolant=88 C
+2017-07-14T19:16:40 INFO car11 OBD snapshot speed=77 km/h rpm=1489 coolant=86 C
+2017-07-14T19:20:25 INFO car11 OBD snapshot speed=52 km/h rpm=1957 coolant=89 C
+2017-07-14T19:24:13 INFO car11 OBD snapshot speed=62 km/h rpm=1833 coolant=84 C
+2017-07-14T19:28:26 INFO car11 OBD snapshot speed=0 km/h rpm=733 coolant=86 C
+2017-07-14T19:31:42 INFO car11 OBD snapshot speed=53 km/h rpm=1748 coolant=91 C
+2017-07-14T19:35:38 INFO car11 OBD snapshot speed=0 km/h rpm=738 coolant=93 C
+2017-07-14T19:39:35 INFO car11 OBD snapshot speed=23 km/h rpm=2042 coolant=91 C
+2017-07-14T19:43:29 INFO car11 OBD snapshot speed=0 km/h rpm=612 coolant=90 C
+2017-07-14T19:46:57 INFO car11 OBD snapshot speed=30 km/h rpm=2482 coolant=94 C
+2017-07-14T19:50:51 INFO car11 OBD snapshot speed=37 km/h rpm=1862 coolant=90 C
+2017-07-14T19:54:29 INFO car11 OBD snapshot speed=0 km/h rpm=736 coolant=90 C
+2017-07-14T19:57:51 INFO car11 OBD snapshot speed=42 km/h rpm=2100 coolant=96 C
+2017-07-14T20:01:10 INFO car11 OBD snapshot speed=0 km/h rpm=842 coolant=90 C
+2017-07-14T20:05:14 INFO car11 OBD snapshot speed=0 km/h rpm=711 coolant=91 C
+2017-07-14T20:10:08 INFO car11 OBD snapshot speed=0 km/h rpm=817 coolant=93 C
+2017-07-14T20:13:48 INFO car11 OBD snapshot speed=25 km/h rpm=1036 coolant=93 C
+2017-07-14T20:17:30 INFO car11 OBD snapshot speed=21 km/h rpm=1032 coolant=91 C
+2017-07-14T20:21:12 INFO car11 OBD snapshot speed=0 km/h rpm=760 coolant=95 C
+2017-07-14T20:24:52 INFO car11 OBD snapshot speed=20 km/h rpm=1166 coolant=91 C
+2017-07-14T20:28:37 INFO car11 OBD snapshot speed=20 km/h rpm=1302 coolant=92 C
+2017-07-14T20:32:24 INFO car11 OBD snapshot speed=20 km/h rpm=1925 coolant=95 C
+2017-07-14T20:36:33 INFO car11 OBD snapshot speed=24 km/h rpm=2107 coolant=95 C
+2017-07-15T12:05:19 INFO car11 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-07-15T12:07:07 INFO car11 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-07-15T12:12:31 INFO car11 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-07-15T12:20:32 INFO car11 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-07-15T12:31:14 INFO car11 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-07-15T12:46:40 INFO car11 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-07-15T12:52:03 INFO car11 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-07-15T18:41:14 INFO car11 OBD snapshot speed=0 km/h rpm=901 coolant=55 C
+2017-07-15T18:43:54 INFO car11 OBD snapshot speed=27 km/h rpm=2070 coolant=75 C
+2017-07-15T18:46:34 INFO car11 OBD snapshot speed=28 km/h rpm=1650 coolant=85 C
+2017-07-15T18:49:15 INFO car11 OBD snapshot speed=0 km/h rpm=703 coolant=85 C
+2017-07-15T18:51:55 INFO car11 OBD snapshot speed=9 km/h rpm=1285 coolant=85 C
+2017-07-15T18:54:35 INFO car11 OBD snapshot speed=24 km/h rpm=1028 coolant=88 C
+2017-07-15T18:57:15 INFO car11 OBD snapshot speed=14 km/h rpm=1111 coolant=88 C
+2017-07-15T18:59:56 INFO car11 OBD snapshot speed=27 km/h rpm=1087 coolant=85 C
+2017-07-15T19:02:36 INFO car11 OBD snapshot speed=21 km/h rpm=1501 coolant=86 C
+2017-07-15T19:05:16 INFO car11 OBD snapshot speed=30 km/h rpm=992 coolant=87 C
+2017-07-15T19:07:56 INFO car11 OBD snapshot speed=66 km/h rpm=1720 coolant=86 C
+2017-07-15T19:10:36 INFO car11 OBD snapshot speed=23 km/h rpm=989 coolant=90 C
+2017-07-15T19:13:17 INFO car11 OBD snapshot speed=72 km/h rpm=1826 coolant=93 C
+2017-07-15T19:15:57 INFO car11 OBD snapshot speed=50 km/h rpm=2006 coolant=83 C
+2017-07-15T19:18:45 INFO car11 OBD snapshot speed=93 km/h rpm=2344 coolant=85 C
+2017-07-15T19:21:26 INFO car11 OBD snapshot speed=83 km/h rpm=2137 coolant=85 C
+2017-07-15T19:25:12 INFO car11 OBD snapshot speed=13 km/h rpm=970 coolant=86 C
+2017-07-15T19:28:30 INFO car11 OBD snapshot speed=68 km/h rpm=1841 coolant=84 C
+2017-07-15T19:32:34 INFO car11 OBD snapshot speed=0 km/h rpm=769 coolant=86 C
+2017-07-15T19:36:20 INFO car11 OBD snapshot speed=3 km/h rpm=704 coolant=94 C
+2017-07-15T19:39:39 INFO car11 OBD snapshot speed=15 km/h rpm=901 coolant=91 C
+2017-07-17T11:00:58 ERROR car6 DTC P0133
+2017-07-17T11:03:58 ERROR car6 DTC P0133
+2017-07-17T11:06:58 ERROR car6 DTC P0133
+2017-07-17T11:09:58 ERROR car6 DTC P0133
+2017-07-17T11:12:58 ERROR car6 DTC P0133
+2017-07-17T11:15:59 ERROR car6 DTC P0133
+2017-07-17T11:18:59 ERROR car6 DTC P0133
+2017-07-17T11:21:59 ERROR car6 DTC P0133
+2017-07-17T11:24:59 ERROR car6 DTC P0133
+2017-07-17T11:27:59 ERROR car6 DTC P0133
+2017-07-17T11:52:24 INFO car11 OBD snapshot speed=24 km/h rpm=1537 coolant=81 C
+2017-07-17T11:55:30 INFO car11 OBD snapshot speed=31 km/h rpm=869 coolant=88 C
+2017-07-17T11:58:46 INFO car11 OBD snapshot speed=0 km/h rpm=872 coolant=90 C
+2017-07-17T12:02:09 INFO car11 OBD snapshot speed=51 km/h rpm=1770 coolant=85 C
+2017-07-17T12:05:33 INFO car11 OBD snapshot speed=87 km/h rpm=2223 coolant=86 C
+2017-07-17T12:08:17 INFO car11 OBD snapshot speed=83 km/h rpm=2193 coolant=85 C
+2017-07-17T12:12:20 INFO car11 OBD snapshot speed=44 km/h rpm=1740 coolant=86 C
+2017-07-17T12:15:48 INFO car11 OBD snapshot speed=37 km/h rpm=1066 coolant=93 C
+2017-07-17T12:19:18 INFO car11 OBD snapshot speed=55 km/h rpm=1356 coolant=90 C
+2017-07-17T12:22:58 INFO car11 OBD snapshot speed=58 km/h rpm=1454 coolant=88 C
+2017-07-17T12:26:50 INFO car11 OBD snapshot speed=54 km/h rpm=1858 coolant=91 C
+2017-07-17T12:30:54 INFO car11 OBD snapshot speed=17 km/h rpm=896 coolant=90 C
+2017-07-17T12:34:11 INFO car11 OBD snapshot speed=39 km/h rpm=1512 coolant=88 C
+2017-07-17T12:38:15 INFO car11 OBD snapshot speed=62 km/h rpm=1592 coolant=85 C
+2017-07-17T12:42:00 INFO car11 OBD snapshot speed=22 km/h rpm=1289 coolant=86 C
+2017-07-17T12:45:46 INFO car11 OBD snapshot speed=85 km/h rpm=2182 coolant=85 C
+2017-07-17T12:49:02 INFO car11 OBD snapshot speed=83 km/h rpm=2154 coolant=86 C
+2017-07-17T12:53:29 INFO car11 OBD snapshot speed=0 km/h rpm=754 coolant=95 C
+2017-07-17T12:57:26 INFO car11 OBD snapshot speed=72 km/h rpm=1875 coolant=83 C
+2017-07-17T13:01:03 INFO car11 OBD snapshot speed=58 km/h rpm=1539 coolant=88 C
+2017-07-17T13:04:23 INFO car11 OBD snapshot speed=66 km/h rpm=1778 coolant=87 C
+2017-07-17T13:07:50 INFO car11 OBD snapshot speed=82 km/h rpm=2150 coolant=88 C
+2017-07-17T13:11:09 INFO car11 OBD snapshot speed=23 km/h rpm=1175 coolant=86 C
+2017-07-17T13:14:18 INFO car11 OBD snapshot speed=80 km/h rpm=2228 coolant=85 C
+2017-07-17T13:17:37 INFO car11 OBD snapshot speed=92 km/h rpm=2484 coolant=87 C
+2017-07-17T13:21:13 INFO car11 OBD snapshot speed=45 km/h rpm=2494 coolant=87 C
+2017-07-17T13:57:09 INFO car11 OBD snapshot speed=130 km/h rpm=3297 coolant=86 C
+2017-07-17T14:00:29 INFO car11 OBD snapshot speed=32 km/h rpm=1729 coolant=88 C
+2017-07-17T14:35:43 INFO car11 OBD snapshot speed=6 km/h rpm=595 coolant=80 C
+2017-07-17T14:39:21 INFO car11 OBD snapshot speed=77 km/h rpm=2045 coolant=90 C
+2017-07-17T14:42:42 INFO car11 OBD snapshot speed=104 km/h rpm=2732 coolant=86 C
+2017-07-17T14:46:07 INFO car11 OBD snapshot speed=80 km/h rpm=2532 coolant=86 C
+2017-07-17T14:49:52 INFO car11 OBD snapshot speed=84 km/h rpm=2210 coolant=86 C
+2017-07-17T14:53:31 INFO car11 OBD snapshot speed=32 km/h rpm=1719 coolant=96 C
+2017-07-17T14:57:36 INFO car11 OBD snapshot speed=112 km/h rpm=2726 coolant=85 C
+2017-07-17T15:01:10 INFO car11 OBD snapshot speed=109 km/h rpm=3103 coolant=86 C
+2017-07-17T15:05:21 INFO car11 OBD snapshot speed=129 km/h rpm=3327 coolant=86 C
+2017-07-17T15:09:08 INFO car11 OBD snapshot speed=98 km/h rpm=2507 coolant=85 C
+2017-07-17T15:12:57 INFO car11 OBD snapshot speed=78 km/h rpm=1963 coolant=86 C
+2017-07-17T15:16:36 INFO car11 OBD snapshot speed=110 km/h rpm=2882 coolant=86 C
+2017-07-17T15:20:13 INFO car11 OBD snapshot speed=0 km/h rpm=839 coolant=87 C
+2017-07-17T15:24:10 INFO car11 OBD snapshot speed=21 km/h rpm=981 coolant=90 C
+2017-07-17T15:35:00 INFO car11 OBD snapshot speed=21 km/h rpm=1318 coolant=92 C
+2017-07-17T15:38:45 INFO car11 OBD snapshot speed=54 km/h rpm=1599 coolant=93 C
+2017-07-17T15:42:08 INFO car11 OBD snapshot speed=81 km/h rpm=1618 coolant=83 C
+2017-07-17T15:45:49 INFO car11 OBD snapshot speed=90 km/h rpm=2146 coolant=86 C
+2017-07-17T15:49:09 INFO car11 OBD snapshot speed=87 km/h rpm=2297 coolant=87 C
+2017-07-17T15:52:49 INFO car11 OBD snapshot speed=64 km/h rpm=2275 coolant=93 C
+2017-07-17T15:56:26 INFO car11 OBD snapshot speed=81 km/h rpm=1958 coolant=89 C
+2017-07-17T15:59:51 INFO car11 OBD snapshot speed=54 km/h rpm=2223 coolant=90 C
+2017-07-18T10:58:21 ERROR car6 DTC P0133
+2017-07-18T11:01:21 ERROR car6 DTC P0133
+2017-07-18T11:04:22 ERROR car6 DTC P0133
+2017-07-18T11:07:22 ERROR car6 DTC P0133
+2017-07-18T11:10:22 ERROR car6 DTC P0133
+2017-07-18T13:50:29 INFO car4 OBD snapshot speed=19 km/h rpm=899 coolant=85 C
+2017-07-18T13:53:09 INFO car4 OBD snapshot speed=5 km/h rpm=855 coolant=89 C
+2017-07-18T13:55:49 INFO car4 OBD snapshot speed=49 km/h rpm=1546 coolant=86 C
+2017-07-18T13:58:29 INFO car4 OBD snapshot speed=47 km/h rpm=1345 coolant=88 C
+2017-07-18T14:01:10 INFO car4 OBD snapshot speed=52 km/h rpm=1952 coolant=88 C
+2017-07-18T14:03:50 INFO car4 OBD snapshot speed=71 km/h rpm=859 coolant=85 C
+2017-07-18T14:06:30 INFO car4 OBD snapshot speed=59 km/h rpm=2571 coolant=89 C
+2017-07-18T14:09:10 INFO car4 OBD snapshot speed=41 km/h rpm=1670 coolant=86 C
+2017-07-18T14:11:50 INFO car4 OBD snapshot speed=20 km/h rpm=1095 coolant=87 C
+2017-07-18T14:52:09 INFO car4 OBD snapshot speed=53 km/h rpm=1842 coolant=88 C
+2017-07-18T14:54:49 INFO car4 OBD snapshot speed=11 km/h rpm=841 coolant=88 C
+2017-07-18T14:57:30 INFO car4 OBD snapshot speed=25 km/h rpm=831 coolant=88 C
+2017-07-18T15:00:10 INFO car4 OBD snapshot speed=44 km/h rpm=846 coolant=89 C
+2017-07-18T15:02:19 INFO car11 OBD snapshot speed=0 km/h rpm=1107 coolant=50 C
+2017-07-18T15:02:50 INFO car4 OBD snapshot speed=61 km/h rpm=1805 coolant=84 C
+2017-07-18T15:05:30 INFO car4 OBD snapshot speed=0 km/h rpm=858 coolant=88 C
+2017-07-18T15:08:18 INFO car11 OBD snapshot speed=0 km/h rpm=774 coolant=63 C
+2017-07-18T15:12:45 INFO car11 OBD snapshot speed=49 km/h rpm=1982 coolant=85 C
+2017-07-18T16:34:17 INFO car11 OBD snapshot speed=39 km/h rpm=1277 coolant=83 C
+2017-07-18T16:38:15 INFO car11 OBD snapshot speed=74 km/h rpm=2538 coolant=83 C
+2017-07-18T16:41:52 INFO car11 OBD snapshot speed=82 km/h rpm=2003 coolant=86 C
+2017-07-18T16:45:53 INFO car11 OBD snapshot speed=81 km/h rpm=2100 coolant=85 C
+2017-07-18T16:50:02 INFO car11 OBD snapshot speed=54 km/h rpm=1445 coolant=87 C
+2017-07-18T16:54:11 INFO car11 OBD snapshot speed=9 km/h rpm=928 coolant=90 C
+2017-07-18T16:57:26 INFO car11 OBD snapshot speed=116 km/h rpm=2897 coolant=85 C
+2017-07-18T17:01:15 INFO car11 OBD snapshot speed=64 km/h rpm=1837 coolant=88 C
+2017-07-18T17:05:02 INFO car11 OBD snapshot speed=109 km/h rpm=2851 coolant=86 C
+2017-07-18T17:08:47 INFO car11 OBD snapshot speed=60 km/h rpm=1499 coolant=86 C
+2017-07-18T17:12:48 INFO car11 OBD snapshot speed=113 km/h rpm=2922 coolant=86 C
+2017-07-18T17:17:06 INFO car11 OBD snapshot speed=102 km/h rpm=2680 coolant=85 C
+2017-07-18T17:20:32 INFO car11 OBD snapshot speed=91 km/h rpm=2073 coolant=86 C
+2017-07-18T17:24:47 INFO car11 OBD snapshot speed=102 km/h rpm=2374 coolant=86 C
+2017-07-18T17:28:27 INFO car11 OBD snapshot speed=119 km/h rpm=3067 coolant=85 C
+2017-07-18T17:31:45 INFO car11 OBD snapshot speed=101 km/h rpm=2598 coolant=86 C
+2017-07-18T17:35:08 INFO car11 OBD snapshot speed=27 km/h rpm=1973 coolant=87 C
+2017-07-18T17:38:43 INFO car11 OBD snapshot speed=6 km/h rpm=903 coolant=93 C
+2017-07-18T17:42:19 INFO car11 OBD snapshot speed=27 km/h rpm=1666 coolant=92 C
+2017-07-18T17:45:49 INFO car11 OBD snapshot speed=29 km/h rpm=1938 coolant=95 C
+2017-07-18T17:48:42 INFO car11 OBD snapshot speed=30 km/h rpm=2446 coolant=94 C
+2017-07-18T18:15:30 INFO car11 OBD snapshot speed=33 km/h rpm=1132 coolant=85 C
+2017-07-18T18:19:06 INFO car11 OBD snapshot speed=37 km/h rpm=2086 coolant=93 C
+2017-07-18T18:23:53 INFO car11 OBD snapshot speed=19 km/h rpm=1492 coolant=94 C
+2017-07-18T18:27:34 INFO car11 OBD snapshot speed=102 km/h rpm=2683 coolant=85 C
+2017-07-18T18:31:23 INFO car11 OBD snapshot speed=108 km/h rpm=2814 coolant=85 C
+2017-07-18T18:35:19 INFO car11 OBD snapshot speed=73 km/h rpm=1898 coolant=86 C
+2017-07-18T18:39:14 INFO car11 OBD snapshot speed=111 km/h rpm=2927 coolant=86 C
+2017-07-18T19:07:31 INFO car11 OBD snapshot speed=n/a km/h rpm=2330 coolant=85 C
+2017-07-18T19:09:46 INFO car11 OBD snapshot speed=96 km/h rpm=2513 coolant=85 C
+2017-07-18T19:11:59 INFO car11 OBD snapshot speed=100 km/h rpm=2497 coolant=84 C
+2017-07-18T19:14:23 INFO car11 OBD snapshot speed=95 km/h rpm=2607 coolant=85 C
+2017-07-18T19:16:47 INFO car11 OBD snapshot speed=99 km/h rpm=2685 coolant=86 C
+2017-07-18T19:18:51 INFO car11 OBD snapshot speed=110 km/h rpm=2709 coolant=85 C
+2017-07-18T19:20:55 INFO car11 OBD snapshot speed=110 km/h rpm=2806 coolant=85 C
+2017-07-18T19:22:59 INFO car11 OBD snapshot speed=107 km/h rpm=2906 coolant=85 C
+2017-07-18T19:25:03 INFO car11 OBD snapshot speed=82 km/h rpm=2576 coolant=86 C
+2017-07-18T19:27:47 INFO car11 OBD snapshot speed=16 km/h rpm=927 coolant=86 C
+2017-07-18T19:30:15 INFO car11 OBD snapshot speed=96 km/h rpm=2306 coolant=87 C
+2017-07-18T19:33:34 INFO car11 OBD snapshot speed=57 km/h rpm=2086 coolant=84 C
+2017-07-18T19:37:13 INFO car11 OBD snapshot speed=99 km/h rpm=2466 coolant=85 C
+2017-07-18T19:40:34 INFO car11 OBD snapshot speed=84 km/h rpm=2250 coolant=86 C
+2017-07-18T19:43:15 INFO car11 OBD snapshot speed=57 km/h rpm=1931 coolant=85 C
+2017-07-18T19:45:55 INFO car11 OBD snapshot speed=48 km/h rpm=1317 coolant=83 C
+2017-07-18T19:48:35 INFO car11 OBD snapshot speed=68 km/h rpm=1941 coolant=84 C
+2017-07-18T19:51:15 INFO car11 OBD snapshot speed=29 km/h rpm=1674 coolant=85 C
+2017-07-18T19:54:58 INFO car11 OBD snapshot speed=52 km/h rpm=2178 coolant=89 C
+2017-07-18T19:58:33 INFO car11 OBD snapshot speed=13 km/h rpm=877 coolant=92 C
+2017-07-18T20:02:18 INFO car11 OBD snapshot speed=66 km/h rpm=1314 coolant=83 C
+2017-07-18T20:06:26 INFO car11 OBD snapshot speed=97 km/h rpm=2423 coolant=85 C
+2017-07-18T20:10:15 INFO car11 OBD snapshot speed=78 km/h rpm=1803 coolant=85 C
+2017-07-18T20:13:42 INFO car11 OBD snapshot speed=55 km/h rpm=2992 coolant=92 C
+2017-07-18T20:17:06 INFO car11 OBD snapshot speed=0 km/h rpm=642 coolant=93 C
+2017-07-18T20:20:08 INFO car11 OBD snapshot speed=5 km/h rpm=625 coolant=95 C
+2017-07-18T20:29:44 INFO car11 OBD snapshot speed=11 km/h rpm=725 coolant=90 C
+2017-07-19T12:57:49 INFO car4 OBD snapshot speed=17 km/h rpm=1007 coolant=88 C
+2017-07-19T13:00:29 INFO car4 OBD snapshot speed=0 km/h rpm=853 coolant=89 C
+2017-07-19T13:03:09 INFO car4 OBD snapshot speed=30 km/h rpm=1116 coolant=88 C
+2017-07-19T13:05:49 INFO car4 OBD snapshot speed=37 km/h rpm=1228 coolant=88 C
+2017-07-19T13:08:29 INFO car4 OBD snapshot speed=46 km/h rpm=1538 coolant=85 C
+2017-07-20T12:05:27 INFO car11 OBD snapshot speed=10 km/h rpm=921 coolant=62 C
+2017-07-20T12:08:07 INFO car11 OBD snapshot speed=19 km/h rpm=950 coolant=83 C
+2017-07-20T12:10:47 INFO car11 OBD snapshot speed=41 km/h rpm=2079 coolant=85 C
+2017-07-20T12:13:27 INFO car11 OBD snapshot speed=49 km/h rpm=1302 coolant=85 C
+2017-07-22T11:06:17 INFO car11 OBD snapshot speed=53 km/h rpm=2222 coolant=88 C
+2017-07-22T11:08:57 INFO car11 OBD snapshot speed=60 km/h rpm=1392 coolant=86 C
+2017-07-22T11:11:37 INFO car11 OBD snapshot speed=87 km/h rpm=2278 coolant=85 C
+2017-07-22T11:14:17 INFO car11 OBD snapshot speed=102 km/h rpm=2705 coolant=85 C
+2017-07-22T11:16:57 INFO car11 OBD snapshot speed=19 km/h rpm=1376 coolant=86 C
+2017-07-22T11:19:38 INFO car11 OBD snapshot speed=51 km/h rpm=2209 coolant=89 C
+2017-07-22T11:22:18 INFO car11 OBD snapshot speed=70 km/h rpm=1598 coolant=89 C
+2017-07-22T11:24:58 INFO car11 OBD snapshot speed=74 km/h rpm=2327 coolant=85 C
+2017-07-22T11:30:02 INFO car11 OBD snapshot speed=0 km/h rpm=717 coolant=92 C
+2017-07-22T11:32:43 INFO car11 OBD snapshot speed=20 km/h rpm=882 coolant=90 C
+2017-07-22T11:35:23 INFO car11 OBD snapshot speed=73 km/h rpm=1810 coolant=88 C
+2017-07-22T11:38:03 INFO car11 OBD snapshot speed=73 km/h rpm=2058 coolant=88 C
+2017-07-22T11:40:43 INFO car11 OBD snapshot speed=99 km/h rpm=2494 coolant=86 C
+2017-07-22T11:43:24 INFO car11 OBD snapshot speed=101 km/h rpm=2625 coolant=85 C
+2017-07-22T11:46:04 INFO car11 OBD snapshot speed=69 km/h rpm=1523 coolant=87 C
+2017-07-22T11:48:44 INFO car11 OBD snapshot speed=72 km/h rpm=2033 coolant=87 C
+2017-07-22T11:51:24 INFO car11 OBD snapshot speed=79 km/h rpm=2073 coolant=86 C
+2017-07-22T11:54:04 INFO car11 OBD snapshot speed=19 km/h rpm=925 coolant=86 C
+2017-07-22T11:56:45 INFO car11 OBD snapshot speed=78 km/h rpm=2071 coolant=89 C
+2017-07-22T11:59:25 INFO car11 OBD snapshot speed=124 km/h rpm=3177 coolant=86 C
+2017-07-22T12:02:05 INFO car11 OBD snapshot speed=49 km/h rpm=1650 coolant=86 C
+2017-07-22T12:04:45 INFO car11 OBD snapshot speed=52 km/h rpm=1806 coolant=88 C
+2017-07-22T12:07:26 INFO car11 OBD snapshot speed=51 km/h rpm=1264 coolant=90 C
+2017-07-22T12:10:06 INFO car11 OBD snapshot speed=98 km/h rpm=2523 coolant=90 C
+2017-07-22T12:12:46 INFO car11 OBD snapshot speed=73 km/h rpm=1631 coolant=86 C
+2017-07-22T12:15:26 INFO car11 OBD snapshot speed=70 km/h rpm=1305 coolant=86 C
+2017-07-22T12:18:07 INFO car11 OBD snapshot speed=67 km/h rpm=1330 coolant=85 C
+2017-07-22T12:20:47 INFO car11 OBD snapshot speed=78 km/h rpm=1801 coolant=85 C
+2017-07-22T12:23:27 INFO car11 OBD snapshot speed=76 km/h rpm=1929 coolant=86 C
+2017-07-22T12:26:07 INFO car11 OBD snapshot speed=76 km/h rpm=2431 coolant=86 C
+2017-07-22T12:28:47 INFO car11 OBD snapshot speed=106 km/h rpm=2785 coolant=85 C
+2017-07-22T12:31:28 INFO car11 OBD snapshot speed=83 km/h rpm=2110 coolant=86 C
+2017-07-22T12:34:08 INFO car11 OBD snapshot speed=106 km/h rpm=2728 coolant=85 C
+2017-07-22T12:36:48 INFO car11 OBD snapshot speed=112 km/h rpm=2851 coolant=85 C
+2017-07-22T12:39:28 INFO car11 OBD snapshot speed=78 km/h rpm=2021 coolant=87 C
+2017-07-22T12:42:09 INFO car11 OBD snapshot speed=81 km/h rpm=2392 coolant=86 C
+2017-07-22T12:44:49 INFO car11 OBD snapshot speed=6 km/h rpm=703 coolant=91 C
+2017-07-22T12:52:01 INFO car11 OBD snapshot speed=18 km/h rpm=989 coolant=86 C
+2017-07-22T13:07:58 INFO car11 OBD snapshot speed=21 km/h rpm=701 coolant=86 C
+2017-07-22T13:10:38 INFO car11 OBD snapshot speed=93 km/h rpm=2349 coolant=86 C
+2017-07-22T13:13:19 INFO car11 OBD snapshot speed=95 km/h rpm=2442 coolant=85 C
+2017-07-23T11:46:02 INFO car11 OBD snapshot speed=133 km/h rpm=3381 coolant=85 C
+2017-07-23T11:48:42 INFO car11 OBD snapshot speed=n/a km/h rpm=n/a coolant=n/a C
+2017-07-23T11:54:13 INFO car11 OBD snapshot speed=53 km/h rpm=1192 coolant=86 C
+2017-07-23T11:56:13 INFO car11 OBD snapshot speed=40 km/h rpm=1067 coolant=86 C
+2017-07-23T11:58:13 INFO car11 OBD snapshot speed=116 km/h rpm=2957 coolant=86 C
+2017-07-23T12:00:13 INFO car11 OBD snapshot speed=137 km/h rpm=3465 coolant=86 C
+2017-07-23T12:02:13 INFO car11 OBD snapshot speed=138 km/h rpm=3543 coolant=86 C
+2017-07-23T12:04:13 INFO car11 OBD snapshot speed=104 km/h rpm=2389 coolant=86 C
+2017-07-23T12:19:54 INFO car11 OBD snapshot speed=118 km/h rpm=2978 coolant=85 C
+2017-07-23T12:22:34 INFO car11 OBD snapshot speed=73 km/h rpm=2717 coolant=85 C
+2017-07-23T12:25:14 INFO car11 OBD snapshot speed=13 km/h rpm=969 coolant=86 C
+2017-07-23T12:27:54 INFO car11 OBD snapshot speed=122 km/h rpm=3055 coolant=85 C
+2017-07-23T12:30:35 INFO car11 OBD snapshot speed=129 km/h rpm=3249 coolant=86 C
+2017-07-23T12:33:15 INFO car11 OBD snapshot speed=62 km/h rpm=2325 coolant=86 C
+2017-07-23T12:35:55 INFO car11 OBD snapshot speed=56 km/h rpm=1246 coolant=88 C
+2017-07-23T12:38:35 INFO car11 OBD snapshot speed=86 km/h rpm=2676 coolant=84 C
+2017-07-23T12:41:15 INFO car11 OBD snapshot speed=71 km/h rpm=1948 coolant=85 C
+2017-07-23T12:43:55 INFO car11 OBD snapshot speed=106 km/h rpm=2746 coolant=86 C
+2017-07-23T12:46:36 INFO car11 OBD snapshot speed=87 km/h rpm=2187 coolant=87 C
+2017-07-23T12:49:16 INFO car11 OBD snapshot speed=86 km/h rpm=2272 coolant=86 C
+2017-07-23T12:51:56 INFO car11 OBD snapshot speed=4 km/h rpm=1282 coolant=88 C
+2017-07-23T12:54:36 INFO car11 OBD snapshot speed=0 km/h rpm=667 coolant=85 C
+2017-07-23T12:57:17 INFO car11 OBD snapshot speed=41 km/h rpm=2044 coolant=86 C
+2017-07-23T12:59:57 INFO car11 OBD snapshot speed=72 km/h rpm=1541 coolant=86 C
+2017-07-23T13:02:37 INFO car11 OBD snapshot speed=56 km/h rpm=2823 coolant=86 C
+2017-07-23T13:05:17 INFO car11 OBD snapshot speed=66 km/h rpm=1915 coolant=90 C
+2017-07-23T13:07:57 INFO car11 OBD snapshot speed=24 km/h rpm=1817 coolant=87 C
+2017-07-23T13:10:38 INFO car11 OBD snapshot speed=126 km/h rpm=3268 coolant=85 C
+2017-07-23T13:13:18 INFO car11 OBD snapshot speed=99 km/h rpm=2625 coolant=85 C
+2017-07-23T13:15:58 INFO car11 OBD snapshot speed=91 km/h rpm=2327 coolant=86 C
+2017-07-23T13:18:38 INFO car11 OBD snapshot speed=27 km/h rpm=946 coolant=86 C
+2017-07-23T13:21:19 INFO car11 OBD snapshot speed=0 km/h rpm=746 coolant=93 C
+2017-07-23T13:23:59 INFO car11 OBD snapshot speed=0 km/h rpm=619 coolant=96 C
+2017-07-24T11:00:11 ERROR car6 DTC P0133
+2017-07-24T11:03:11 ERROR car6 DTC P0133
+2017-07-25T12:43:57 INFO car4 OBD snapshot speed=0 km/h rpm=752 coolant=88 C
+2017-07-25T12:46:37 INFO car4 OBD snapshot speed=54 km/h rpm=1739 coolant=85 C
+2017-07-25T12:49:17 INFO car4 OBD snapshot speed=7 km/h rpm=877 coolant=87 C
+2017-07-25T12:51:57 INFO car4 OBD snapshot speed=44 km/h rpm=1306 coolant=88 C
+2017-07-25T12:54:37 INFO car4 OBD snapshot speed=21 km/h rpm=830 coolant=89 C
+2017-07-25T12:57:17 INFO car4 OBD snapshot speed=0 km/h rpm=842 coolant=88 C
+2017-07-25T12:59:57 INFO car4 OBD snapshot speed=46 km/h rpm=1340 coolant=88 C
+2017-07-25T13:02:38 INFO car4 OBD snapshot speed=34 km/h rpm=1159 coolant=87 C
+2017-07-25T13:05:18 INFO car4 OBD snapshot speed=61 km/h rpm=1634 coolant=89 C
+2017-07-25T13:07:58 INFO car4 OBD snapshot speed=17 km/h rpm=899 coolant=88 C
+2017-07-25T14:55:31 INFO car4 OBD snapshot speed=41 km/h rpm=852 coolant=91 C
+2017-07-25T14:57:31 INFO car4 OBD snapshot speed=0 km/h rpm=865 coolant=85 C
+2017-07-25T14:59:32 INFO car4 OBD snapshot speed=9 km/h rpm=808 coolant=87 C
+2017-07-25T15:01:32 INFO car4 OBD snapshot speed=19 km/h rpm=858 coolant=86 C
+2017-07-25T15:03:32 INFO car4 OBD snapshot speed=0 km/h rpm=1028 coolant=88 C
+2017-07-25T15:05:32 INFO car4 OBD snapshot speed=0 km/h rpm=n/a coolant=88 C
+2017-07-25T16:27:27 INFO car4 OBD snapshot speed=0 km/h rpm=830 coolant=85 C
+2017-07-25T16:29:27 INFO car4 OBD snapshot speed=40 km/h rpm=986 coolant=88 C
+2017-07-25T16:31:30 INFO car4 OBD snapshot speed=16 km/h rpm=858 coolant=87 C
+2017-07-27T16:56:45 INFO car4 OBD snapshot speed=90 km/h rpm=2776 coolant=92 C
+2017-07-27T16:59:25 INFO car4 OBD snapshot speed=93 km/h rpm=3011 coolant=88 C
+2017-07-27T17:02:05 INFO car4 OBD snapshot speed=66 km/h rpm=2217 coolant=89 C
+2017-07-27T17:04:46 INFO car4 OBD snapshot speed=25 km/h rpm=1313 coolant=87 C
+2017-07-27T17:07:26 INFO car4 OBD snapshot speed=38 km/h rpm=1787 coolant=87 C
+2017-07-27T17:10:06 INFO car4 OBD snapshot speed=82 km/h rpm=2520 coolant=87 C
+2017-07-27T17:12:46 INFO car4 OBD snapshot speed=74 km/h rpm=2497 coolant=87 C
+2017-07-27T17:15:26 INFO car4 OBD snapshot speed=21 km/h rpm=1030 coolant=87 C
+2017-07-27T17:18:06 INFO car4 OBD snapshot speed=26 km/h rpm=1153 coolant=88 C
+2017-07-27T17:20:46 INFO car4 OBD snapshot speed=21 km/h rpm=842 coolant=88 C
+2017-07-27T17:23:27 INFO car4 OBD snapshot speed=0 km/h rpm=937 coolant=86 C
+2017-07-27T17:26:07 INFO car4 OBD snapshot speed=0 km/h rpm=906 coolant=88 C
+2017-07-27T17:28:47 INFO car4 OBD snapshot speed=61 km/h rpm=1752 coolant=86 C
+2017-07-27T17:31:27 INFO car4 OBD snapshot speed=80 km/h rpm=2482 coolant=87 C
+2017-07-27T17:34:07 INFO car4 OBD snapshot speed=34 km/h rpm=1504 coolant=85 C
+2017-07-27T17:36:47 INFO car4 OBD snapshot speed=26 km/h rpm=1360 coolant=87 C
+2017-07-27T17:39:28 INFO car4 OBD snapshot speed=50 km/h rpm=1536 coolant=87 C
+2017-07-27T17:42:08 INFO car4 OBD snapshot speed=73 km/h rpm=2148 coolant=87 C
+2017-07-27T17:44:48 INFO car4 OBD snapshot speed=39 km/h rpm=1474 coolant=86 C
+2017-07-27T17:47:28 INFO car4 OBD snapshot speed=16 km/h rpm=1320 coolant=92 C
+2017-07-27T17:50:08 INFO car4 OBD snapshot speed=27 km/h rpm=985 coolant=89 C
+2017-07-27T17:52:48 INFO car4 OBD snapshot speed=42 km/h rpm=1621 coolant=86 C
+2017-07-27T17:55:28 INFO car4 OBD snapshot speed=82 km/h rpm=2668 coolant=87 C
+2017-07-27T17:58:09 INFO car4 OBD snapshot speed=96 km/h rpm=3072 coolant=87 C
+2017-07-27T18:00:49 INFO car4 OBD snapshot speed=90 km/h rpm=2803 coolant=84 C
+2017-07-27T18:03:29 INFO car4 OBD snapshot speed=0 km/h rpm=867 coolant=88 C
+2017-07-27T18:06:09 INFO car4 OBD snapshot speed=61 km/h rpm=853 coolant=86 C
+2017-07-27T18:08:49 INFO car4 OBD snapshot speed=0 km/h rpm=822 coolant=87 C
+2017-07-27T18:11:29 INFO car4 OBD snapshot speed=0 km/h rpm=835 coolant=88 C
+2017-07-27T18:14:09 INFO car4 OBD snapshot speed=56 km/h rpm=2142 coolant=85 C
+2017-07-27T18:16:50 INFO car4 OBD snapshot speed=29 km/h rpm=921 coolant=85 C
+2017-07-28T11:06:27 ERROR car6 DTC P0133
+2017-07-28T11:09:27 ERROR car6 DTC P0133
+2017-07-28T11:12:27 ERROR car6 DTC P0133
+2017-07-28T11:15:28 ERROR car6 DTC P0133
+2017-07-28T11:18:28 ERROR car6 DTC P0133
+2017-07-28T11:21:28 ERROR car6 DTC P0133
+2017-07-28T11:24:28 ERROR car6 DTC P0133
+2017-07-28T11:36:26 ERROR car6 DTC P0133
+2017-07-28T11:39:26 ERROR car6 DTC P0133
+2017-07-28T11:42:26 ERROR car6 DTC P0133
+2017-07-28T11:45:26 ERROR car6 DTC P0133
+2017-07-28T11:48:26 ERROR car6 DTC P0133
+2017-07-28T20:48:08 INFO car4 OBD snapshot speed=0 km/h rpm=840 coolant=62 C
+2017-07-28T20:50:48 INFO car4 OBD snapshot speed=47 km/h rpm=1630 coolant=92 C
+2017-07-28T20:53:29 INFO car4 OBD snapshot speed=56 km/h rpm=2047 coolant=90 C
+2017-07-28T20:56:09 INFO car4 OBD snapshot speed=0 km/h rpm=851 coolant=88 C
+2017-07-28T20:58:49 INFO car4 OBD snapshot speed=54 km/h rpm=1738 coolant=88 C
+2017-07-28T21:01:29 INFO car4 OBD snapshot speed=54 km/h rpm=1935 coolant=86 C
+2017-07-28T22:38:52 INFO car4 OBD snapshot speed=0 km/h rpm=866 coolant=67 C
+2017-07-28T22:40:56 INFO car4 OBD snapshot speed=n/a km/h rpm=831 coolant=96 C
+2017-07-28T22:42:58 INFO car4 OBD snapshot speed=50 km/h rpm=1145 coolant=88 C
+2017-07-28T22:44:58 INFO car4 OBD snapshot speed=0 km/h rpm=858 coolant=88 C
+2017-07-28T22:46:58 INFO car4 OBD snapshot speed=33 km/h rpm=1161 coolant=87 C
+2017-07-28T22:49:00 INFO car4 OBD snapshot speed=n/a km/h rpm=2012 coolant=88 C
+2017-07-28T22:51:00 INFO car4 OBD snapshot speed=77 km/h rpm=2414 coolant=84 C
+2017-07-28T22:53:00 INFO car4 OBD snapshot speed=22 km/h rpm=973 coolant=86 C
+2017-07-28T22:55:00 INFO car4 OBD snapshot speed=20 km/h rpm=844 coolant=88 C
+2017-07-28T22:57:00 INFO car4 OBD snapshot speed=25 km/h rpm=846 coolant=86 C
+2017-07-28T22:59:00 INFO car4 OBD snapshot speed=3 km/h rpm=857 coolant=91 C
+2017-07-28T23:01:00 INFO car4 OBD snapshot speed=4 km/h rpm=863 coolant=99 C
+2017-07-28T23:03:01 INFO car4 OBD snapshot speed=8 km/h rpm=890 coolant=86 C
+2017-07-28T23:05:03 INFO car4 OBD snapshot speed=0 km/h rpm=873 coolant=87 C
+2017-07-29T19:57:48 INFO car4 OBD snapshot speed=0 km/h rpm=851 coolant=81 C
+2017-07-29T20:00:29 INFO car4 OBD snapshot speed=59 km/h rpm=854 coolant=89 C
+2017-07-29T20:03:09 INFO car4 OBD snapshot speed=40 km/h rpm=1701 coolant=85 C
+2017-07-29T20:05:49 INFO car4 OBD snapshot speed=47 km/h rpm=2088 coolant=85 C
+2017-07-29T20:08:29 INFO car4 OBD snapshot speed=45 km/h rpm=1668 coolant=86 C
+2017-07-29T20:11:09 INFO car4 OBD snapshot speed=23 km/h rpm=878 coolant=87 C
+2017-07-29T20:13:49 INFO car4 OBD snapshot speed=30 km/h rpm=1648 coolant=87 C
+2017-07-29T20:16:30 INFO car4 OBD snapshot speed=31 km/h rpm=1363 coolant=86 C
+2017-07-29T20:19:10 INFO car4 OBD snapshot speed=12 km/h rpm=852 coolant=88 C
+2017-07-29T20:21:50 INFO car4 OBD snapshot speed=52 km/h rpm=1842 coolant=87 C
+2017-07-29T20:24:30 INFO car4 OBD snapshot speed=48 km/h rpm=1488 coolant=87 C
+2017-07-29T20:27:10 INFO car4 OBD snapshot speed=0 km/h rpm=840 coolant=89 C
+2017-07-29T20:29:50 INFO car4 OBD snapshot speed=62 km/h rpm=852 coolant=88 C
+2017-07-29T20:32:31 INFO car4 OBD snapshot speed=70 km/h rpm=2144 coolant=86 C
+2017-07-29T20:35:11 INFO car4 OBD snapshot speed=63 km/h rpm=1850 coolant=87 C
+2017-07-29T20:37:51 INFO car4 OBD snapshot speed=58 km/h rpm=1864 coolant=87 C
+2017-07-29T20:40:31 INFO car4 OBD snapshot speed=43 km/h rpm=844 coolant=88 C
+2017-07-29T21:22:45 INFO car4 OBD snapshot speed=19 km/h rpm=1394 coolant=87 C
+2017-07-29T21:24:45 INFO car4 OBD snapshot speed=59 km/h rpm=2016 coolant=88 C
+2017-07-29T21:26:45 INFO car4 OBD snapshot speed=42 km/h rpm=1471 coolant=86 C
+2017-07-29T21:28:45 INFO car4 OBD snapshot speed=58 km/h rpm=1658 coolant=86 C
+2017-07-29T21:30:45 INFO car4 OBD snapshot speed=74 km/h rpm=2345 coolant=86 C
+2017-07-29T21:32:45 INFO car4 OBD snapshot speed=76 km/h rpm=2363 coolant=85 C
+2017-07-29T21:34:45 INFO car4 OBD snapshot speed=63 km/h rpm=1966 coolant=88 C
+2017-07-29T21:36:45 INFO car4 OBD snapshot speed=65 km/h rpm=2075 coolant=85 C
+2017-07-29T21:38:46 INFO car4 OBD snapshot speed=63 km/h rpm=2098 coolant=87 C
+2017-07-29T21:40:46 INFO car4 OBD snapshot speed=4 km/h rpm=858 coolant=87 C
+2017-07-29T21:42:46 INFO car4 OBD snapshot speed=0 km/h rpm=822 coolant=87 C
+2017-07-29T21:44:46 INFO car4 OBD snapshot speed=46 km/h rpm=863 coolant=88 C
+2017-07-29T21:46:46 INFO car4 OBD snapshot speed=55 km/h rpm=946 coolant=89 C
+2017-07-29T21:48:46 INFO car4 OBD snapshot speed=32 km/h rpm=1770 coolant=86 C
+2017-07-29T21:50:46 INFO car4 OBD snapshot speed=24 km/h rpm=1130 coolant=86 C
+2017-07-29T21:52:46 INFO car4 OBD snapshot speed=0 km/h rpm=944 coolant=88 C
+2017-07-29T21:54:46 INFO car4 OBD snapshot speed=32 km/h rpm=1800 coolant=86 C
+2017-07-29T21:56:46 INFO car4 OBD snapshot speed=42 km/h rpm=1619 coolant=85 C
+2017-07-29T21:58:46 INFO car4 OBD snapshot speed=0 km/h rpm=795 coolant=88 C
+2017-07-29T22:00:46 INFO car4 OBD snapshot speed=33 km/h rpm=1151 coolant=86 C
+2017-07-29T22:02:46 INFO car4 OBD snapshot speed=48 km/h rpm=1574 coolant=85 C
+2017-07-29T22:04:46 INFO car4 OBD snapshot speed=0 km/h rpm=899 coolant=88 C
+2017-07-29T22:06:47 INFO car4 OBD snapshot speed=0 km/h rpm=849 coolant=89 C
+2017-07-29T22:08:47 INFO car4 OBD snapshot speed=0 km/h rpm=827 coolant=88 C
+2017-07-29T22:10:47 INFO car4 OBD snapshot speed=7 km/h rpm=824 coolant=88 C
+2017-07-29T22:12:47 INFO car4 OBD snapshot speed=21 km/h rpm=1695 coolant=88 C
+2017-07-29T22:14:47 INFO car4 OBD snapshot speed=0 km/h rpm=871 coolant=92 C
+2017-07-29T22:16:47 INFO car4 OBD snapshot speed=12 km/h rpm=920 coolant=99 C
+2017-07-29T22:18:47 INFO car4 OBD snapshot speed=0 km/h rpm=874 coolant=97 C
+2017-07-29T22:20:47 INFO car4 OBD snapshot speed=28 km/h rpm=1382 coolant=86 C
+2017-07-29T22:22:47 INFO car4 OBD snapshot speed=60 km/h rpm=1803 coolant=88 C
+2017-07-29T22:24:47 INFO car4 OBD snapshot speed=71 km/h rpm=827 coolant=89 C
+2017-07-29T22:26:47 INFO car4 OBD snapshot speed=43 km/h rpm=1783 coolant=86 C
+2017-07-29T22:28:47 INFO car4 OBD snapshot speed=29 km/h rpm=1232 coolant=88 C
+2017-07-29T22:30:47 INFO car4 OBD snapshot speed=28 km/h rpm=1113 coolant=87 C
+2017-07-29T22:32:47 INFO car4 OBD snapshot speed=21 km/h rpm=930 coolant=88 C
+2017-07-29T22:34:47 INFO car4 OBD snapshot speed=12 km/h rpm=942 coolant=88 C
+2017-07-29T22:36:47 INFO car4 OBD snapshot speed=12 km/h rpm=1311 coolant=87 C
+2017-07-29T22:38:48 INFO car4 OBD snapshot speed=0 km/h rpm=1190 coolant=95 C
+2017-07-31T11:09:27 ERROR car6 DTC P0133
+2017-07-31T11:12:27 ERROR car6 DTC P0133
+2017-07-31T11:15:27 ERROR car6 DTC P0133
+2017-07-31T11:18:27 ERROR car6 DTC P0133
+2017-07-31T11:21:28 ERROR car6 DTC P0133
+2017-07-31T11:24:33 ERROR car6 DTC P0133
+2017-07-31T11:27:33 ERROR car6 DTC P0133
+2017-07-31T11:30:33 ERROR car6 DTC P0133
+2017-08-12T13:22:25 INFO car11 OBD snapshot speed=90 km/h rpm=2213 coolant=86 C
+2017-08-12T13:25:05 INFO car11 OBD snapshot speed=121 km/h rpm=3140 coolant=85 C
+2017-08-12T13:27:45 INFO car11 OBD snapshot speed=121 km/h rpm=3081 coolant=88 C
+2017-08-12T13:30:25 INFO car11 OBD snapshot speed=116 km/h rpm=2929 coolant=86 C
+2017-08-12T13:33:06 INFO car11 OBD snapshot speed=46 km/h rpm=1801 coolant=88 C
+2017-08-12T13:36:14 INFO car11 OBD snapshot speed=37 km/h rpm=1356 coolant=90 C
+2017-08-12T13:40:16 INFO car11 OBD snapshot speed=49 km/h rpm=2130 coolant=90 C
+2017-08-14T11:00:28 ERROR car6 DTC P0133
+2017-08-14T11:03:29 ERROR car6 DTC P0133
+2017-08-14T11:06:29 ERROR car6 DTC P0133
+2017-08-14T11:09:29 ERROR car6 DTC P0133
+2017-08-14T11:12:29 ERROR car6 DTC P0133
+2017-08-14T11:15:29 ERROR car6 DTC P0133
+2017-08-14T11:18:29 ERROR car6 DTC P0133
+2017-08-14T11:21:30 ERROR car6 DTC P0133
+2017-08-14T11:24:30 ERROR car6 DTC P0133
+2017-08-14T11:27:30 ERROR car6 DTC P0133
+2017-08-14T11:30:30 ERROR car6 DTC P0133
+2017-08-14T11:33:30 ERROR car6 DTC P0133
+2017-08-15T10:50:58 ERROR car6 DTC P0133
+2017-08-15T10:53:58 ERROR car6 DTC P0133
+2017-08-15T10:56:58 ERROR car6 DTC P0133
+2017-08-15T10:59:59 ERROR car6 DTC P0133
+2017-08-15T11:02:59 ERROR car6 DTC P0133
+2017-08-15T11:05:59 ERROR car6 DTC P0133
+2017-08-15T11:08:59 ERROR car6 DTC P0133
+2017-08-15T11:11:59 ERROR car6 DTC P0133
+2017-08-15T11:14:59 ERROR car6 DTC P0133
+2017-08-15T11:18:00 ERROR car6 DTC P0133
+2017-08-15T11:21:00 ERROR car6 DTC P0133
+2017-08-15T16:48:44 INFO car11 OBD snapshot speed=19 km/h rpm=1851 coolant=88 C
+2017-08-15T16:53:06 INFO car11 OBD snapshot speed=53 km/h rpm=1342 coolant=86 C
+2017-08-15T21:27:19 ERROR car6 DTC P0133
+2017-08-16T16:55:04 INFO car1 OBD snapshot speed=0 km/h rpm=1009 coolant=80 C
+2017-08-16T19:59:23 INFO car1 OBD snapshot speed=4 km/h rpm=1069 coolant=79 C
+2017-08-16T20:02:04 INFO car1 OBD snapshot speed=0 km/h rpm=1010 coolant=79 C
+2017-08-16T20:04:44 INFO car1 OBD snapshot speed=0 km/h rpm=1007 coolant=79 C
+2017-08-16T20:07:25 INFO car1 OBD snapshot speed=19 km/h rpm=1109 coolant=79 C
+2017-08-16T20:10:08 INFO car1 OBD snapshot speed=11 km/h rpm=1166 coolant=81 C
+2017-08-16T20:13:28 INFO car1 OBD snapshot speed=15 km/h rpm=1078 coolant=89 C
+2017-08-16T20:16:10 INFO car1 OBD snapshot speed=16 km/h rpm=1007 coolant=88 C
+2017-08-16T20:18:55 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=84 C
+2017-08-16T20:28:21 INFO car1 OBD snapshot speed=0 km/h rpm=997 coolant=80 C
+2017-08-16T20:31:25 INFO car1 OBD snapshot speed=9 km/h rpm=1139 coolant=80 C
+2017-08-16T22:41:31 INFO car1 OBD snapshot speed=0 km/h rpm=1008 coolant=69 C
+2017-08-16T22:43:31 INFO car1 OBD snapshot speed=49 km/h rpm=2571 coolant=85 C
+2017-08-16T22:45:31 INFO car1 OBD snapshot speed=36 km/h rpm=1276 coolant=80 C
+2017-08-16T22:47:31 INFO car1 OBD snapshot speed=44 km/h rpm=1329 coolant=80 C
+2017-08-16T22:49:31 INFO car1 OBD snapshot speed=42 km/h rpm=2319 coolant=80 C
+2017-08-16T22:51:29 INFO car1 OBD snapshot speed=0 km/h rpm=1156 coolant=80 C
+2017-08-16T23:36:45 INFO car1 OBD snapshot speed=17 km/h rpm=1397 coolant=71 C
+2017-08-16T23:39:36 INFO car1 OBD snapshot speed=39 km/h rpm=1359 coolant=79 C
+2017-08-16T23:42:32 INFO car1 OBD snapshot speed=24 km/h rpm=1119 coolant=80 C
+2017-08-16T23:45:46 INFO car1 OBD snapshot speed=35 km/h rpm=2157 coolant=81 C
+2017-08-16T23:48:47 INFO car1 OBD snapshot speed=0 km/h rpm=1094 coolant=82 C
+2017-08-16T23:51:39 INFO car1 OBD snapshot speed=42 km/h rpm=1374 coolant=81 C
+2017-08-16T23:54:51 INFO car1 OBD snapshot speed=15 km/h rpm=1201 coolant=91 C
+2017-08-17T11:02:55 ERROR car6 DTC P0133
+2017-08-17T11:05:55 ERROR car6 DTC P0133
+2017-08-17T11:08:55 ERROR car6 DTC P0133
+2017-08-17T11:11:55 ERROR car6 DTC P0133
+2017-08-17T11:14:55 ERROR car6 DTC P0133
+2017-08-17T11:17:55 ERROR car6 DTC P0133
+2017-08-17T11:20:56 ERROR car6 DTC P0133
+2017-08-17T11:23:56 ERROR car6 DTC P0133
+2017-08-17T11:26:56 ERROR car6 DTC P0133
+2017-08-18T11:10:06 ERROR car6 DTC P0133
+2017-08-18T11:13:06 ERROR car6 DTC P0133
+2017-08-18T11:16:06 ERROR car6 DTC P0133
+2017-08-18T11:19:06 ERROR car6 DTC P0133
+2017-08-18T11:22:06 ERROR car6 DTC P0133
+2017-08-18T11:25:07 ERROR car6 DTC P0133
+2017-08-18T11:28:07 ERROR car6 DTC P0133
+2017-08-18T11:31:07 ERROR car6 DTC P0133
+2017-08-18T11:34:07 ERROR car6 DTC P0133
+2017-08-18T11:37:07 ERROR car6 DTC P0133
+2017-08-18T11:40:07 ERROR car6 DTC P0133
+2017-08-20T01:04:53 INFO car1 OBD snapshot speed=38 km/h rpm=1243 coolant=74 C
+2017-08-20T01:07:34 INFO car1 OBD snapshot speed=48 km/h rpm=1603 coolant=81 C
+2017-08-20T01:10:14 INFO car1 OBD snapshot speed=40 km/h rpm=1553 coolant=80 C
+2017-08-20T01:12:54 INFO car1 OBD snapshot speed=23 km/h rpm=1521 coolant=81 C
+2017-08-20T01:15:35 INFO car1 OBD snapshot speed=22 km/h rpm=1261 coolant=80 C
+2017-08-20T01:18:15 INFO car1 OBD snapshot speed=1 km/h rpm=1029 coolant=85 C
+2017-08-20T01:20:55 INFO car1 OBD snapshot speed=6 km/h rpm=1032 coolant=81 C
+2017-08-20T18:47:57 INFO car14 OBD snapshot speed=25 km/h rpm=820 coolant=78 C
+2017-08-20T18:51:57 INFO car14 OBD snapshot speed=42 km/h rpm=1835 coolant=78 C
+2017-08-20T18:55:58 INFO car14 OBD snapshot speed=51 km/h rpm=1607 coolant=78 C
+2017-08-20T18:59:58 INFO car14 OBD snapshot speed=38 km/h rpm=1495 coolant=80 C
+2017-08-20T20:31:07 INFO car1 OBD snapshot speed=27 km/h rpm=1222 coolant=69 C
+2017-08-20T20:34:01 INFO car1 OBD snapshot speed=59 km/h rpm=2067 coolant=81 C
+2017-08-20T20:37:12 INFO car1 OBD snapshot speed=13 km/h rpm=1396 coolant=80 C
+2017-08-20T20:39:58 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=85 C
+2017-08-20T20:42:39 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=86 C
+2017-08-20T20:45:19 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=84 C
+2017-08-20T20:47:59 INFO car1 OBD snapshot speed=0 km/h rpm=1011 coolant=80 C
+2017-08-20T20:50:39 INFO car1 OBD snapshot speed=11 km/h rpm=1036 coolant=82 C
+2017-08-20T20:53:45 INFO car1 OBD snapshot speed=0 km/h rpm=1004 coolant=80 C
+2017-08-20T20:56:31 INFO car1 OBD snapshot speed=0 km/h rpm=997 coolant=80 C
+2017-08-20T20:59:24 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=80 C
+2017-08-21T00:26:42 INFO car14 OBD snapshot speed=51 km/h rpm=1599 coolant=91 C
+2017-08-21T00:30:42 INFO car14 OBD snapshot speed=73 km/h rpm=2325 coolant=96 C
+2017-08-21T00:34:43 INFO car14 OBD snapshot speed=25 km/h rpm=882 coolant=89 C
+2017-08-21T00:38:43 INFO car14 OBD snapshot speed=57 km/h rpm=2129 coolant=95 C
+2017-08-21T00:42:44 INFO car14 OBD snapshot speed=0 km/h rpm=774 coolant=92 C
+2017-08-21T11:13:27 ERROR car6 DTC P0133
+2017-08-21T11:16:27 ERROR car6 DTC P0133
+2017-08-21T11:19:27 ERROR car6 DTC P0133
+2017-08-21T11:22:27 ERROR car6 DTC P0133
+2017-08-21T11:25:28 ERROR car6 DTC P0133
+2017-08-21T11:28:28 ERROR car6 DTC P0133
+2017-08-21T11:31:28 ERROR car6 DTC P0133
+2017-08-21T16:44:41 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-21T16:46:32 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-21T16:48:08 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-21T16:50:08 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-21T16:51:28 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-21T16:52:48 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-21T16:56:38 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-21T16:59:21 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-21T17:01:53 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-21T17:05:04 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-21T17:08:59 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-21T17:12:30 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-21T17:15:36 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-21T17:17:48 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-21T17:21:37 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-21T17:23:49 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-21T17:26:12 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-21T17:29:32 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-21T17:34:47 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-21T17:37:43 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-21T17:40:35 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-21T17:42:15 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-21T17:45:18 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-21T17:48:11 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-21T17:53:22 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-21T21:23:35 INFO car1 OBD snapshot speed=12 km/h rpm=1003 coolant=77 C
+2017-08-21T21:26:15 INFO car1 OBD snapshot speed=0 km/h rpm=1005 coolant=79 C
+2017-08-21T21:28:55 INFO car1 OBD snapshot speed=19 km/h rpm=1308 coolant=79 C
+2017-08-21T21:31:35 INFO car1 OBD snapshot speed=15 km/h rpm=1170 coolant=79 C
+2017-08-21T21:34:15 INFO car1 OBD snapshot speed=44 km/h rpm=1393 coolant=81 C
+2017-08-21T21:36:56 INFO car1 OBD snapshot speed=60 km/h rpm=1898 coolant=85 C
+2017-08-21T21:39:36 INFO car1 OBD snapshot speed=18 km/h rpm=1844 coolant=81 C
+2017-08-21T21:42:16 INFO car1 OBD snapshot speed=25 km/h rpm=1437 coolant=83 C
+2017-08-21T21:44:57 INFO car1 OBD snapshot speed=0 km/h rpm=1005 coolant=82 C
+2017-08-21T21:47:38 INFO car1 OBD snapshot speed=30 km/h rpm=1538 coolant=84 C
+2017-08-21T21:50:18 INFO car1 OBD snapshot speed=9 km/h rpm=1281 coolant=83 C
+2017-08-21T21:52:59 INFO car1 OBD snapshot speed=0 km/h rpm=1002 coolant=84 C
+2017-08-21T21:58:23 INFO car1 OBD snapshot speed=12 km/h rpm=1018 coolant=84 C
+2017-08-21T22:01:04 INFO car1 OBD snapshot speed=0 km/h rpm=1132 coolant=82 C
+2017-08-21T23:39:36 INFO car3 OBD snapshot speed=0 km/h rpm=848 coolant=57 C
+2017-08-21T23:56:22 INFO car1 OBD snapshot speed=52 km/h rpm=2249 coolant=81 C
+2017-08-21T23:59:02 INFO car1 OBD snapshot speed=58 km/h rpm=1830 coolant=82 C
+2017-08-22T11:04:06 ERROR car6 DTC P0133
+2017-08-22T11:07:07 ERROR car6 DTC P0133
+2017-08-22T11:10:07 ERROR car6 DTC P0133
+2017-08-22T11:13:07 ERROR car6 DTC P0133
+2017-08-22T11:16:07 ERROR car6 DTC P0133
+2017-08-22T11:19:07 ERROR car6 DTC P0133
+2017-08-22T11:22:07 ERROR car6 DTC P0133
+2017-08-22T11:25:08 ERROR car6 DTC P0133
+2017-08-22T11:28:59 ERROR car6 DTC P0133
+2017-08-22T20:23:25 ERROR car9 DTC C0300
+2017-08-22T21:13:34 ERROR car9 DTC C0300
+2017-08-22T21:16:15 ERROR car9 DTC C0300
+2017-08-22T21:18:56 ERROR car9 DTC C0300
+2017-08-23T01:00:59 INFO car8 OBD snapshot speed=38 km/h rpm=1734 coolant=72 C
+2017-08-23T01:03:40 INFO car8 OBD snapshot speed=7 km/h rpm=1079 coolant=82 C
+2017-08-23T01:04:12 ERROR car9 DTC C0300
+2017-08-23T01:06:22 INFO car8 OBD snapshot speed=38 km/h rpm=1595 coolant=88 C
+2017-08-23T01:06:52 ERROR car9 DTC C0300
+2017-08-23T01:09:02 INFO car8 OBD snapshot speed=25 km/h rpm=1192 coolant=86 C
+2017-08-23T01:09:33 ERROR car9 DTC C0300
+2017-08-23T01:11:50 INFO car8 OBD snapshot speed=5 km/h rpm=899 coolant=92 C
+2017-08-23T01:12:13 ERROR car9 DTC C0300
+2017-08-23T01:14:53 ERROR car9 DTC C0300
+2017-08-23T01:17:33 ERROR car9 DTC C0300
+2017-08-23T01:20:14 ERROR car9 DTC C0300
+2017-08-23T01:22:54 ERROR car9 DTC C0300
+2017-08-23T01:25:35 ERROR car9 DTC C0300
+2017-08-23T01:28:15 ERROR car9 DTC C0300
+2017-08-23T02:34:06 ERROR car9 DTC C0300
+2017-08-23T02:36:47 ERROR car9 DTC C0300
+2017-08-23T02:39:27 ERROR car9 DTC C0300
+2017-08-23T02:42:07 ERROR car9 DTC C0300
+2017-08-23T10:50:10 ERROR car9 DTC C0300
+2017-08-23T10:52:51 ERROR car9 DTC C0300
+2017-08-23T10:55:31 ERROR car9 DTC C0300
+2017-08-23T10:58:12 ERROR car9 DTC C0300
+2017-08-23T10:58:27 ERROR car6 DTC P0133
+2017-08-23T11:00:27 ERROR car6 DTC P0133
+2017-08-23T11:00:53 ERROR car9 DTC C0300
+2017-08-23T11:02:27 ERROR car6 DTC P0133
+2017-08-23T11:03:33 ERROR car9 DTC C0300
+2017-08-23T11:04:27 ERROR car6 DTC P0133
+2017-08-23T11:06:14 ERROR car9 DTC C0300
+2017-08-23T11:06:28 ERROR car6 DTC P0133
+2017-08-23T11:08:28 ERROR car6 DTC P0133
+2017-08-23T11:08:56 ERROR car9 DTC C0300
+2017-08-23T11:10:28 ERROR car6 DTC P0133
+2017-08-23T11:11:37 ERROR car9 DTC C0300
+2017-08-23T11:12:28 ERROR car6 DTC P0133
+2017-08-23T11:14:17 ERROR car9 DTC C0300
+2017-08-23T11:16:57 ERROR car9 DTC C0300
+2017-08-23T11:19:37 ERROR car9 DTC C0300
+2017-08-23T12:00:07 INFO car8 OBD snapshot speed=42 km/h rpm=1926 coolant=51 C
+2017-08-23T12:02:57 INFO car8 OBD snapshot speed=21 km/h rpm=1829 coolant=74 C
+2017-08-23T12:05:54 INFO car8 OBD snapshot speed=69 km/h rpm=2481 coolant=82 C
+2017-08-23T12:08:42 INFO car8 OBD snapshot speed=16 km/h rpm=902 coolant=84 C
+2017-08-23T14:53:04 INFO car10 OBD snapshot speed=0 km/h rpm=901 coolant=71 C
+2017-08-23T15:14:49 INFO car8 OBD snapshot speed=30 km/h rpm=2347 coolant=56 C
+2017-08-23T15:17:30 INFO car8 OBD snapshot speed=0 km/h rpm=891 coolant=80 C
+2017-08-23T15:20:11 INFO car8 OBD snapshot speed=8 km/h rpm=902 coolant=85 C
+2017-08-23T18:30:00 INFO car6 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T18:33:43 INFO car6 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T18:45:26 INFO car6 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T18:51:11 INFO car6 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T18:58:54 INFO car6 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T19:11:26 INFO car5 OBD snapshot speed=0 km/h rpm=843 coolant=87 C
+2017-08-23T19:26:57 INFO car5 OBD snapshot speed=0 km/h rpm=849 coolant=99 C
+2017-08-23T19:29:38 INFO car5 OBD snapshot speed=0 km/h rpm=855 coolant=93 C
+2017-08-23T21:37:01 INFO car1 OBD snapshot speed=39 km/h rpm=1816 coolant=80 C
+2017-08-23T21:40:07 INFO car1 OBD snapshot speed=0 km/h rpm=1021 coolant=80 C
+2017-08-23T21:43:01 INFO car1 OBD snapshot speed=32 km/h rpm=1555 coolant=81 C
+2017-08-23T21:46:06 INFO car1 OBD snapshot speed=16 km/h rpm=992 coolant=81 C
+2017-08-23T21:46:21 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T21:47:37 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T21:48:49 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T21:49:06 INFO car1 OBD snapshot speed=0 km/h rpm=1008 coolant=80 C
+2017-08-23T21:50:06 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T21:51:56 INFO car1 OBD snapshot speed=53 km/h rpm=1967 coolant=81 C
+2017-08-23T21:52:55 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T21:54:59 INFO car1 OBD snapshot speed=40 km/h rpm=1507 coolant=82 C
+2017-08-23T21:55:12 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T21:57:43 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T21:57:47 INFO car1 OBD snapshot speed=6 km/h rpm=1060 coolant=83 C
+2017-08-23T21:59:17 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T22:00:27 INFO car1 OBD snapshot speed=9 km/h rpm=998 coolant=85 C
+2017-08-23T22:00:41 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T22:02:29 INFO car12 OBD snapshot speed=32 km/h rpm=2048 coolant=86 C
+2017-08-23T22:02:31 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T22:03:07 INFO car1 OBD snapshot speed=0 km/h rpm=1003 coolant=84 C
+2017-08-23T22:05:09 INFO car12 OBD snapshot speed=48 km/h rpm=1206 coolant=84 C
+2017-08-23T22:05:44 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T22:05:48 INFO car1 OBD snapshot speed=8 km/h rpm=1018 coolant=83 C
+2017-08-23T22:07:50 INFO car12 OBD snapshot speed=0 km/h rpm=741 coolant=86 C
+2017-08-23T22:08:28 INFO car1 OBD snapshot speed=0 km/h rpm=1034 coolant=83 C
+2017-08-23T22:08:52 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T22:10:08 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T22:10:30 INFO car12 OBD snapshot speed=10 km/h rpm=805 coolant=85 C
+2017-08-23T22:11:29 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T22:12:58 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T22:13:11 INFO car12 OBD snapshot speed=19 km/h rpm=1010 coolant=94 C
+2017-08-23T22:14:37 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T22:15:51 INFO car12 OBD snapshot speed=2 km/h rpm=845 coolant=98 C
+2017-08-23T22:16:04 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T22:17:47 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T22:19:17 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T22:20:58 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T22:22:55 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T22:24:35 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T22:26:36 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T22:28:27 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T22:30:43 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T22:31:58 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T22:33:49 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T22:36:31 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T22:38:18 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-23T23:54:37 INFO car12 OBD snapshot speed=6 km/h rpm=817 coolant=70 C
+2017-08-23T23:56:57 INFO car12 OBD snapshot speed=24 km/h rpm=912 coolant=83 C
+2017-08-23T23:59:38 INFO car12 OBD snapshot speed=41 km/h rpm=1452 coolant=86 C
+2017-08-24T00:02:07 INFO car12 OBD snapshot speed=66 km/h rpm=1859 coolant=84 C
+2017-08-24T00:04:35 INFO car12 OBD snapshot speed=80 km/h rpm=2256 coolant=84 C
+2017-08-24T00:06:56 INFO car12 OBD snapshot speed=0 km/h rpm=748 coolant=86 C
+2017-08-24T00:09:36 INFO car12 OBD snapshot speed=74 km/h rpm=2260 coolant=84 C
+2017-08-24T00:12:05 INFO car12 OBD snapshot speed=45 km/h rpm=1572 coolant=84 C
+2017-08-24T00:14:21 INFO car12 OBD snapshot speed=34 km/h rpm=1686 coolant=86 C
+2017-08-24T00:16:49 INFO car12 OBD snapshot speed=n/a km/h rpm=1313 coolant=87 C
+2017-08-24T00:19:14 INFO car12 OBD snapshot speed=29 km/h rpm=1118 coolant=85 C
+2017-08-24T00:21:54 INFO car12 OBD snapshot speed=0 km/h rpm=778 coolant=86 C
+2017-08-24T00:55:38 ERROR car9 DTC C0300
+2017-08-24T00:59:00 ERROR car9 DTC C0300
+2017-08-24T01:01:47 ERROR car9 DTC C0300
+2017-08-24T01:01:55 INFO car8 OBD snapshot speed=35 km/h rpm=1909 coolant=67 C
+2017-08-24T01:04:36 INFO car8 OBD snapshot speed=4 km/h rpm=947 coolant=81 C
+2017-08-24T01:04:48 ERROR car9 DTC C0300
+2017-08-24T01:07:24 INFO car8 OBD snapshot speed=38 km/h rpm=1887 coolant=83 C
+2017-08-24T01:07:28 ERROR car9 DTC C0300
+2017-08-24T01:10:08 INFO car8 OBD snapshot speed=28 km/h rpm=1861 coolant=91 C
+2017-08-24T01:10:09 ERROR car9 DTC C0300
+2017-08-24T01:12:49 ERROR car9 DTC C0300
+2017-08-24T01:15:29 ERROR car9 DTC C0300
+2017-08-24T01:18:09 ERROR car9 DTC C0300
+2017-08-24T01:18:43 INFO car1 OBD snapshot speed=51 km/h rpm=1732 coolant=70 C
+2017-08-24T01:21:24 INFO car1 OBD snapshot speed=54 km/h rpm=2157 coolant=84 C
+2017-08-24T01:24:04 INFO car1 OBD snapshot speed=57 km/h rpm=1805 coolant=81 C
+2017-08-24T01:26:45 INFO car1 OBD snapshot speed=62 km/h rpm=1814 coolant=83 C
+2017-08-24T01:29:25 INFO car1 OBD snapshot speed=20 km/h rpm=1151 coolant=83 C
+2017-08-24T02:10:02 ERROR car9 DTC C0300
+2017-08-24T02:12:42 ERROR car9 DTC C0300
+2017-08-24T02:15:22 ERROR car9 DTC C0300
+2017-08-24T02:18:58 INFO car9 OBD snapshot speed=n/a km/h rpm=n/a coolant=n/a C
+2017-08-24T11:06:27 ERROR car6 DTC P0133
+2017-08-24T11:08:27 ERROR car6 DTC P0133
+2017-08-24T11:09:22 INFO car8 OBD snapshot speed=20 km/h rpm=1326 coolant=42 C
+2017-08-24T11:10:27 ERROR car6 DTC P0133
+2017-08-24T11:12:02 INFO car8 OBD snapshot speed=39 km/h rpm=2201 coolant=69 C
+2017-08-24T11:12:27 ERROR car6 DTC P0133
+2017-08-24T11:12:32 ERROR car9 DTC C0300
+2017-08-24T11:14:28 ERROR car6 DTC P0133
+2017-08-24T11:14:42 INFO car8 OBD snapshot speed=0 km/h rpm=908 coolant=81 C
+2017-08-24T11:15:12 ERROR car9 DTC C0300
+2017-08-24T11:16:28 ERROR car6 DTC P0133
+2017-08-24T11:17:22 INFO car8 OBD snapshot speed=0 km/h rpm=892 coolant=87 C
+2017-08-24T11:17:52 ERROR car9 DTC C0300
+2017-08-24T11:18:28 ERROR car6 DTC P0133
+2017-08-24T11:20:10 INFO car8 OBD snapshot speed=0 km/h rpm=895 coolant=90 C
+2017-08-24T11:20:28 ERROR car6 DTC P0133
+2017-08-24T11:20:33 ERROR car9 DTC C0300
+2017-08-24T11:22:28 ERROR car6 DTC P0133
+2017-08-24T11:23:07 INFO car8 OBD snapshot speed=37 km/h rpm=2178 coolant=95 C
+2017-08-24T11:23:13 ERROR car9 DTC C0300
+2017-08-24T11:24:28 ERROR car6 DTC P0133
+2017-08-24T11:25:54 ERROR car9 DTC C0300
+2017-08-24T11:26:01 INFO car8 OBD snapshot speed=19 km/h rpm=901 coolant=97 C
+2017-08-24T11:26:29 ERROR car6 DTC P0133
+2017-08-24T11:28:29 ERROR car6 DTC P0133
+2017-08-24T11:28:34 ERROR car9 DTC C0300
+2017-08-24T11:28:53 INFO car8 OBD snapshot speed=59 km/h rpm=2047 coolant=100 C
+2017-08-24T11:30:29 ERROR car6 DTC P0133
+2017-08-24T11:31:14 ERROR car9 DTC C0300
+2017-08-24T11:31:41 INFO car8 OBD snapshot speed=27 km/h rpm=2020 coolant=93 C
+2017-08-24T11:32:29 ERROR car6 DTC P0133
+2017-08-24T11:33:55 ERROR car9 DTC C0300
+2017-08-24T11:34:38 INFO car8 OBD snapshot speed=48 km/h rpm=2299 coolant=98 C
+2017-08-24T11:37:27 INFO car8 OBD snapshot speed=40 km/h rpm=912 coolant=94 C
+2017-08-24T11:40:18 INFO car8 OBD snapshot speed=14 km/h rpm=1285 coolant=98 C
+2017-08-24T11:43:11 INFO car8 OBD snapshot speed=29 km/h rpm=2073 coolant=97 C
+2017-08-24T11:46:02 INFO car8 OBD snapshot speed=0 km/h rpm=833 coolant=98 C
+2017-08-24T11:48:57 INFO car8 OBD snapshot speed=55 km/h rpm=2469 coolant=98 C
+2017-08-24T11:51:51 INFO car8 OBD snapshot speed=0 km/h rpm=905 coolant=100 C
+2017-08-24T11:55:23 INFO car8 OBD snapshot speed=30 km/h rpm=1505 coolant=91 C
+2017-08-24T11:59:39 INFO car8 OBD snapshot speed=46 km/h rpm=1957 coolant=82 C
+2017-08-24T16:08:58 INFO car8 OBD snapshot speed=5 km/h rpm=1050 coolant=63 C
+2017-08-24T16:27:39 INFO car1 OBD snapshot speed=15 km/h rpm=1310 coolant=68 C
+2017-08-24T16:30:24 INFO car1 OBD snapshot speed=17 km/h rpm=1837 coolant=79 C
+2017-08-24T16:33:38 INFO car1 OBD snapshot speed=31 km/h rpm=1897 coolant=81 C
+2017-08-24T16:36:47 INFO car1 OBD snapshot speed=3 km/h rpm=1117 coolant=81 C
+2017-08-24T16:39:51 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=88 C
+2017-08-24T16:43:04 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=87 C
+2017-08-24T16:45:59 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=85 C
+2017-08-24T18:23:59 INFO car2 OBD snapshot speed=37 km/h rpm=1998 coolant=91 C
+2017-08-24T18:25:31 INFO car2 OBD snapshot speed=0 km/h rpm=890 coolant=90 C
+2017-08-24T18:27:04 INFO car2 OBD snapshot speed=5 km/h rpm=927 coolant=91 C
+2017-08-24T18:28:28 INFO car2 OBD snapshot speed=0 km/h rpm=902 coolant=91 C
+2017-08-24T18:30:13 INFO car2 OBD snapshot speed=0 km/h rpm=894 coolant=91 C
+2017-08-24T18:32:05 INFO car2 OBD snapshot speed=15 km/h rpm=1525 coolant=92 C
+2017-08-24T18:33:42 INFO car2 OBD snapshot speed=12 km/h rpm=895 coolant=93 C
+2017-08-24T19:22:02 INFO car8 OBD snapshot speed=20 km/h rpm=1435 coolant=47 C
+2017-08-24T19:24:43 INFO car8 OBD snapshot speed=46 km/h rpm=2018 coolant=79 C
+2017-08-24T19:27:23 INFO car8 OBD snapshot speed=61 km/h rpm=892 coolant=85 C
+2017-08-24T19:30:04 INFO car8 OBD snapshot speed=0 km/h rpm=840 coolant=90 C
+2017-08-24T19:32:52 INFO car8 OBD snapshot speed=40 km/h rpm=2131 coolant=95 C
+2017-08-24T21:23:43 ERROR car9 DTC C0300
+2017-08-24T21:26:23 ERROR car9 DTC C0300
+2017-08-24T21:29:04 ERROR car9 DTC C0300
+2017-08-24T21:32:08 ERROR car9 DTC C0300
+2017-08-24T21:35:04 ERROR car9 DTC C0300
+2017-08-24T21:45:02 INFO car9 OBD snapshot speed=n/a km/h rpm=n/a coolant=n/a C
+2017-08-24T22:19:05 INFO car1 OBD snapshot speed=40 km/h rpm=1422 coolant=59 C
+2017-08-24T22:21:56 INFO car1 OBD snapshot speed=32 km/h rpm=1937 coolant=84 C
+2017-08-24T22:24:58 INFO car1 OBD snapshot speed=40 km/h rpm=1732 coolant=80 C
+2017-08-24T22:28:10 INFO car1 OBD snapshot speed=28 km/h rpm=1374 coolant=81 C
+2017-08-24T22:31:23 INFO car1 OBD snapshot speed=47 km/h rpm=2973 coolant=80 C
+2017-08-24T22:34:14 INFO car1 OBD snapshot speed=35 km/h rpm=1507 coolant=85 C
+2017-08-24T22:34:14 INFO car7 OBD snapshot speed=0 km/h rpm=1162 coolant=45 C
+2017-08-24T22:37:18 INFO car1 OBD snapshot speed=31 km/h rpm=1811 coolant=83 C
+2017-08-24T22:39:58 INFO car7 OBD snapshot speed=0 km/h rpm=1658 coolant=70 C
+2017-08-24T23:05:36 INFO car12 OBD snapshot speed=35 km/h rpm=1857 coolant=86 C
+2017-08-24T23:08:17 INFO car12 OBD snapshot speed=0 km/h rpm=700 coolant=86 C
+2017-08-24T23:18:04 INFO car12 OBD snapshot speed=10 km/h rpm=1139 coolant=85 C
+2017-08-24T23:20:45 INFO car12 OBD snapshot speed=11 km/h rpm=1238 coolant=85 C
+2017-08-24T23:23:41 INFO car12 OBD snapshot speed=0 km/h rpm=756 coolant=86 C
+2017-08-25T00:28:58 INFO car7 OBD snapshot speed=0 km/h rpm=1533 coolant=68 C
+2017-08-25T00:32:48 INFO car7 OBD snapshot speed=0 km/h rpm=1023 coolant=74 C
+2017-08-25T01:02:18 INFO car8 OBD snapshot speed=0 km/h rpm=929 coolant=66 C
+2017-08-25T01:04:25 ERROR car9 DTC C0300
+2017-08-25T01:04:58 INFO car8 OBD snapshot speed=41 km/h rpm=2276 coolant=81 C
+2017-08-25T01:07:10 ERROR car9 DTC C0300
+2017-08-25T01:07:38 INFO car8 OBD snapshot speed=34 km/h rpm=1366 coolant=81 C
+2017-08-25T01:09:51 ERROR car9 DTC C0300
+2017-08-25T01:10:25 INFO car8 OBD snapshot speed=7 km/h rpm=834 coolant=90 C
+2017-08-25T01:10:45 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T01:12:31 ERROR car9 DTC C0300
+2017-08-25T01:13:10 INFO car8 OBD snapshot speed=0 km/h rpm=899 coolant=94 C
+2017-08-25T01:13:50 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T01:15:11 ERROR car9 DTC C0300
+2017-08-25T01:15:58 INFO car8 OBD snapshot speed=0 km/h rpm=896 coolant=99 C
+2017-08-25T01:16:38 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T01:18:52 INFO car8 OBD snapshot speed=38 km/h rpm=1948 coolant=97 C
+2017-08-25T01:20:45 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T01:21:47 INFO car8 OBD snapshot speed=0 km/h rpm=903 coolant=90 C
+2017-08-25T01:24:37 INFO car8 OBD snapshot speed=43 km/h rpm=2057 coolant=91 C
+2017-08-25T01:26:46 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T01:27:25 INFO car8 OBD snapshot speed=49 km/h rpm=1598 coolant=81 C
+2017-08-25T01:28:15 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T01:30:15 INFO car8 OBD snapshot speed=15 km/h rpm=935 coolant=94 C
+2017-08-25T01:33:08 INFO car8 OBD snapshot speed=0 km/h rpm=902 coolant=95 C
+2017-08-25T01:35:57 INFO car8 OBD snapshot speed=0 km/h rpm=829 coolant=96 C
+2017-08-25T01:36:02 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T01:37:22 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T01:38:43 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T01:38:46 INFO car8 OBD snapshot speed=26 km/h rpm=1639 coolant=98 C
+2017-08-25T01:40:03 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T01:41:23 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T01:42:43 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T01:44:21 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T01:46:35 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T01:51:25 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T01:57:25 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T02:03:54 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T02:10:23 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T02:13:05 ERROR car9 DTC C0300
+2017-08-25T02:15:46 ERROR car9 DTC C0300
+2017-08-25T02:18:26 ERROR car9 DTC C0300
+2017-08-25T02:18:33 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T02:21:06 ERROR car9 DTC C0300
+2017-08-25T02:27:48 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T02:29:45 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T02:31:05 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T02:32:25 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T02:33:45 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T02:35:05 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T02:36:25 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T02:37:45 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T02:39:06 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T02:40:26 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T02:41:46 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T02:43:06 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T02:44:26 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T02:45:46 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T02:47:35 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T02:56:26 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T03:01:36 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T03:10:43 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T03:17:41 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T03:26:52 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T03:31:28 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T03:39:43 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T03:50:01 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T04:01:40 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T04:03:44 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T04:13:11 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T04:21:09 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T04:34:01 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T04:47:14 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T04:52:40 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T05:00:14 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T05:01:34 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T05:02:54 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T05:10:26 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T05:20:23 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T05:32:25 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T05:42:28 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T06:01:52 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T06:15:32 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T06:30:34 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T06:47:19 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T07:01:31 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T07:15:26 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T07:46:11 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T08:03:55 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T08:12:18 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T08:30:05 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T08:41:57 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T09:00:10 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T09:01:30 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T09:05:53 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T09:08:54 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T09:10:14 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T09:11:34 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T09:12:54 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T09:14:15 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T09:15:35 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T09:16:55 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T09:18:15 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T09:19:35 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T09:20:55 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T09:22:16 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T09:23:36 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T09:24:56 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T09:26:16 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T09:28:40 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T09:42:11 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T09:45:59 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T09:49:36 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T09:51:48 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T09:53:08 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T09:58:18 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T10:00:58 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T10:02:37 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T10:07:45 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T10:09:49 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T10:14:18 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T10:17:42 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T10:23:29 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T10:27:11 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T10:30:51 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T10:34:19 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T10:38:48 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T10:44:48 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T10:48:16 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T10:49:33 INFO car8 OBD snapshot speed=10 km/h rpm=1110 coolant=39 C
+2017-08-25T10:52:13 INFO car8 OBD snapshot speed=0 km/h rpm=923 coolant=67 C
+2017-08-25T10:52:21 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T10:54:51 ERROR car9 DTC C0300
+2017-08-25T10:54:53 INFO car8 OBD snapshot speed=25 km/h rpm=1708 coolant=81 C
+2017-08-25T10:56:53 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T10:57:33 INFO car8 OBD snapshot speed=0 km/h rpm=898 coolant=87 C
+2017-08-25T10:57:43 ERROR car9 DTC C0300
+2017-08-25T11:00:14 INFO car8 OBD snapshot speed=7 km/h rpm=1687 coolant=90 C
+2017-08-25T11:00:23 ERROR car9 DTC C0300
+2017-08-25T11:01:02 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T11:02:54 INFO car8 OBD snapshot speed=30 km/h rpm=2215 coolant=84 C
+2017-08-25T11:03:04 ERROR car9 DTC C0300
+2017-08-25T11:04:51 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T11:05:34 INFO car8 OBD snapshot speed=0 km/h rpm=855 coolant=97 C
+2017-08-25T11:05:44 ERROR car9 DTC C0300
+2017-08-25T11:08:14 INFO car8 OBD snapshot speed=15 km/h rpm=900 coolant=100 C
+2017-08-25T11:08:15 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T11:08:25 ERROR car9 DTC C0300
+2017-08-25T11:09:40 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T11:10:54 INFO car8 OBD snapshot speed=0 km/h rpm=896 coolant=102 C
+2017-08-25T11:11:00 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T11:11:05 ERROR car9 DTC C0300
+2017-08-25T11:12:20 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T11:13:34 INFO car8 OBD snapshot speed=33 km/h rpm=1913 coolant=100 C
+2017-08-25T11:13:40 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T11:13:46 ERROR car9 DTC C0300
+2017-08-25T11:15:01 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T11:16:14 INFO car8 OBD snapshot speed=35 km/h rpm=1858 coolant=95 C
+2017-08-25T11:16:21 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T11:16:26 ERROR car9 DTC C0300
+2017-08-25T11:18:21 ERROR car6 DTC P0133
+2017-08-25T11:18:51 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T11:18:58 INFO car8 OBD snapshot speed=18 km/h rpm=966 coolant=99 C
+2017-08-25T11:19:07 ERROR car9 DTC C0300
+2017-08-25T11:19:54 ERROR car6 DTC P0133
+2017-08-25T11:20:11 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T11:21:24 ERROR car6 DTC P0133
+2017-08-25T11:21:38 INFO car8 OBD snapshot speed=23 km/h rpm=978 coolant=101 C
+2017-08-25T11:21:47 INFO car9 OBD snapshot speed=n/a km/h rpm=n/a coolant=n/a C
+2017-08-25T11:22:42 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T11:22:54 ERROR car6 DTC P0133
+2017-08-25T11:24:18 INFO car8 OBD snapshot speed=7 km/h rpm=897 coolant=102 C
+2017-08-25T11:24:24 ERROR car6 DTC P0133
+2017-08-25T11:25:54 ERROR car6 DTC P0133
+2017-08-25T11:26:15 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T11:26:59 INFO car8 OBD snapshot speed=0 km/h rpm=900 coolant=98 C
+2017-08-25T11:27:24 ERROR car6 DTC P0133
+2017-08-25T11:28:54 ERROR car6 DTC P0133
+2017-08-25T11:29:28 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T11:30:24 ERROR car6 DTC P0133
+2017-08-25T11:30:28 INFO car8 OBD snapshot speed=53 km/h rpm=1795 coolant=87 C
+2017-08-25T11:31:54 ERROR car6 DTC P0133
+2017-08-25T11:33:20 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T11:34:03 INFO car8 OBD snapshot speed=0 km/h rpm=916 coolant=95 C
+2017-08-25T11:37:44 INFO car8 OBD snapshot speed=72 km/h rpm=2579 coolant=86 C
+2017-08-25T11:41:22 INFO car8 OBD snapshot speed=30 km/h rpm=2060 coolant=90 C
+2017-08-25T11:42:16 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T11:46:12 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T11:47:49 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T11:49:20 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T11:50:40 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T11:53:15 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T11:56:29 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T11:58:49 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T12:01:52 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T12:03:47 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T12:05:07 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T12:07:40 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T12:10:22 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T12:14:59 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T12:17:06 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T12:24:09 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T12:32:43 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T12:37:06 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T12:58:14 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T13:26:49 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T13:35:39 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T13:37:00 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T13:38:49 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T13:47:39 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T13:56:10 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T14:06:18 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T14:15:00 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T14:41:00 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T14:54:03 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T14:56:00 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T14:58:49 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T15:05:07 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T15:07:10 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T15:17:51 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T15:26:14 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T15:36:42 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T15:38:04 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T15:42:49 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T15:44:09 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T15:46:45 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T15:48:05 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T15:49:25 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T15:50:45 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T15:53:44 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T15:55:22 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T16:00:08 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T16:03:31 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T16:09:02 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T16:14:20 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T16:20:47 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T16:26:16 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T16:27:36 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T16:28:56 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T16:30:23 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T16:32:18 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T16:34:12 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T16:39:30 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T16:44:50 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T16:48:00 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T16:51:55 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T16:56:08 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T16:58:39 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T17:01:02 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T17:03:10 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T17:05:25 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T17:10:38 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T17:12:54 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T17:17:32 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T17:23:57 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T17:25:59 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T17:31:37 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T17:33:29 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T17:34:49 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T17:36:09 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T17:37:29 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T17:40:26 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T17:44:03 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T17:45:55 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T17:49:05 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T17:53:29 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T17:54:55 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T17:56:15 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T17:57:35 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T17:58:55 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T18:00:16 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T18:01:36 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T18:02:56 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T18:04:16 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T18:05:36 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T18:06:56 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T18:08:16 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T18:09:36 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T18:10:57 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T18:12:17 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T18:13:37 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T18:16:48 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T18:26:17 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T18:33:22 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T18:41:32 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T18:47:28 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T18:51:09 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T18:57:16 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T18:59:11 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:01:38 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:03:31 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:04:51 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:06:11 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:07:32 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:08:52 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:10:12 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:11:32 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:12:52 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:14:13 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:16:33 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:19:17 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:21:53 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:23:49 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:25:09 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:28:05 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:29:25 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:30:45 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:32:05 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:33:27 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:34:47 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:36:07 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:37:37 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:42:01 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:44:52 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:47:20 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:51:08 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:54:44 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T19:59:52 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T20:03:08 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T20:09:33 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T20:13:39 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T20:15:19 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T20:18:52 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T20:24:54 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T20:30:29 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T20:32:18 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T20:35:59 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T20:40:09 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T20:43:25 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T20:47:10 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T20:49:55 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T20:51:46 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T20:53:42 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T20:56:48 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-25T23:11:39 INFO car7 OBD snapshot speed=39 km/h rpm=1793 coolant=64 C
+2017-08-25T23:18:11 INFO car7 OBD snapshot speed=21 km/h rpm=1317 coolant=74 C
+2017-08-25T23:21:10 INFO car7 OBD snapshot speed=0 km/h rpm=893 coolant=76 C
+2017-08-26T00:09:56 INFO car8 OBD snapshot speed=42 km/h rpm=2281 coolant=71 C
+2017-08-26T00:10:32 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T00:12:36 INFO car8 OBD snapshot speed=26 km/h rpm=1610 coolant=79 C
+2017-08-26T00:13:31 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T00:15:04 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T00:15:17 INFO car8 OBD snapshot speed=62 km/h rpm=1986 coolant=87 C
+2017-08-26T00:17:24 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T00:17:58 INFO car8 OBD snapshot speed=39 km/h rpm=2132 coolant=83 C
+2017-08-26T00:20:41 INFO car8 OBD snapshot speed=0 km/h rpm=917 coolant=90 C
+2017-08-26T00:20:55 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T00:22:15 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T00:23:23 INFO car8 OBD snapshot speed=45 km/h rpm=2207 coolant=88 C
+2017-08-26T00:24:06 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T00:25:29 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T00:27:28 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T00:30:05 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T00:32:10 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T00:34:04 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T00:35:33 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T00:37:00 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T00:40:58 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T00:44:48 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T00:47:24 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T00:51:51 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T00:55:58 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T00:57:19 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T00:58:48 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T01:00:57 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T01:02:17 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T01:03:37 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T01:06:11 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T01:07:47 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T01:10:49 ERROR car9 DTC C0300
+2017-08-26T01:13:30 ERROR car9 DTC C0300
+2017-08-26T01:14:07 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T01:15:30 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T01:16:10 ERROR car9 DTC C0300
+2017-08-26T01:17:00 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T01:18:50 ERROR car9 DTC C0300
+2017-08-26T01:21:17 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T01:21:31 ERROR car9 DTC C0300
+2017-08-26T01:24:31 ERROR car9 DTC C0300
+2017-08-26T01:24:37 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T01:25:57 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T01:27:12 ERROR car9 DTC C0300
+2017-08-26T01:27:18 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T01:28:41 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T01:31:56 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T01:36:02 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T01:37:22 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T01:38:42 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T01:41:32 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T01:44:21 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T01:45:45 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T01:47:06 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-26T02:29:43 ERROR car9 DTC C0300
+2017-08-26T02:32:23 ERROR car9 DTC C0300
+2017-08-26T02:35:04 ERROR car9 DTC C0300
+2017-08-26T02:37:44 ERROR car9 DTC C0300
+2017-08-26T02:40:24 ERROR car9 DTC C0300
+2017-08-26T02:43:04 ERROR car9 DTC C0300
+2017-08-26T02:45:45 ERROR car9 DTC C0300
+2017-08-26T02:48:25 ERROR car9 DTC C0300
+2017-08-26T02:51:06 ERROR car9 DTC C0300
+2017-08-26T14:29:53 ERROR car9 DTC C0300
+2017-08-26T14:32:41 ERROR car9 DTC C0300
+2017-08-26T14:35:22 ERROR car9 DTC C0300
+2017-08-26T14:35:29 INFO car7 OBD snapshot speed=0 km/h rpm=821 coolant=64 C
+2017-08-26T14:38:02 ERROR car9 DTC C0300
+2017-08-26T14:40:42 ERROR car9 DTC C0300
+2017-08-26T14:43:23 ERROR car9 DTC C0300
+2017-08-26T14:46:03 ERROR car9 DTC C0300
+2017-08-26T14:48:44 ERROR car9 DTC C0300
+2017-08-26T14:51:24 ERROR car9 DTC C0300
+2017-08-26T14:54:05 ERROR car9 DTC C0300
+2017-08-26T14:56:45 ERROR car9 DTC C0300
+2017-08-26T14:59:37 INFO car7 OBD snapshot speed=0 km/h rpm=845 coolant=77 C
+2017-08-26T15:03:15 INFO car7 OBD snapshot speed=n/a km/h rpm=2248 coolant=77 C
+2017-08-26T15:08:19 INFO car7 OBD snapshot speed=0 km/h rpm=2471 coolant=80 C
+2017-08-26T15:11:37 INFO car7 OBD snapshot speed=0 km/h rpm=917 coolant=82 C
+2017-08-26T15:14:49 INFO car7 OBD snapshot speed=67 km/h rpm=2955 coolant=79 C
+2017-08-26T15:19:06 INFO car7 OBD snapshot speed=90 km/h rpm=2577 coolant=80 C
+2017-08-26T15:23:30 INFO car7 OBD snapshot speed=86 km/h rpm=2443 coolant=80 C
+2017-08-26T15:27:26 INFO car7 OBD snapshot speed=0 km/h rpm=853 coolant=80 C
+2017-08-26T16:10:29 INFO car12 OBD snapshot speed=18 km/h rpm=1332 coolant=85 C
+2017-08-26T16:13:02 INFO car12 OBD snapshot speed=49 km/h rpm=1550 coolant=86 C
+2017-08-26T16:15:42 INFO car12 OBD snapshot speed=12 km/h rpm=1063 coolant=86 C
+2017-08-26T16:18:23 INFO car12 OBD snapshot speed=3 km/h rpm=770 coolant=85 C
+2017-08-26T16:21:03 INFO car12 OBD snapshot speed=76 km/h rpm=2161 coolant=84 C
+2017-08-26T16:23:28 INFO car12 OBD snapshot speed=n/a km/h rpm=2666 coolant=83 C
+2017-08-26T16:26:04 INFO car12 OBD snapshot speed=41 km/h rpm=1619 coolant=85 C
+2017-08-26T16:28:37 INFO car12 OBD snapshot speed=2 km/h rpm=862 coolant=87 C
+2017-08-26T17:05:09 INFO car12 OBD snapshot speed=3 km/h rpm=1306 coolant=85 C
+2017-08-26T17:07:49 INFO car12 OBD snapshot speed=64 km/h rpm=1801 coolant=86 C
+2017-08-26T17:10:30 INFO car12 OBD snapshot speed=0 km/h rpm=773 coolant=87 C
+2017-08-26T17:13:10 INFO car12 OBD snapshot speed=0 km/h rpm=n/a coolant=87 C
+2017-08-26T19:55:36 ERROR car9 DTC C0300
+2017-08-26T19:58:37 ERROR car9 DTC C0300
+2017-08-26T20:01:42 ERROR car9 DTC C0300
+2017-08-26T20:04:22 ERROR car9 DTC C0300
+2017-08-26T20:07:02 ERROR car9 DTC C0300
+2017-08-27T02:26:01 ERROR car9 DTC C0300
+2017-08-27T02:28:41 ERROR car9 DTC C0300
+2017-08-27T14:16:59 ERROR car9 DTC C0300
+2017-08-27T14:19:39 ERROR car9 DTC C0300
+2017-08-27T14:22:20 ERROR car9 DTC C0300
+2017-08-27T14:25:00 ERROR car9 DTC C0300
+2017-08-27T14:27:40 ERROR car9 DTC C0300
+2017-08-27T14:30:21 ERROR car9 DTC C0300
+2017-08-27T14:33:01 ERROR car9 DTC C0300
+2017-08-27T16:27:48 INFO car1 OBD snapshot speed=22 km/h rpm=1119 coolant=59 C
+2017-08-27T16:30:28 INFO car1 OBD snapshot speed=44 km/h rpm=1457 coolant=83 C
+2017-08-27T16:33:09 INFO car1 OBD snapshot speed=33 km/h rpm=1943 coolant=79 C
+2017-08-27T16:35:49 INFO car1 OBD snapshot speed=53 km/h rpm=1689 coolant=80 C
+2017-08-27T16:38:30 INFO car1 OBD snapshot speed=41 km/h rpm=2406 coolant=82 C
+2017-08-27T16:41:10 INFO car1 OBD snapshot speed=17 km/h rpm=1587 coolant=81 C
+2017-08-27T18:58:29 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=53 C
+2017-08-27T19:01:54 INFO car1 OBD snapshot speed=0 km/h rpm=1010 coolant=62 C
+2017-08-27T19:04:53 INFO car1 OBD snapshot speed=32 km/h rpm=1413 coolant=85 C
+2017-08-27T19:07:36 INFO car1 OBD snapshot speed=65 km/h rpm=1961 coolant=79 C
+2017-08-27T19:11:09 INFO car1 OBD snapshot speed=56 km/h rpm=2239 coolant=81 C
+2017-08-27T19:14:39 INFO car1 OBD snapshot speed=57 km/h rpm=1693 coolant=81 C
+2017-08-27T19:17:48 INFO car1 OBD snapshot speed=50 km/h rpm=1791 coolant=82 C
+2017-08-27T19:21:08 INFO car1 OBD snapshot speed=0 km/h rpm=1103 coolant=80 C
+2017-08-27T20:03:12 INFO car7 OBD snapshot speed=0 km/h rpm=872 coolant=68 C
+2017-08-27T20:03:36 INFO car7 OBD snapshot speed=0 km/h rpm=881 coolant=70 C
+2017-08-27T20:11:13 INFO car7 OBD snapshot speed=2 km/h rpm=893 coolant=74 C
+2017-08-27T20:11:49 INFO car7 OBD snapshot speed=0 km/h rpm=1021 coolant=73 C
+2017-08-27T20:14:30 ERROR car9 DTC C0300
+2017-08-27T20:17:11 ERROR car9 DTC C0300
+2017-08-27T20:17:49 INFO car7 OBD snapshot speed=21 km/h rpm=1052 coolant=89 C
+2017-08-27T20:19:51 ERROR car9 DTC C0300
+2017-08-27T20:22:01 INFO car7 OBD snapshot speed=8 km/h rpm=913 coolant=99 C
+2017-08-27T20:22:32 ERROR car9 DTC C0300
+2017-08-27T20:23:37 INFO car7 OBD snapshot speed=65 km/h rpm=1915 coolant=89 C
+2017-08-27T20:25:12 ERROR car9 DTC C0300
+2017-08-27T20:27:53 ERROR car9 DTC C0300
+2017-08-27T20:28:50 INFO car7 OBD snapshot speed=0 km/h rpm=974 coolant=89 C
+2017-08-27T20:30:33 ERROR car9 DTC C0300
+2017-08-27T20:33:14 INFO car9 OBD snapshot speed=n/a km/h rpm=n/a coolant=n/a C
+2017-08-27T20:34:02 INFO car7 OBD snapshot speed=79 km/h rpm=2319 coolant=93 C
+2017-08-27T22:21:24 INFO car12 OBD snapshot speed=79 km/h rpm=2348 coolant=84 C
+2017-08-27T22:24:01 INFO car12 OBD snapshot speed=68 km/h rpm=1940 coolant=84 C
+2017-08-27T22:26:41 INFO car12 OBD snapshot speed=12 km/h rpm=1459 coolant=86 C
+2017-08-27T22:29:22 INFO car12 OBD snapshot speed=0 km/h rpm=n/a coolant=87 C
+2017-08-27T23:17:23 ERROR car9 DTC C0300
+2017-08-27T23:20:04 ERROR car9 DTC C0300
+2017-08-27T23:22:44 ERROR car9 DTC C0300
+2017-08-27T23:25:25 ERROR car9 DTC C0300
+2017-08-27T23:28:21 ERROR car9 DTC C0300
+2017-08-27T23:33:14 INFO car9 OBD snapshot speed=n/a km/h rpm=n/a coolant=n/a C
+2017-08-28T02:21:56 INFO car12 OBD snapshot speed=0 km/h rpm=1794 coolant=69 C
+2017-08-28T02:24:05 ERROR car9 DTC C0300
+2017-08-28T02:26:46 ERROR car9 DTC C0300
+2017-08-28T02:28:00 INFO car12 OBD snapshot speed=26 km/h rpm=1382 coolant=87 C
+2017-08-28T02:29:26 ERROR car9 DTC C0300
+2017-08-28T02:32:06 ERROR car9 DTC C0300
+2017-08-28T02:34:13 INFO car12 OBD snapshot speed=19 km/h rpm=955 coolant=85 C
+2017-08-28T10:50:42 INFO car12 OBD snapshot speed=30 km/h rpm=1731 coolant=84 C
+2017-08-28T10:52:04 INFO car8 OBD snapshot speed=28 km/h rpm=1722 coolant=48 C
+2017-08-28T10:53:15 INFO car12 OBD snapshot speed=85 km/h rpm=2564 coolant=84 C
+2017-08-28T10:54:45 INFO car8 OBD snapshot speed=0 km/h rpm=923 coolant=67 C
+2017-08-28T10:55:47 INFO car12 OBD snapshot speed=0 km/h rpm=758 coolant=85 C
+2017-08-28T10:57:25 INFO car8 OBD snapshot speed=0 km/h rpm=904 coolant=80 C
+2017-08-28T10:58:28 INFO car12 OBD snapshot speed=0 km/h rpm=750 coolant=87 C
+2017-08-28T11:00:05 INFO car8 OBD snapshot speed=19 km/h rpm=1512 coolant=86 C
+2017-08-28T11:01:08 INFO car12 OBD snapshot speed=95 km/h rpm=2764 coolant=82 C
+2017-08-28T11:02:45 INFO car8 OBD snapshot speed=0 km/h rpm=896 coolant=92 C
+2017-08-28T11:03:45 INFO car12 OBD snapshot speed=54 km/h rpm=1715 coolant=85 C
+2017-08-28T11:05:25 INFO car8 OBD snapshot speed=27 km/h rpm=2228 coolant=92 C
+2017-08-28T11:06:20 INFO car12 OBD snapshot speed=0 km/h rpm=781 coolant=87 C
+2017-08-28T11:08:05 INFO car8 OBD snapshot speed=0 km/h rpm=903 coolant=91 C
+2017-08-28T11:10:30 INFO car12 OBD snapshot speed=23 km/h rpm=1733 coolant=91 C
+2017-08-28T11:10:45 INFO car8 OBD snapshot speed=6 km/h rpm=1741 coolant=95 C
+2017-08-28T11:13:25 INFO car8 OBD snapshot speed=4 km/h rpm=896 coolant=97 C
+2017-08-28T11:15:40 INFO car12 OBD snapshot speed=0 km/h rpm=756 coolant=96 C
+2017-08-28T11:16:05 INFO car8 OBD snapshot speed=35 km/h rpm=1469 coolant=100 C
+2017-08-28T11:17:18 ERROR car6 DTC P0133
+2017-08-28T11:18:32 ERROR car9 DTC C0300
+2017-08-28T11:18:45 INFO car8 OBD snapshot speed=29 km/h rpm=847 coolant=96 C
+2017-08-28T11:19:18 ERROR car6 DTC P0133
+2017-08-28T11:21:12 ERROR car9 DTC C0300
+2017-08-28T11:21:18 ERROR car6 DTC P0133
+2017-08-28T11:21:26 INFO car8 OBD snapshot speed=8 km/h rpm=1247 coolant=96 C
+2017-08-28T11:23:18 ERROR car6 DTC P0133
+2017-08-28T11:23:53 ERROR car9 DTC C0300
+2017-08-28T11:24:06 INFO car8 OBD snapshot speed=0 km/h rpm=903 coolant=96 C
+2017-08-28T11:25:18 ERROR car6 DTC P0133
+2017-08-28T11:26:33 ERROR car9 DTC C0300
+2017-08-28T11:26:46 INFO car8 OBD snapshot speed=35 km/h rpm=1892 coolant=96 C
+2017-08-28T11:27:18 ERROR car6 DTC P0133
+2017-08-28T11:29:13 ERROR car9 DTC C0300
+2017-08-28T11:29:19 ERROR car6 DTC P0133
+2017-08-28T11:29:26 INFO car8 OBD snapshot speed=55 km/h rpm=2762 coolant=96 C
+2017-08-28T11:31:19 ERROR car6 DTC P0133
+2017-08-28T11:31:54 ERROR car9 DTC C0300
+2017-08-28T11:32:06 INFO car8 OBD snapshot speed=0 km/h rpm=842 coolant=95 C
+2017-08-28T11:33:19 ERROR car6 DTC P0133
+2017-08-28T11:34:34 ERROR car9 DTC C0300
+2017-08-28T11:34:46 INFO car8 OBD snapshot speed=0 km/h rpm=901 coolant=96 C
+2017-08-28T11:35:19 ERROR car6 DTC P0133
+2017-08-28T11:37:15 ERROR car9 DTC C0300
+2017-08-28T11:37:19 ERROR car6 DTC P0133
+2017-08-28T11:37:26 INFO car8 OBD snapshot speed=16 km/h rpm=896 coolant=96 C
+2017-08-28T11:39:19 ERROR car6 DTC P0133
+2017-08-28T11:39:56 ERROR car9 DTC C0300
+2017-08-28T11:40:47 INFO car8 OBD snapshot speed=29 km/h rpm=1860 coolant=97 C
+2017-08-28T11:41:20 ERROR car6 DTC P0133
+2017-08-28T11:42:36 ERROR car9 DTC C0300
+2017-08-28T11:43:46 INFO car8 OBD snapshot speed=0 km/h rpm=839 coolant=98 C
+2017-08-28T11:45:17 ERROR car9 DTC C0300
+2017-08-28T11:46:39 INFO car8 OBD snapshot speed=33 km/h rpm=1439 coolant=98 C
+2017-08-28T11:47:57 INFO car9 OBD snapshot speed=n/a km/h rpm=n/a coolant=n/a C
+2017-08-28T11:49:33 INFO car8 OBD snapshot speed=74 km/h rpm=2645 coolant=88 C
+2017-08-28T11:52:41 INFO car8 OBD snapshot speed=54 km/h rpm=890 coolant=89 C
+2017-08-28T11:55:21 INFO car8 OBD snapshot speed=51 km/h rpm=864 coolant=95 C
+2017-08-28T11:58:07 INFO car8 OBD snapshot speed=40 km/h rpm=2042 coolant=92 C
+2017-08-28T19:13:28 INFO car8 OBD snapshot speed=52 km/h rpm=2594 coolant=82 C
+2017-08-28T19:16:08 INFO car8 OBD snapshot speed=41 km/h rpm=2055 coolant=87 C
+2017-08-28T19:18:48 INFO car8 OBD snapshot speed=66 km/h rpm=2340 coolant=85 C
+2017-08-28T19:21:28 INFO car8 OBD snapshot speed=41 km/h rpm=2035 coolant=90 C
+2017-08-28T19:24:10 INFO car8 OBD snapshot speed=5 km/h rpm=891 coolant=99 C
+2017-08-28T19:26:55 INFO car8 OBD snapshot speed=17 km/h rpm=1007 coolant=96 C
+2017-08-28T19:29:41 INFO car8 OBD snapshot speed=9 km/h rpm=1089 coolant=100 C
+2017-08-28T20:40:15 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:40:55 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:41:35 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:42:15 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:42:55 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:43:35 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:44:15 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:45:00 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:45:43 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:46:24 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:47:09 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:47:49 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:48:33 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:49:13 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:49:53 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:50:33 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:51:14 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:51:54 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:52:34 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:53:14 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:53:55 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:54:38 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:55:18 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:55:59 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:56:39 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:57:19 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:58:00 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:58:40 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T20:59:24 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:00:04 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:00:46 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:01:29 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:02:09 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:02:49 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:03:29 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:04:10 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:04:50 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:05:34 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:06:14 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:07:58 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:08:38 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:09:19 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:09:59 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:10:39 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:11:19 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:11:59 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:12:39 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:13:19 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:13:59 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:14:39 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:15:19 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:15:59 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:16:39 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:17:19 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:17:37 ERROR car9 DTC C0300
+2017-08-28T21:17:59 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:18:39 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:19:19 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:19:59 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:20:18 ERROR car9 DTC C0300
+2017-08-28T21:20:42 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:22:20 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:22:58 ERROR car9 DTC C0300
+2017-08-28T21:25:50 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:27:55 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:28:35 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:30:24 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:32:33 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:36:39 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:38:04 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:39:06 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:40:53 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:41:40 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:42:21 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:43:01 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:43:41 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:44:51 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:45:32 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:46:12 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:46:52 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:47:37 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:48:17 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:48:57 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:49:38 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:50:18 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:51:03 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:51:43 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:52:27 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:53:07 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:53:52 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:55:31 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:56:11 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:56:51 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:57:31 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:58:11 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T21:58:51 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:00:25 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:01:05 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:01:45 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:02:25 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:03:05 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:03:45 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:04:25 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:05:05 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:05:46 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:06:26 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:07:06 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:07:46 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:08:26 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:09:07 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:09:54 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:10:34 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:11:14 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:11:54 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:13:15 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:13:55 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:14:43 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:17:42 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:19:57 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:24:28 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:28:16 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:32:14 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:36:02 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:38:09 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:41:09 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:47:19 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:50:10 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:51:55 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T22:58:02 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:01:38 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:06:04 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:07:58 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:12:25 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:16:07 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:18:10 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:19:35 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:22:21 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:24:49 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:26:09 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:27:30 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:28:50 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:30:10 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:32:20 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:34:35 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:35:59 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:37:32 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:39:22 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:40:43 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:42:03 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:43:23 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:44:43 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:46:03 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:47:24 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:48:47 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:50:08 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:51:35 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:53:44 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:55:04 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:56:31 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-28T23:57:52 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-29T00:01:28 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-29T00:02:55 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-29T00:06:08 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-29T00:07:53 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-08-29T01:06:57 ERROR car9 DTC C0300
+2017-08-29T01:09:41 ERROR car9 DTC C0300
+2017-08-29T01:12:21 ERROR car9 DTC C0300
+2017-08-29T01:15:02 ERROR car9 DTC C0300
+2017-08-29T01:17:42 ERROR car9 DTC C0300
+2017-08-29T01:20:22 ERROR car9 DTC C0300
+2017-08-29T01:23:03 ERROR car9 DTC C0300
+2017-08-29T01:25:43 ERROR car9 DTC C0300
+2017-08-29T02:22:02 ERROR car9 DTC C0300
+2017-08-29T02:24:42 ERROR car9 DTC C0300
+2017-08-29T02:27:23 ERROR car9 DTC C0300
+2017-08-29T02:30:03 ERROR car9 DTC C0300
+2017-08-29T02:32:44 ERROR car9 DTC C0300
+2017-08-29T02:53:46 INFO car12 OBD snapshot speed=58 km/h rpm=1952 coolant=84 C
+2017-08-29T02:57:13 INFO car12 OBD snapshot speed=52 km/h rpm=1130 coolant=86 C
+2017-08-29T03:02:24 INFO car12 OBD snapshot speed=0 km/h rpm=n/a coolant=87 C
+2017-08-29T03:19:27 INFO car12 OBD snapshot speed=30 km/h rpm=966 coolant=85 C
+2017-08-29T03:22:15 INFO car12 OBD snapshot speed=42 km/h rpm=1775 coolant=86 C
+2017-08-29T03:24:35 INFO car12 OBD snapshot speed=39 km/h rpm=719 coolant=85 C
+2017-08-29T03:27:21 INFO car12 OBD snapshot speed=69 km/h rpm=2027 coolant=84 C
+2017-08-29T10:49:25 INFO car8 OBD snapshot speed=3 km/h rpm=1243 coolant=29 C
+2017-08-29T10:52:05 INFO car8 OBD snapshot speed=n/a km/h rpm=977 coolant=60 C
+2017-08-29T10:54:45 INFO car8 OBD snapshot speed=39 km/h rpm=1789 coolant=79 C
+2017-08-29T10:57:25 INFO car8 OBD snapshot speed=51 km/h rpm=1788 coolant=83 C
+2017-08-29T11:00:05 INFO car8 OBD snapshot speed=25 km/h rpm=2118 coolant=90 C
+2017-08-29T11:02:46 INFO car8 OBD snapshot speed=19 km/h rpm=1615 coolant=96 C
+2017-08-29T11:05:26 INFO car8 OBD snapshot speed=30 km/h rpm=2105 coolant=95 C
+2017-08-29T11:05:52 ERROR car6 DTC P0133
+2017-08-29T11:07:52 ERROR car6 DTC P0133
+2017-08-29T11:08:06 INFO car8 OBD snapshot speed=12 km/h rpm=891 coolant=98 C
+2017-08-29T11:09:52 ERROR car6 DTC P0133
+2017-08-29T11:10:46 INFO car8 OBD snapshot speed=0 km/h rpm=903 coolant=98 C
+2017-08-29T11:12:09 ERROR car6 DTC P0133
+2017-08-29T11:13:00 ERROR car9 DTC C0300
+2017-08-29T11:13:26 INFO car8 OBD snapshot speed=36 km/h rpm=897 coolant=99 C
+2017-08-29T11:14:09 ERROR car6 DTC P0133
+2017-08-29T11:15:41 ERROR car9 DTC C0300
+2017-08-29T11:16:06 INFO car8 OBD snapshot speed=31 km/h rpm=2137 coolant=99 C
+2017-08-29T11:16:10 ERROR car6 DTC P0133
+2017-08-29T11:18:10 ERROR car6 DTC P0133
+2017-08-29T11:18:21 ERROR car9 DTC C0300
+2017-08-29T11:18:46 INFO car8 OBD snapshot speed=0 km/h rpm=997 coolant=98 C
+2017-08-29T11:20:10 ERROR car6 DTC P0133
+2017-08-29T11:21:01 ERROR car9 DTC C0300
+2017-08-29T11:21:26 INFO car8 OBD snapshot speed=33 km/h rpm=1545 coolant=93 C
+2017-08-29T11:23:41 ERROR car9 DTC C0300
+2017-08-29T11:24:06 INFO car8 OBD snapshot speed=24 km/h rpm=1633 coolant=96 C
+2017-08-29T11:24:39 ERROR car6 DTC P0133
+2017-08-29T11:26:21 ERROR car9 DTC C0300
+2017-08-29T11:26:51 INFO car8 OBD snapshot speed=28 km/h rpm=1792 coolant=102 C
+2017-08-29T11:28:34 ERROR car6 DTC P0133
+2017-08-29T11:29:02 ERROR car9 DTC C0300
+2017-08-29T11:29:39 INFO car8 OBD snapshot speed=65 km/h rpm=2172 coolant=88 C
+2017-08-29T11:30:34 ERROR car6 DTC P0133
+2017-08-29T11:31:42 ERROR car9 DTC C0300
+2017-08-29T11:32:25 INFO car8 OBD snapshot speed=12 km/h rpm=892 coolant=87 C
+2017-08-29T11:32:35 ERROR car6 DTC P0133
+2017-08-29T11:34:22 INFO car9 OBD snapshot speed=n/a km/h rpm=n/a coolant=n/a C
+2017-08-29T11:34:35 ERROR car6 DTC P0133
+2017-08-29T11:35:10 INFO car8 OBD snapshot speed=40 km/h rpm=2262 coolant=96 C
+2017-08-29T11:37:21 ERROR car6 DTC P0133
+2017-08-29T11:38:01 INFO car8 OBD snapshot speed=82 km/h rpm=2781 coolant=85 C
+2017-08-29T11:40:46 INFO car8 OBD snapshot speed=29 km/h rpm=2034 coolant=88 C
+2017-08-29T11:43:31 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=92 C
+2017-08-29T23:00:28 INFO car13 OBD snapshot speed=0 km/h rpm=737 coolant=90 C
+2017-08-30T02:11:33 ERROR car9 DTC C0300
+2017-08-30T02:14:26 ERROR car9 DTC C0300
+2017-08-30T02:17:06 ERROR car9 DTC C0300
+2017-08-30T02:20:11 INFO car9 OBD snapshot speed=n/a km/h rpm=n/a coolant=n/a C
+2017-08-30T10:46:10 INFO car13 OBD snapshot speed=14 km/h rpm=n/a coolant=n/a C
+2017-08-30T10:48:14 INFO car13 OBD snapshot speed=0 km/h rpm=815 coolant=n/a C
+2017-08-30T10:50:18 INFO car13 OBD snapshot speed=n/a km/h rpm=n/a coolant=88 C
+2017-08-30T10:57:13 INFO car8 OBD snapshot speed=30 km/h rpm=1321 coolant=81 C
+2017-08-30T10:59:53 INFO car8 OBD snapshot speed=56 km/h rpm=2647 coolant=85 C
+2017-08-30T11:00:01 INFO car13 OBD snapshot speed=50 km/h rpm=2467 coolant=n/a C
+2017-08-30T11:02:33 INFO car8 OBD snapshot speed=11 km/h rpm=849 coolant=88 C
+2017-08-30T11:05:13 INFO car8 OBD snapshot speed=33 km/h rpm=2001 coolant=94 C
+2017-08-30T11:06:26 INFO car13 OBD snapshot speed=41 km/h rpm=1938 coolant=93 C
+2017-08-30T11:07:25 ERROR car6 DTC P0133
+2017-08-30T11:07:53 INFO car8 OBD snapshot speed=11 km/h rpm=929 coolant=93 C
+2017-08-30T11:09:26 ERROR car6 DTC P0133
+2017-08-30T11:10:33 INFO car8 OBD snapshot speed=13 km/h rpm=1180 coolant=94 C
+2017-08-30T11:11:26 ERROR car6 DTC P0133
+2017-08-30T11:13:14 INFO car8 OBD snapshot speed=14 km/h rpm=922 coolant=92 C
+2017-08-30T11:15:54 INFO car8 OBD snapshot speed=50 km/h rpm=2492 coolant=94 C
+2017-08-30T11:18:34 INFO car8 OBD snapshot speed=41 km/h rpm=2129 coolant=94 C
+2017-08-30T11:21:14 INFO car8 OBD snapshot speed=0 km/h rpm=895 coolant=95 C
+2017-08-30T11:21:27 ERROR car6 DTC P0133
+2017-08-30T11:23:54 INFO car8 OBD snapshot speed=0 km/h rpm=888 coolant=93 C
+2017-08-30T11:23:56 ERROR car9 DTC C0300
+2017-08-30T11:26:34 INFO car8 OBD snapshot speed=13 km/h rpm=1039 coolant=95 C
+2017-08-30T11:26:37 ERROR car9 DTC C0300
+2017-08-30T11:29:17 ERROR car9 DTC C0300
+2017-08-30T11:29:23 INFO car8 OBD snapshot speed=40 km/h rpm=2278 coolant=96 C
+2017-08-30T11:30:59 ERROR car6 DTC P0133
+2017-08-30T11:31:58 ERROR car9 DTC C0300
+2017-08-30T11:32:14 INFO car8 OBD snapshot speed=48 km/h rpm=3113 coolant=92 C
+2017-08-30T11:35:01 INFO car8 OBD snapshot speed=53 km/h rpm=2645 coolant=95 C
+2017-08-30T11:38:44 INFO car8 OBD snapshot speed=62 km/h rpm=2997 coolant=90 C
+2017-08-30T11:39:07 ERROR car6 DTC P0133
+2017-08-30T11:42:49 INFO car8 OBD snapshot speed=0 km/h rpm=904 coolant=87 C
+2017-08-30T11:46:00 INFO car8 OBD snapshot speed=3 km/h rpm=843 coolant=93 C
+2017-08-30T11:48:43 INFO car8 OBD snapshot speed=36 km/h rpm=1317 coolant=90 C
+2017-08-30T16:20:56 INFO car13 OBD snapshot speed=49 km/h rpm=2380 coolant=n/a C
+2017-08-30T16:23:00 INFO car13 OBD snapshot speed=28 km/h rpm=1768 coolant=87 C
+2017-08-30T16:25:12 ERROR car13 DTC P007E
+2017-08-30T16:25:12 ERROR car13 DTC P2036
+2017-08-30T16:25:12 ERROR car13 DTC P18F0
+2017-08-30T16:27:16 INFO car13 OBD snapshot speed=0 km/h rpm=n/a coolant=91 C
+2017-08-30T16:42:38 INFO car13 OBD snapshot speed=0 km/h rpm=n/a coolant=84 C
+2017-08-30T22:03:07 INFO car13 OBD snapshot speed=n/a km/h rpm=1629 coolant=91 C
+2017-08-30T22:17:49 INFO car13 OBD snapshot speed=0 km/h rpm=727 coolant=n/a C
+2017-08-30T22:21:34 INFO car13 OBD snapshot speed=0 km/h rpm=n/a coolant=98 C
+2017-08-31T01:11:50 INFO car8 OBD snapshot speed=0 km/h rpm=904 coolant=88 C
+2017-08-31T01:14:35 INFO car8 OBD snapshot speed=11 km/h rpm=902 coolant=94 C
+2017-08-31T01:17:25 INFO car8 OBD snapshot speed=0 km/h rpm=907 coolant=93 C
+2017-08-31T01:20:05 INFO car8 OBD snapshot speed=26 km/h rpm=1989 coolant=97 C
+2017-08-31T10:40:51 INFO car13 OBD snapshot speed=47 km/h rpm=2306 coolant=68 C
+2017-08-31T10:42:51 INFO car13 OBD snapshot speed=98 km/h rpm=2912 coolant=101 C
+2017-08-31T10:44:52 INFO car13 OBD snapshot speed=51 km/h rpm=1997 coolant=n/a C
+2017-08-31T10:46:52 INFO car13 OBD snapshot speed=58 km/h rpm=2539 coolant=n/a C
+2017-08-31T10:48:52 INFO car13 OBD snapshot speed=46 km/h rpm=1881 coolant=91 C
+2017-08-31T10:50:50 INFO car13 OBD snapshot speed=34 km/h rpm=2098 coolant=93 C
+2017-08-31T10:52:48 INFO car13 OBD snapshot speed=0 km/h rpm=767 coolant=93 C
+2017-08-31T10:54:48 INFO car13 OBD snapshot speed=36 km/h rpm=1975 coolant=93 C
+2017-08-31T10:56:49 INFO car13 OBD snapshot speed=36 km/h rpm=2184 coolant=93 C
+2017-08-31T10:58:47 INFO car13 OBD snapshot speed=0 km/h rpm=n/a coolant=93 C
+2017-08-31T11:04:03 ERROR car6 DTC P0133
+2017-08-31T11:06:03 ERROR car6 DTC P0133
+2017-08-31T11:08:04 ERROR car6 DTC P0133
+2017-08-31T11:10:04 ERROR car6 DTC P0133
+2017-08-31T11:12:04 ERROR car6 DTC P0133
+2017-08-31T11:14:04 ERROR car6 DTC P0133
+2017-08-31T11:16:04 ERROR car6 DTC P0133
+2017-08-31T11:18:04 ERROR car6 DTC P0133
+2017-08-31T11:18:27 ERROR car9 DTC C0300
+2017-08-31T11:20:05 ERROR car6 DTC P0133
+2017-08-31T11:21:16 ERROR car9 DTC C0300
+2017-08-31T11:22:23 ERROR car6 DTC P0133
+2017-08-31T11:23:56 ERROR car9 DTC C0300
+2017-08-31T11:24:23 ERROR car6 DTC P0133
+2017-08-31T11:26:23 ERROR car6 DTC P0133
+2017-08-31T11:26:36 ERROR car9 DTC C0300
+2017-08-31T11:28:23 ERROR car6 DTC P0133
+2017-08-31T11:29:17 ERROR car9 DTC C0300
+2017-08-31T11:30:24 ERROR car6 DTC P0133
+2017-08-31T11:31:57 ERROR car9 DTC C0300
+2017-08-31T11:32:24 ERROR car6 DTC P0133
+2017-08-31T11:34:24 ERROR car6 DTC P0133
+2017-08-31T11:34:38 ERROR car9 DTC C0300
+2017-08-31T11:36:24 ERROR car6 DTC P0133
+2017-08-31T11:37:18 ERROR car9 DTC C0300
+2017-08-31T11:38:24 ERROR car6 DTC P0133
+2017-08-31T11:39:58 ERROR car9 DTC C0300
+2017-08-31T11:40:24 ERROR car6 DTC P0133
+2017-08-31T11:42:39 INFO car9 OBD snapshot speed=n/a km/h rpm=n/a coolant=n/a C
+2017-08-31T15:13:39 INFO car13 OBD snapshot speed=30 km/h rpm=1385 coolant=61 C
+2017-08-31T15:15:51 INFO car13 OBD snapshot speed=28 km/h rpm=2019 coolant=89 C
+2017-08-31T15:18:08 INFO car13 OBD snapshot speed=n/a km/h rpm=1718 coolant=90 C
+2017-08-31T21:13:56 INFO car13 OBD snapshot speed=6 km/h rpm=1388 coolant=53 C
+2017-08-31T21:16:28 ERROR car13 DTC P0078
+2017-08-31T21:16:28 ERROR car13 DTC U1004
+2017-08-31T21:16:28 ERROR car13 DTC P3000
+2017-08-31T21:18:48 INFO car13 OBD snapshot speed=n/a km/h rpm=795 coolant=86 C
+2017-08-31T21:21:29 INFO car13 OBD snapshot speed=0 km/h rpm=738 coolant=90 C
+2017-08-31T21:24:09 INFO car13 OBD snapshot speed=n/a km/h rpm=746 coolant=94 C
+2017-08-31T21:26:36 ERROR car9 DTC C0300
+2017-08-31T21:26:49 INFO car13 OBD snapshot speed=16 km/h rpm=n/a coolant=91 C
+2017-08-31T21:29:25 ERROR car9 DTC C0300
+2017-08-31T21:29:29 INFO car13 OBD snapshot speed=28 km/h rpm=2523 coolant=n/a C
+2017-08-31T21:32:05 ERROR car9 DTC C0300
+2017-08-31T21:32:10 INFO car13 OBD snapshot speed=34 km/h rpm=1565 coolant=93 C
+2017-08-31T21:34:50 INFO car13 OBD snapshot speed=0 km/h rpm=854 coolant=n/a C
+2017-08-31T21:34:58 ERROR car9 DTC C0300
+2017-08-31T21:49:20 INFO car9 OBD snapshot speed=n/a km/h rpm=n/a coolant=n/a C
+2017-08-31T22:05:01 INFO car1 OBD snapshot speed=31 km/h rpm=1697 coolant=80 C
+2017-08-31T22:07:41 INFO car1 OBD snapshot speed=33 km/h rpm=2093 coolant=78 C
+2017-08-31T22:10:22 INFO car1 OBD snapshot speed=14 km/h rpm=1100 coolant=80 C
+2017-08-31T22:13:23 INFO car1 OBD snapshot speed=20 km/h rpm=1076 coolant=81 C
+2017-08-31T22:16:37 INFO car1 OBD snapshot speed=21 km/h rpm=1285 coolant=91 C
+2017-08-31T22:19:35 INFO car1 OBD snapshot speed=0 km/h rpm=1005 coolant=89 C
+2017-09-01T01:04:36 INFO car8 OBD snapshot speed=42 km/h rpm=2457 coolant=56 C
+2017-09-01T01:07:18 INFO car8 OBD snapshot speed=25 km/h rpm=878 coolant=77 C
+2017-09-01T01:09:04 ERROR car9 DTC C0300
+2017-09-01T01:10:00 INFO car8 OBD snapshot speed=38 km/h rpm=2524 coolant=84 C
+2017-09-01T01:11:44 ERROR car9 DTC C0300
+2017-09-01T01:12:42 INFO car8 OBD snapshot speed=44 km/h rpm=2400 coolant=87 C
+2017-09-01T01:14:24 ERROR car9 DTC C0300
+2017-09-01T01:17:05 ERROR car9 DTC C0300
+2017-09-01T01:19:45 ERROR car9 DTC C0300
+2017-09-01T01:22:25 ERROR car9 DTC C0300
+2017-09-01T01:25:05 ERROR car9 DTC C0300
+2017-09-01T01:27:50 ERROR car9 DTC C0300
+2017-09-01T01:39:02 INFO car1 OBD snapshot speed=67 km/h rpm=2234 coolant=69 C
+2017-09-01T01:42:25 INFO car1 OBD snapshot speed=44 km/h rpm=1876 coolant=80 C
+2017-09-01T01:45:35 INFO car1 OBD snapshot speed=4 km/h rpm=1115 coolant=82 C
+2017-09-01T01:48:19 INFO car1 OBD snapshot speed=45 km/h rpm=2816 coolant=81 C
+2017-09-01T01:51:35 INFO car1 OBD snapshot speed=0 km/h rpm=998 coolant=81 C
+2017-09-01T11:07:17 ERROR car6 DTC P0133
+2017-09-01T11:09:17 ERROR car6 DTC P0133
+2017-09-01T11:11:18 ERROR car6 DTC P0133
+2017-09-01T11:13:18 ERROR car6 DTC P0133
+2017-09-01T11:15:18 ERROR car6 DTC P0133
+2017-09-01T11:17:18 ERROR car6 DTC P0133
+2017-09-01T11:17:45 ERROR car9 DTC C0300
+2017-09-01T11:19:18 ERROR car6 DTC P0133
+2017-09-01T11:21:18 ERROR car6 DTC P0133
+2017-09-01T11:21:55 INFO car9 OBD snapshot speed=n/a km/h rpm=n/a coolant=n/a C
+2017-09-01T11:23:18 ERROR car6 DTC P0133
+2017-09-01T11:25:19 ERROR car6 DTC P0133
+2017-09-01T11:32:39 ERROR car6 DTC P0133
+2017-09-01T11:34:39 ERROR car6 DTC P0133
+2017-09-01T11:36:39 ERROR car6 DTC P0133
+2017-09-01T11:38:39 ERROR car6 DTC P0133
+2017-09-01T11:40:40 ERROR car6 DTC P0133
+2017-09-01T11:42:40 ERROR car6 DTC P0133
+2017-09-01T17:32:19 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T17:33:40 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T17:35:00 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T17:36:20 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T17:37:40 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T17:39:01 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T17:40:21 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T17:41:41 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T17:43:01 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T17:44:22 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T17:45:42 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T17:47:02 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T17:48:22 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T17:49:42 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T17:51:03 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T17:52:23 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T17:53:43 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T17:55:03 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T17:56:23 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T17:57:43 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T17:59:04 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T18:00:24 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T18:01:44 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T18:03:04 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T18:04:24 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T18:05:44 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T18:07:05 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T18:08:25 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T18:09:45 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T18:11:05 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T18:12:26 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T18:13:46 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T18:15:06 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T18:16:26 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T18:17:47 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T18:27:08 INFO car1 OBD snapshot speed=0 km/h rpm=1009 coolant=80 C
+2017-09-01T18:30:40 INFO car1 OBD snapshot speed=22 km/h rpm=1249 coolant=79 C
+2017-09-01T20:58:04 INFO car13 OBD snapshot speed=0 km/h rpm=803 coolant=81 C
+2017-09-01T21:00:05 INFO car13 OBD snapshot speed=40 km/h rpm=2138 coolant=97 C
+2017-09-01T21:02:05 INFO car13 OBD snapshot speed=0 km/h rpm=793 coolant=91 C
+2017-09-01T21:04:05 INFO car13 OBD snapshot speed=31 km/h rpm=1396 coolant=91 C
+2017-09-01T21:06:05 INFO car13 OBD snapshot speed=7 km/h rpm=769 coolant=90 C
+2017-09-01T21:08:02 INFO car13 OBD snapshot speed=1 km/h rpm=785 coolant=n/a C
+2017-09-01T21:10:02 ERROR car13 DTC P007E
+2017-09-01T21:10:02 ERROR car13 DTC P2036
+2017-09-01T21:10:02 ERROR car13 DTC P18E0
+2017-09-01T21:12:03 INFO car13 OBD snapshot speed=88 km/h rpm=2585 coolant=n/a C
+2017-09-01T21:14:06 INFO car13 OBD snapshot speed=63 km/h rpm=1723 coolant=91 C
+2017-09-01T21:16:06 INFO car13 OBD snapshot speed=0 km/h rpm=737 coolant=n/a C
+2017-09-01T21:18:03 INFO car13 OBD snapshot speed=29 km/h rpm=2172 coolant=n/a C
+2017-09-01T21:20:02 INFO car13 OBD snapshot speed=0 km/h rpm=n/a coolant=97 C
+2017-09-01T23:21:35 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T23:22:55 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-01T23:26:20 INFO car1 OBD snapshot speed=48 km/h rpm=1639 coolant=80 C
+2017-09-01T23:29:11 INFO car1 OBD snapshot speed=19 km/h rpm=1216 coolant=80 C
+2017-09-01T23:32:38 INFO car1 OBD snapshot speed=39 km/h rpm=1242 coolant=80 C
+2017-09-01T23:36:04 INFO car1 OBD snapshot speed=49 km/h rpm=2597 coolant=83 C
+2017-09-01T23:39:23 INFO car1 OBD snapshot speed=0 km/h rpm=998 coolant=83 C
+2017-09-02T01:03:36 ERROR car9 DTC C0300
+2017-09-02T01:06:16 ERROR car9 DTC C0300
+2017-09-02T01:08:56 ERROR car9 DTC C0300
+2017-09-02T01:11:37 ERROR car9 DTC C0300
+2017-09-02T01:14:17 ERROR car9 DTC C0300
+2017-09-02T01:16:58 ERROR car9 DTC C0300
+2017-09-02T01:19:38 ERROR car9 DTC C0300
+2017-09-02T01:22:19 ERROR car9 DTC C0300
+2017-09-02T01:24:59 ERROR car9 DTC C0300
+2017-09-02T01:27:47 INFO car9 OBD snapshot speed=n/a km/h rpm=n/a coolant=n/a C
+2017-09-02T02:33:55 ERROR car9 DTC C0300
+2017-09-02T02:36:35 ERROR car9 DTC C0300
+2017-09-02T02:39:15 ERROR car9 DTC C0300
+2017-09-02T02:41:56 ERROR car9 DTC C0300
+2017-09-02T02:44:36 INFO car9 OBD snapshot speed=n/a km/h rpm=n/a coolant=n/a C
+2017-09-02T15:43:41 ERROR car6 DTC P0133
+2017-09-02T15:45:41 ERROR car6 DTC P0133
+2017-09-02T15:47:41 ERROR car6 DTC P0133
+2017-09-02T15:49:42 ERROR car6 DTC P0133
+2017-09-02T15:54:42 ERROR car6 DTC P0133
+2017-09-02T17:07:01 ERROR car9 DTC C0300
+2017-09-02T17:09:41 ERROR car9 DTC C0300
+2017-09-02T17:12:22 ERROR car9 DTC C0300
+2017-09-02T17:15:02 ERROR car9 DTC C0300
+2017-09-02T23:25:18 INFO car3 OBD snapshot speed=18 km/h rpm=846 coolant=83 C
+2017-09-03T00:21:20 INFO car3 OBD snapshot speed=25 km/h rpm=893 coolant=54 C
+2017-09-03T00:23:55 INFO car3 OBD snapshot speed=25 km/h rpm=1182 coolant=73 C
+2017-09-03T00:26:31 INFO car3 OBD snapshot speed=8 km/h rpm=835 coolant=84 C
+2017-09-03T00:29:11 INFO car3 OBD snapshot speed=n/a km/h rpm=n/a coolant=n/a C
+2017-09-03T01:56:15 INFO car3 OBD snapshot speed=0 km/h rpm=736 coolant=74 C
+2017-09-03T01:59:10 INFO car3 OBD snapshot speed=28 km/h rpm=1108 coolant=81 C
+2017-09-03T02:02:46 INFO car3 OBD snapshot speed=0 km/h rpm=748 coolant=84 C
+2017-09-03T20:01:59 ERROR car9 DTC C0300
+2017-09-03T20:04:39 ERROR car9 DTC C0300
+2017-09-03T20:07:19 ERROR car9 DTC C0300
+2017-09-03T20:10:00 ERROR car9 DTC C0300
+2017-09-03T20:12:40 ERROR car9 DTC C0300
+2017-09-03T20:15:20 ERROR car9 DTC C0300
+2017-09-03T20:18:01 ERROR car9 DTC C0300
+2017-09-03T20:20:41 ERROR car9 DTC C0300
+2017-09-03T20:23:22 ERROR car9 DTC C0300
+2017-09-04T01:41:11 ERROR car9 DTC C0300
+2017-09-04T01:43:51 ERROR car9 DTC C0300
+2017-09-04T01:46:32 ERROR car9 DTC C0300
+2017-09-04T01:49:12 ERROR car9 DTC C0300
+2017-09-04T01:51:52 ERROR car9 DTC C0300
+2017-09-04T01:54:32 ERROR car9 DTC C0300
+2017-09-04T01:57:13 ERROR car9 DTC C0300
+2017-09-04T01:59:54 INFO car9 OBD snapshot speed=n/a km/h rpm=n/a coolant=n/a C
+2017-09-04T11:11:36 ERROR car6 DTC P0133
+2017-09-04T11:13:36 ERROR car6 DTC P0133
+2017-09-04T11:13:39 ERROR car9 DTC C0300
+2017-09-04T11:15:36 ERROR car6 DTC P0133
+2017-09-04T11:16:20 ERROR car9 DTC C0300
+2017-09-04T11:17:37 ERROR car6 DTC P0133
+2017-09-04T11:19:37 ERROR car6 DTC P0133
+2017-09-04T11:21:37 ERROR car6 DTC P0133
+2017-09-04T11:23:37 ERROR car6 DTC P0133
+2017-09-04T11:25:37 ERROR car6 DTC P0133
+2017-09-04T11:27:37 ERROR car6 DTC P0133
+2017-09-04T11:29:38 ERROR car6 DTC P0133
+2017-09-04T11:31:38 ERROR car6 DTC P0133
+2017-09-04T11:33:38 ERROR car6 DTC P0133
+2017-09-04T11:35:38 ERROR car6 DTC P0133
+2017-09-04T15:48:31 ERROR car9 DTC C0300
+2017-09-04T15:51:11 ERROR car9 DTC C0300
+2017-09-04T15:53:52 ERROR car9 DTC C0300
+2017-09-04T15:56:32 ERROR car9 DTC C0300
+2017-09-04T15:59:13 INFO car9 OBD snapshot speed=n/a km/h rpm=n/a coolant=n/a C
+2017-09-04T22:13:13 INFO car12 OBD snapshot speed=79 km/h rpm=2358 coolant=84 C
+2017-09-04T22:15:41 INFO car12 OBD snapshot speed=25 km/h rpm=1007 coolant=85 C
+2017-09-04T22:18:14 INFO car12 OBD snapshot speed=34 km/h rpm=1793 coolant=85 C
+2017-09-04T23:12:47 INFO car12 OBD snapshot speed=22 km/h rpm=1090 coolant=84 C
+2017-09-04T23:15:27 INFO car12 OBD snapshot speed=36 km/h rpm=1023 coolant=86 C
+2017-09-04T23:18:08 INFO car12 OBD snapshot speed=14 km/h rpm=906 coolant=87 C
+2017-09-05T10:39:21 INFO car13 OBD snapshot speed=47 km/h rpm=2545 coolant=52 C
+2017-09-05T10:42:01 INFO car13 OBD snapshot speed=102 km/h rpm=2988 coolant=89 C
+2017-09-05T10:44:37 INFO car13 OBD snapshot speed=59 km/h rpm=2574 coolant=89 C
+2017-09-05T10:47:18 INFO car13 OBD snapshot speed=n/a km/h rpm=1142 coolant=91 C
+2017-09-05T10:49:58 INFO car13 OBD snapshot speed=49 km/h rpm=1850 coolant=n/a C
+2017-09-05T10:52:30 INFO car13 OBD snapshot speed=11 km/h rpm=777 coolant=93 C
+2017-09-05T10:55:10 ERROR car13 DTC P0079
+2017-09-05T10:55:10 ERROR car13 DTC P2004
+2017-09-05T10:55:10 ERROR car13 DTC P3000
+2017-09-05T10:57:51 INFO car13 OBD snapshot speed=43 km/h rpm=2006 coolant=95 C
+2017-09-05T11:00:31 INFO car13 OBD snapshot speed=0 km/h rpm=745 coolant=93 C
+2017-09-05T11:10:15 ERROR car6 DTC P0133
+2017-09-05T11:12:15 ERROR car6 DTC P0133
+2017-09-05T11:14:15 ERROR car6 DTC P0133
+2017-09-05T11:16:15 ERROR car6 DTC P0133
+2017-09-05T11:18:15 ERROR car6 DTC P0133
+2017-09-05T11:20:16 ERROR car6 DTC P0133
+2017-09-05T11:22:16 ERROR car6 DTC P0133
+2017-09-05T11:24:16 ERROR car6 DTC P0133
+2017-09-05T11:26:16 ERROR car6 DTC P0133
+2017-09-05T11:28:16 ERROR car6 DTC P0133
+2017-09-05T11:30:16 ERROR car6 DTC P0133
+2017-09-05T11:32:16 ERROR car6 DTC P0133
+2017-09-05T11:34:01 ERROR car9 DTC C0300
+2017-09-05T11:34:17 ERROR car6 DTC P0133
+2017-09-05T11:36:41 ERROR car9 DTC C0300
+2017-09-05T11:39:21 INFO car9 OBD snapshot speed=n/a km/h rpm=n/a coolant=n/a C
+2017-09-05T15:27:09 INFO car13 OBD snapshot speed=n/a km/h rpm=1638 coolant=51 C
+2017-09-05T15:29:09 INFO car13 OBD snapshot speed=n/a km/h rpm=1396 coolant=79 C
+2017-09-05T15:31:10 INFO car13 OBD snapshot speed=26 km/h rpm=2013 coolant=96 C
+2017-09-05T15:33:10 INFO car13 OBD snapshot speed=0 km/h rpm=n/a coolant=89 C
+2017-09-05T16:30:14 ERROR car9 DTC C0300
+2017-09-05T16:32:54 INFO car9 OBD snapshot speed=n/a km/h rpm=n/a coolant=n/a C
+2017-09-05T16:45:58 ERROR car9 DTC C0300
+2017-09-05T16:49:00 ERROR car9 DTC C0300
+2017-09-05T16:51:40 ERROR car9 DTC C0300
+2017-09-05T21:07:13 ERROR car9 DTC C0300
+2017-09-05T21:10:33 INFO car9 OBD snapshot speed=n/a km/h rpm=n/a coolant=n/a C
+2017-09-05T21:30:55 INFO car9 OBD snapshot speed=n/a km/h rpm=n/a coolant=n/a C
+2017-09-06T01:16:21 INFO car12 OBD snapshot speed=68 km/h rpm=2012 coolant=85 C
+2017-09-06T01:18:50 INFO car12 OBD snapshot speed=60 km/h rpm=1826 coolant=84 C
+2017-09-06T01:25:54 INFO car12 OBD snapshot speed=9 km/h rpm=943 coolant=85 C
+2017-09-06T01:31:01 INFO car12 OBD snapshot speed=37 km/h rpm=1204 coolant=86 C
+2017-09-06T01:37:54 INFO car12 OBD snapshot speed=10 km/h rpm=735 coolant=86 C
+2017-09-06T01:45:17 ERROR car9 DTC C0300
+2017-09-06T01:47:57 ERROR car9 DTC C0300
+2017-09-06T01:50:38 ERROR car9 DTC C0300
+2017-09-06T01:53:18 ERROR car9 DTC C0300
+2017-09-06T01:55:58 ERROR car9 DTC C0300
+2017-09-06T11:07:42 INFO car12 OBD snapshot speed=0 km/h rpm=774 coolant=91 C
+2017-09-06T11:13:06 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:14:26 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:15:27 INFO car12 OBD snapshot speed=81 km/h rpm=2586 coolant=81 C
+2017-09-06T11:15:53 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:18:40 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:20:29 INFO car12 OBD snapshot speed=0 km/h rpm=751 coolant=90 C
+2017-09-06T11:21:58 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:23:20 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:24:37 INFO car12 OBD snapshot speed=12 km/h rpm=877 coolant=85 C
+2017-09-06T11:25:00 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:26:25 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:27:47 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:29:14 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:30:44 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:32:13 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:33:41 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:35:03 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:36:28 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:37:51 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:39:46 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:41:17 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:42:38 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:44:15 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:45:55 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:47:16 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:48:37 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:50:20 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:51:26 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:53:18 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:54:38 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:56:50 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T11:59:56 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T12:03:21 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T12:05:15 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T12:07:58 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T12:11:21 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T12:12:44 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T12:14:05 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T12:15:26 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T12:16:46 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T12:18:07 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T12:19:28 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T12:20:49 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T12:22:09 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T12:23:42 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T12:25:03 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T12:26:23 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T12:27:44 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T12:29:05 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T12:30:25 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T12:31:46 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T12:34:16 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T12:35:37 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T12:36:58 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-06T15:24:43 ERROR car9 DTC C0300
+2017-09-06T15:27:23 ERROR car9 DTC C0300
+2017-09-06T15:30:04 ERROR car9 DTC C0300
+2017-09-06T16:52:20 ERROR car9 DTC C0300
+2017-09-06T16:55:01 ERROR car9 DTC C0300
+2017-09-06T16:57:41 ERROR car9 DTC C0300
+2017-09-06T22:19:44 ERROR car13 DTC P0079
+2017-09-06T22:19:44 ERROR car13 DTC C1004
+2017-09-06T22:19:44 ERROR car13 DTC P3000
+2017-09-06T22:28:14 INFO car13 OBD snapshot speed=69 km/h rpm=2060 coolant=91 C
+2017-09-07T02:05:50 ERROR car9 DTC C0300
+2017-09-07T02:08:30 ERROR car9 DTC C0300
+2017-09-07T02:11:11 ERROR car9 DTC C0300
+2017-09-07T02:13:51 ERROR car9 DTC C0300
+2017-09-07T02:16:31 ERROR car9 DTC C0300
+2017-09-07T02:19:12 ERROR car9 DTC C0300
+2017-09-07T02:21:53 ERROR car9 DTC C0300
+2017-09-07T02:24:33 ERROR car9 DTC C0300
+2017-09-07T02:27:14 ERROR car9 DTC C0300
+2017-09-07T10:16:08 INFO car8 OBD snapshot speed=24 km/h rpm=1263 coolant=36 C
+2017-09-07T10:18:48 INFO car8 OBD snapshot speed=0 km/h rpm=964 coolant=61 C
+2017-09-07T10:21:28 INFO car8 OBD snapshot speed=0 km/h rpm=909 coolant=81 C
+2017-09-07T10:24:08 INFO car8 OBD snapshot speed=81 km/h rpm=2632 coolant=82 C
+2017-09-07T10:26:48 INFO car8 OBD snapshot speed=61 km/h rpm=2196 coolant=82 C
+2017-09-07T10:29:28 INFO car8 OBD snapshot speed=34 km/h rpm=1221 coolant=90 C
+2017-09-07T10:32:08 INFO car8 OBD snapshot speed=29 km/h rpm=1306 coolant=95 C
+2017-09-07T10:34:49 INFO car8 OBD snapshot speed=28 km/h rpm=2094 coolant=100 C
+2017-09-07T10:37:29 INFO car8 OBD snapshot speed=21 km/h rpm=1171 coolant=100 C
+2017-09-07T10:40:15 INFO car8 OBD snapshot speed=23 km/h rpm=1438 coolant=102 C
+2017-09-07T10:43:05 INFO car8 OBD snapshot speed=27 km/h rpm=1350 coolant=100 C
+2017-09-07T15:01:31 ERROR car9 DTC C0300
+2017-09-07T15:04:12 ERROR car9 DTC C0300
+2017-09-07T15:06:51 ERROR car9 DTC C0300
+2017-09-07T15:09:31 ERROR car9 DTC C0300
+2017-09-07T15:12:12 ERROR car9 DTC C0300
+2017-09-07T15:14:52 ERROR car9 DTC C0300
+2017-09-07T18:15:03 INFO car3 OBD snapshot speed=5 km/h rpm=997 coolant=38 C
+2017-09-07T18:17:43 INFO car3 OBD snapshot speed=37 km/h rpm=1587 coolant=69 C
+2017-09-07T18:20:23 INFO car3 OBD snapshot speed=47 km/h rpm=1821 coolant=83 C
+2017-09-07T18:23:03 INFO car3 OBD snapshot speed=0 km/h rpm=762 coolant=83 C
+2017-09-07T18:25:48 INFO car3 OBD snapshot speed=10 km/h rpm=1212 coolant=84 C
+2017-09-07T20:03:10 ERROR car9 DTC C0300
+2017-09-07T20:06:30 ERROR car9 DTC C0300
+2017-09-07T20:09:10 ERROR car9 DTC C0300
+2017-09-07T20:11:51 ERROR car9 DTC C0300
+2017-09-07T20:14:32 ERROR car9 DTC C0300
+2017-09-07T20:17:12 ERROR car9 DTC C0300
+2017-09-07T20:19:52 ERROR car9 DTC C0300
+2017-09-07T20:22:32 ERROR car9 DTC C0300
+2017-09-07T20:25:13 ERROR car9 DTC C0300
+2017-09-08T01:18:58 ERROR car9 DTC C0300
+2017-09-08T01:21:38 ERROR car9 DTC C0300
+2017-09-08T01:24:18 ERROR car9 DTC C0300
+2017-09-08T01:26:59 ERROR car9 DTC C0300
+2017-09-08T01:29:40 ERROR car9 DTC C0300
+2017-09-08T10:47:48 INFO car13 OBD snapshot speed=n/a km/h rpm=2726 coolant=n/a C
+2017-09-08T10:49:40 INFO car13 OBD snapshot speed=n/a km/h rpm=2596 coolant=n/a C
+2017-09-08T10:51:36 ERROR car13 DTC P0079
+2017-09-08T10:51:36 ERROR car13 DTC P2004
+2017-09-08T10:51:36 ERROR car13 DTC P3000
+2017-09-08T10:53:36 INFO car13 OBD snapshot speed=54 km/h rpm=2467 coolant=89 C
+2017-09-08T10:55:36 INFO car13 OBD snapshot speed=45 km/h rpm=1765 coolant=90 C
+2017-09-08T10:57:36 INFO car13 OBD snapshot speed=25 km/h rpm=1642 coolant=n/a C
+2017-09-08T10:59:34 INFO car13 OBD snapshot speed=31 km/h rpm=1465 coolant=n/a C
+2017-09-08T11:01:34 INFO car13 OBD snapshot speed=33 km/h rpm=1669 coolant=90 C
+2017-09-08T11:03:33 INFO car13 OBD snapshot speed=43 km/h rpm=n/a coolant=93 C
+2017-09-08T11:05:30 INFO car13 OBD snapshot speed=1 km/h rpm=n/a coolant=95 C
+2017-09-08T16:09:31 INFO car8 OBD snapshot speed=22 km/h rpm=895 coolant=75 C
+2017-09-08T16:12:13 INFO car8 OBD snapshot speed=23 km/h rpm=1910 coolant=85 C
+2017-09-08T16:14:59 INFO car8 OBD snapshot speed=13 km/h rpm=902 coolant=92 C
+2017-09-08T16:17:48 INFO car8 OBD snapshot speed=63 km/h rpm=2011 coolant=87 C
+2017-09-08T16:20:35 INFO car8 OBD snapshot speed=29 km/h rpm=1981 coolant=90 C
+2017-09-09T09:06:48 INFO car11 OBD snapshot speed=91 km/h rpm=2285 coolant=84 C
+2017-09-09T09:09:29 INFO car11 OBD snapshot speed=35 km/h rpm=1822 coolant=84 C
+2017-09-09T09:19:32 INFO car11 OBD snapshot speed=89 km/h rpm=2232 coolant=85 C
+2017-09-09T09:22:12 INFO car11 OBD snapshot speed=0 km/h rpm=771 coolant=85 C
+2017-09-09T09:26:29 INFO car11 OBD snapshot speed=40 km/h rpm=1566 coolant=88 C
+2017-09-09T09:29:09 INFO car11 OBD snapshot speed=35 km/h rpm=1967 coolant=88 C
+2017-09-09T09:31:49 INFO car11 OBD snapshot speed=70 km/h rpm=1789 coolant=93 C
+2017-09-09T09:34:47 INFO car11 OBD snapshot speed=39 km/h rpm=2330 coolant=93 C
+2017-09-09T09:38:06 INFO car11 OBD snapshot speed=36 km/h rpm=2578 coolant=93 C
+2017-09-09T14:52:46 INFO car11 OBD snapshot speed=0 km/h rpm=n/a coolant=37 C
+2017-09-10T15:58:52 INFO car11 OBD snapshot speed=41 km/h rpm=1810 coolant=68 C
+2017-09-10T16:01:32 INFO car11 OBD snapshot speed=39 km/h rpm=1876 coolant=85 C
+2017-09-10T16:04:12 INFO car11 OBD snapshot speed=0 km/h rpm=674 coolant=86 C
+2017-09-10T16:06:53 INFO car11 OBD snapshot speed=27 km/h rpm=1564 coolant=87 C
+2017-09-10T16:09:33 INFO car11 OBD snapshot speed=46 km/h rpm=1796 coolant=89 C
+2017-09-10T16:11:04 ERROR car13 DTC P0078
+2017-09-10T16:11:04 ERROR car13 DTC U1004
+2017-09-10T16:11:04 ERROR car13 DTC P3000
+2017-09-10T16:12:13 INFO car11 OBD snapshot speed=117 km/h rpm=3028 coolant=83 C
+2017-09-10T16:13:04 INFO car13 OBD snapshot speed=31 km/h rpm=1745 coolant=92 C
+2017-09-10T16:14:53 INFO car11 OBD snapshot speed=66 km/h rpm=2325 coolant=90 C
+2017-09-10T16:15:04 INFO car13 OBD snapshot speed=0 km/h rpm=757 coolant=n/a C
+2017-09-10T16:17:04 INFO car13 OBD snapshot speed=60 km/h rpm=2421 coolant=n/a C
+2017-09-10T16:17:34 INFO car11 OBD snapshot speed=110 km/h rpm=2796 coolant=85 C
+2017-09-10T16:19:03 INFO car13 OBD snapshot speed=8 km/h rpm=1003 coolant=91 C
+2017-09-10T16:20:14 INFO car11 OBD snapshot speed=19 km/h rpm=1000 coolant=91 C
+2017-09-10T16:22:54 INFO car11 OBD snapshot speed=103 km/h rpm=2620 coolant=88 C
+2017-09-10T16:26:26 INFO car11 OBD snapshot speed=120 km/h rpm=2968 coolant=90 C
+2017-09-10T16:30:13 INFO car11 OBD snapshot speed=96 km/h rpm=2533 coolant=84 C
+2017-09-10T16:34:04 INFO car11 OBD snapshot speed=82 km/h rpm=1757 coolant=90 C
+2017-09-10T16:38:03 INFO car11 OBD snapshot speed=76 km/h rpm=1884 coolant=86 C
+2017-09-10T16:42:03 INFO car11 OBD snapshot speed=83 km/h rpm=2130 coolant=86 C
+2017-09-10T16:45:41 INFO car11 OBD snapshot speed=58 km/h rpm=1517 coolant=88 C
+2017-09-10T16:49:59 INFO car11 OBD snapshot speed=85 km/h rpm=1930 coolant=84 C
+2017-09-10T16:53:17 INFO car11 OBD snapshot speed=86 km/h rpm=2012 coolant=86 C
+2017-09-10T16:57:12 INFO car11 OBD snapshot speed=78 km/h rpm=1982 coolant=86 C
+2017-09-10T17:00:51 INFO car11 OBD snapshot speed=18 km/h rpm=1050 coolant=88 C
+2017-09-10T17:04:43 INFO car11 OBD snapshot speed=75 km/h rpm=1947 coolant=87 C
+2017-09-10T17:08:24 INFO car11 OBD snapshot speed=84 km/h rpm=2144 coolant=89 C
+2017-09-10T17:12:01 INFO car11 OBD snapshot speed=80 km/h rpm=2075 coolant=86 C
+2017-09-10T17:15:43 INFO car11 OBD snapshot speed=74 km/h rpm=1938 coolant=86 C
+2017-09-10T17:19:22 INFO car11 OBD snapshot speed=81 km/h rpm=1983 coolant=87 C
+2017-09-10T17:22:13 INFO car11 OBD snapshot speed=11 km/h rpm=1122 coolant=86 C
+2017-09-10T17:25:50 INFO car11 OBD snapshot speed=62 km/h rpm=1779 coolant=90 C
+2017-09-10T17:29:37 INFO car11 OBD snapshot speed=14 km/h rpm=995 coolant=90 C
+2017-09-10T17:33:20 INFO car11 OBD snapshot speed=35 km/h rpm=1618 coolant=87 C
+2017-09-10T17:37:11 INFO car11 OBD snapshot speed=97 km/h rpm=2466 coolant=92 C
+2017-09-10T17:41:13 INFO car11 OBD snapshot speed=104 km/h rpm=2693 coolant=85 C
+2017-09-10T17:44:55 INFO car11 OBD snapshot speed=86 km/h rpm=2054 coolant=85 C
+2017-09-10T17:48:31 INFO car11 OBD snapshot speed=49 km/h rpm=1390 coolant=87 C
+2017-09-10T17:51:12 INFO car11 OBD snapshot speed=0 km/h rpm=668 coolant=91 C
+2017-09-10T18:22:10 INFO car13 OBD snapshot speed=0 km/h rpm=854 coolant=56 C
+2017-09-10T18:24:10 INFO car13 OBD snapshot speed=12 km/h rpm=1127 coolant=78 C
+2017-09-10T18:26:10 INFO car13 OBD snapshot speed=64 km/h rpm=1899 coolant=n/a C
+2017-09-10T18:28:10 INFO car13 OBD snapshot speed=63 km/h rpm=2239 coolant=93 C
+2017-09-10T18:30:04 INFO car13 OBD snapshot speed=n/a km/h rpm=2184 coolant=n/a C
+2017-09-10T18:32:04 INFO car13 OBD snapshot speed=21 km/h rpm=872 coolant=93 C
+2017-09-10T19:21:31 INFO car1 OBD snapshot speed=24 km/h rpm=1716 coolant=81 C
+2017-09-10T19:24:11 INFO car1 OBD snapshot speed=47 km/h rpm=1995 coolant=79 C
+2017-09-10T19:26:58 INFO car1 OBD snapshot speed=63 km/h rpm=1951 coolant=80 C
+2017-09-10T19:30:12 INFO car1 OBD snapshot speed=0 km/h rpm=1043 coolant=80 C
+2017-09-10T19:33:31 INFO car1 OBD snapshot speed=61 km/h rpm=1916 coolant=80 C
+2017-09-10T19:36:47 INFO car1 OBD snapshot speed=n/a km/h rpm=n/a coolant=n/a C
+2017-09-10T21:24:06 INFO car1 OBD snapshot speed=0 km/h rpm=1002 coolant=81 C
+2017-09-10T21:27:13 INFO car1 OBD snapshot speed=51 km/h rpm=1804 coolant=80 C
+2017-09-10T21:30:17 INFO car1 OBD snapshot speed=51 km/h rpm=1957 coolant=81 C
+2017-09-10T21:33:33 INFO car1 OBD snapshot speed=10 km/h rpm=1392 coolant=82 C
+2017-09-10T22:45:00 INFO car1 OBD snapshot speed=21 km/h rpm=1093 coolant=76 C
+2017-09-10T22:48:38 INFO car1 OBD snapshot speed=47 km/h rpm=1912 coolant=80 C
+2017-09-10T22:51:35 INFO car1 OBD snapshot speed=0 km/h rpm=998 coolant=81 C
+2017-09-10T22:54:34 INFO car1 OBD snapshot speed=13 km/h rpm=1205 coolant=79 C
+2017-09-11T10:52:47 INFO car13 OBD snapshot speed=81 km/h rpm=2339 coolant=73 C
+2017-09-11T10:54:47 INFO car13 OBD snapshot speed=92 km/h rpm=n/a coolant=101 C
+2017-09-11T10:56:47 INFO car13 OBD snapshot speed=67 km/h rpm=2520 coolant=91 C
+2017-09-11T10:58:47 INFO car13 OBD snapshot speed=21 km/h rpm=706 coolant=93 C
+2017-09-11T11:00:47 INFO car13 OBD snapshot speed=44 km/h rpm=1921 coolant=n/a C
+2017-09-11T11:02:47 INFO car13 OBD snapshot speed=32 km/h rpm=1313 coolant=n/a C
+2017-09-11T11:03:39 INFO car8 OBD snapshot speed=37 km/h rpm=2019 coolant=51 C
+2017-09-11T11:03:55 ERROR car6 DTC P0133
+2017-09-11T11:04:48 INFO car13 OBD snapshot speed=47 km/h rpm=2273 coolant=n/a C
+2017-09-11T11:05:56 ERROR car6 DTC P0133
+2017-09-11T11:06:19 INFO car8 OBD snapshot speed=0 km/h rpm=900 coolant=76 C
+2017-09-11T11:06:48 INFO car13 OBD snapshot speed=3 km/h rpm=732 coolant=96 C
+2017-09-11T11:07:56 ERROR car6 DTC P0133
+2017-09-11T11:08:59 INFO car8 OBD snapshot speed=66 km/h rpm=2129 coolant=82 C
+2017-09-11T11:09:07 INFO car13 OBD snapshot speed=28 km/h rpm=1396 coolant=92 C
+2017-09-11T11:09:56 ERROR car6 DTC P0133
+2017-09-11T11:11:19 INFO car13 OBD snapshot speed=0 km/h rpm=n/a coolant=95 C
+2017-09-11T11:11:40 INFO car8 OBD snapshot speed=20 km/h rpm=1807 coolant=93 C
+2017-09-11T11:11:56 ERROR car6 DTC P0133
+2017-09-11T11:13:56 ERROR car6 DTC P0133
+2017-09-11T11:14:20 INFO car8 OBD snapshot speed=28 km/h rpm=1839 coolant=95 C
+2017-09-11T11:15:57 ERROR car6 DTC P0133
+2017-09-11T11:17:00 INFO car8 OBD snapshot speed=25 km/h rpm=1456 coolant=96 C
+2017-09-11T11:17:57 ERROR car6 DTC P0133
+2017-09-11T11:19:40 INFO car8 OBD snapshot speed=0 km/h rpm=1117 coolant=98 C
+2017-09-11T11:19:57 ERROR car6 DTC P0133
+2017-09-11T11:21:57 ERROR car6 DTC P0133
+2017-09-11T11:22:20 INFO car8 OBD snapshot speed=0 km/h rpm=902 coolant=94 C
+2017-09-11T11:23:57 ERROR car6 DTC P0133
+2017-09-11T11:25:00 INFO car8 OBD snapshot speed=39 km/h rpm=2258 coolant=93 C
+2017-09-11T11:25:57 ERROR car6 DTC P0133
+2017-09-11T11:27:40 INFO car8 OBD snapshot speed=37 km/h rpm=850 coolant=94 C
+2017-09-11T11:27:58 ERROR car6 DTC P0133
+2017-09-11T11:29:58 ERROR car6 DTC P0133
+2017-09-11T11:31:58 ERROR car6 DTC P0133
+2017-09-11T11:33:58 ERROR car6 DTC P0133
+2017-09-11T14:51:35 INFO car1 OBD snapshot speed=13 km/h rpm=1408 coolant=65 C
+2017-09-11T14:54:15 INFO car1 OBD snapshot speed=0 km/h rpm=999 coolant=78 C
+2017-09-11T14:56:55 INFO car1 OBD snapshot speed=28 km/h rpm=1658 coolant=80 C
+2017-09-11T14:59:36 INFO car1 OBD snapshot speed=48 km/h rpm=1566 coolant=80 C
+2017-09-11T15:02:16 INFO car1 OBD snapshot speed=38 km/h rpm=2333 coolant=81 C
+2017-09-11T15:04:56 INFO car1 OBD snapshot speed=0 km/h rpm=1020 coolant=83 C
+2017-09-11T15:07:37 INFO car1 OBD snapshot speed=20 km/h rpm=2068 coolant=82 C
+2017-09-11T20:21:37 INFO car3 OBD snapshot speed=0 km/h rpm=1312 coolant=45 C
+2017-09-11T20:24:17 INFO car3 OBD snapshot speed=0 km/h rpm=807 coolant=65 C
+2017-09-11T20:26:58 INFO car3 OBD snapshot speed=42 km/h rpm=1873 coolant=75 C
+2017-09-11T20:29:38 INFO car3 OBD snapshot speed=51 km/h rpm=1689 coolant=83 C
+2017-09-11T20:32:18 INFO car3 OBD snapshot speed=45 km/h rpm=1621 coolant=83 C
+2017-09-11T20:34:59 INFO car3 OBD snapshot speed=0 km/h rpm=759 coolant=84 C
+2017-09-11T20:37:39 INFO car3 OBD snapshot speed=7 km/h rpm=1198 coolant=86 C
+2017-09-11T20:40:19 INFO car3 OBD snapshot speed=10 km/h rpm=1476 coolant=89 C
+2017-09-11T20:42:59 INFO car3 OBD snapshot speed=0 km/h rpm=742 coolant=92 C
+2017-09-11T20:45:39 INFO car3 OBD snapshot speed=0 km/h rpm=743 coolant=90 C
+2017-09-11T20:48:20 INFO car3 OBD snapshot speed=0 km/h rpm=743 coolant=91 C
+2017-09-11T20:51:00 INFO car3 OBD snapshot speed=0 km/h rpm=749 coolant=95 C
+2017-09-11T20:53:40 INFO car3 OBD snapshot speed=57 km/h rpm=1794 coolant=90 C
+2017-09-11T20:56:21 INFO car3 OBD snapshot speed=58 km/h rpm=739 coolant=81 C
+2017-09-11T20:59:01 INFO car3 OBD snapshot speed=26 km/h rpm=1209 coolant=82 C
+2017-09-11T21:01:41 INFO car3 OBD snapshot speed=10 km/h rpm=738 coolant=86 C
+2017-09-11T21:04:21 INFO car3 OBD snapshot speed=52 km/h rpm=2528 coolant=86 C
+2017-09-11T21:07:01 INFO car3 OBD snapshot speed=3 km/h rpm=696 coolant=90 C
+2017-09-11T21:09:41 INFO car3 OBD snapshot speed=6 km/h rpm=623 coolant=93 C
+2017-09-11T21:12:23 INFO car3 OBD snapshot speed=0 km/h rpm=742 coolant=93 C
+2017-09-11T21:15:03 INFO car3 OBD snapshot speed=5 km/h rpm=904 coolant=93 C
+2017-09-11T21:17:43 INFO car3 OBD snapshot speed=22 km/h rpm=1759 coolant=90 C
+2017-09-11T21:20:23 INFO car3 OBD snapshot speed=20 km/h rpm=n/a coolant=94 C
+2017-09-11T21:23:03 INFO car3 OBD snapshot speed=13 km/h rpm=1487 coolant=88 C
+2017-09-11T21:25:44 INFO car3 OBD snapshot speed=33 km/h rpm=1093 coolant=84 C
+2017-09-11T21:28:24 INFO car3 OBD snapshot speed=27 km/h rpm=1405 coolant=86 C
+2017-09-11T21:31:04 INFO car3 OBD snapshot speed=28 km/h rpm=1292 coolant=86 C
+2017-09-11T21:33:44 INFO car3 OBD snapshot speed=0 km/h rpm=663 coolant=89 C
+2017-09-11T21:36:25 INFO car3 OBD snapshot speed=5 km/h rpm=786 coolant=91 C
+2017-09-11T21:39:05 INFO car3 OBD snapshot speed=16 km/h rpm=744 coolant=94 C
+2017-09-11T21:41:45 INFO car3 OBD snapshot speed=15 km/h rpm=981 coolant=94 C
+2017-09-11T21:51:06 INFO car12 OBD snapshot speed=n/a km/h rpm=740 coolant=86 C
+2017-09-11T21:53:38 INFO car12 OBD snapshot speed=1 km/h rpm=783 coolant=86 C
+2017-09-11T21:56:03 INFO car12 OBD snapshot speed=0 km/h rpm=767 coolant=90 C
+2017-09-11T22:01:07 INFO car12 OBD snapshot speed=82 km/h rpm=2371 coolant=79 C
+2017-09-11T22:29:53 INFO car12 OBD snapshot speed=83 km/h rpm=2480 coolant=84 C
+2017-09-11T22:32:33 INFO car12 OBD snapshot speed=68 km/h rpm=2017 coolant=86 C
+2017-09-11T22:35:14 INFO car12 OBD snapshot speed=56 km/h rpm=1824 coolant=85 C
+2017-09-11T22:37:54 INFO car12 OBD snapshot speed=11 km/h rpm=752 coolant=87 C
+2017-09-11T22:40:35 INFO car12 OBD snapshot speed=27 km/h rpm=1505 coolant=84 C
+2017-09-11T22:43:15 INFO car12 OBD snapshot speed=24 km/h rpm=898 coolant=86 C
+2017-09-11T22:45:56 INFO car12 OBD snapshot speed=0 km/h rpm=867 coolant=87 C
+2017-09-12T01:27:45 INFO car13 OBD snapshot speed=8 km/h rpm=1234 coolant=n/a C
+2017-09-12T01:30:18 INFO car13 OBD snapshot speed=0 km/h rpm=739 coolant=75 C
+2017-09-12T01:32:54 INFO car13 OBD snapshot speed=0 km/h rpm=720 coolant=97 C
+2017-09-12T01:35:34 INFO car13 OBD snapshot speed=61 km/h rpm=2148 coolant=90 C
+2017-09-12T01:38:14 INFO car13 OBD snapshot speed=68 km/h rpm=2512 coolant=91 C
+2017-09-12T01:40:55 INFO car13 OBD snapshot speed=81 km/h rpm=n/a coolant=90 C
+2017-09-12T01:43:35 INFO car13 OBD snapshot speed=70 km/h rpm=2081 coolant=n/a C
+2017-09-12T01:46:15 INFO car13 OBD snapshot speed=13 km/h rpm=948 coolant=93 C
+2017-09-12T01:48:49 INFO car13 OBD snapshot speed=0 km/h rpm=n/a coolant=95 C
+2017-09-12T11:14:51 INFO car12 OBD snapshot speed=92 km/h rpm=2743 coolant=84 C
+2017-09-12T11:17:31 INFO car12 OBD snapshot speed=77 km/h rpm=2153 coolant=85 C
+2017-09-12T11:21:53 INFO car12 OBD snapshot speed=18 km/h rpm=848 coolant=85 C
+2017-09-12T16:17:44 INFO car1 OBD snapshot speed=49 km/h rpm=1846 coolant=79 C
+2017-09-12T16:20:59 INFO car1 OBD snapshot speed=0 km/h rpm=976 coolant=80 C
+2017-09-12T16:24:07 INFO car1 OBD snapshot speed=18 km/h rpm=1825 coolant=80 C
+2017-09-12T18:03:49 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-12T18:05:09 INFO car1 OBD snapshot speed=0 km/h rpm=n/a coolant=n/a C
+2017-09-12T21:35:27 INFO car12 OBD snapshot speed=0 km/h rpm=766 coolant=87 C
+2017-09-12T21:38:55 INFO car12 OBD snapshot speed=18 km/h rpm=1215 coolant=89 C
+2017-09-12T21:41:52 INFO car12 OBD snapshot speed=0 km/h rpm=1301 coolant=93 C
+2017-09-13T11:14:05 INFO car12 OBD snapshot speed=66 km/h rpm=1806 coolant=86 C
+2017-09-13T11:17:37 INFO car12 OBD snapshot speed=n/a km/h rpm=1156 coolant=84 C
+2017-09-13T11:25:59 INFO car12 OBD snapshot speed=43 km/h rpm=1762 coolant=87 C
+2017-09-13T12:35:11 INFO car8 OBD snapshot speed=0 km/h rpm=n/a coolant=62 C
+2017-09-13T12:37:50 INFO car8 OBD snapshot speed=41 km/h rpm=1435 coolant=81 C
+2017-09-13T12:40:41 INFO car8 OBD snapshot speed=25 km/h rpm=1792 coolant=90 C
+2017-09-13T12:43:32 INFO car8 OBD snapshot speed=45 km/h rpm=1952 coolant=88 C
+2017-09-13T12:46:16 INFO car8 OBD snapshot speed=54 km/h rpm=1884 coolant=84 C
+2017-09-13T12:49:01 INFO car8 OBD snapshot speed=61 km/h rpm=2256 coolant=85 C
+2017-09-13T12:51:52 INFO car8 OBD snapshot speed=9 km/h rpm=909 coolant=95 C
+2017-09-13T12:54:42 INFO car8 OBD snapshot speed=30 km/h rpm=1488 coolant=93 C
+2017-09-13T12:57:34 INFO car8 OBD snapshot speed=35 km/h rpm=1798 coolant=94 C
+2017-09-13T13:00:21 INFO car8 OBD snapshot speed=0 km/h rpm=896 coolant=95 C
+2017-09-13T13:03:10 INFO car8 OBD snapshot speed=21 km/h rpm=1636 coolant=97 C
+2017-09-14T00:58:31 INFO car8 OBD snapshot speed=3 km/h rpm=1060 coolant=51 C
+2017-09-14T01:01:13 INFO car8 OBD snapshot speed=40 km/h rpm=2431 coolant=79 C
+2017-09-14T01:03:54 INFO car8 OBD snapshot speed=35 km/h rpm=2035 coolant=86 C
+2017-09-14T09:24:43 INFO car11 OBD snapshot speed=45 km/h rpm=1738 coolant=85 C
+2017-09-14T09:27:23 INFO car11 OBD snapshot speed=65 km/h rpm=2000 coolant=88 C
+2017-09-14T09:30:03 INFO car11 OBD snapshot speed=22 km/h rpm=1623 coolant=87 C
+2017-09-14T09:32:43 INFO car11 OBD snapshot speed=0 km/h rpm=655 coolant=94 C
+2017-09-14T09:35:24 INFO car11 OBD snapshot speed=57 km/h rpm=1746 coolant=93 C
+2017-09-14T09:38:04 INFO car11 OBD snapshot speed=39 km/h rpm=1404 coolant=85 C
+2017-09-14T09:40:44 INFO car11 OBD snapshot speed=6 km/h rpm=827 coolant=86 C
+2017-09-14T09:43:24 INFO car11 OBD snapshot speed=0 km/h rpm=750 coolant=96 C
+2017-09-14T09:46:05 INFO car11 OBD snapshot speed=48 km/h rpm=1971 coolant=93 C
+2017-09-14T20:56:52 INFO car11 OBD snapshot speed=46 km/h rpm=1339 coolant=88 C
+2017-09-14T21:00:33 INFO car11 OBD snapshot speed=33 km/h rpm=1292 coolant=94 C
+2017-09-14T21:03:13 INFO car11 OBD snapshot speed=0 km/h rpm=748 coolant=95 C
+2017-09-14T21:05:54 INFO car11 OBD snapshot speed=21 km/h rpm=1367 coolant=95 C
+2017-09-14T21:08:34 INFO car11 OBD snapshot speed=25 km/h rpm=1971 coolant=95 C
+2017-09-14T21:11:14 INFO car11 OBD snapshot speed=49 km/h rpm=2047 coolant=92 C
+2017-09-14T21:13:54 INFO car11 OBD snapshot speed=31 km/h rpm=910 coolant=93 C
+2017-09-14T21:16:35 INFO car11 OBD snapshot speed=31 km/h rpm=1193 coolant=94 C
+2017-09-14T21:19:15 INFO car11 OBD snapshot speed=13 km/h rpm=743 coolant=90 C
+2017-09-14T21:21:55 INFO car11 OBD snapshot speed=21 km/h rpm=696 coolant=92 C
+2017-09-14T21:24:35 INFO car11 OBD snapshot speed=39 km/h rpm=1858 coolant=92 C
+2017-09-14T21:27:16 INFO car11 OBD snapshot speed=29 km/h rpm=1376 coolant=91 C
+2017-09-14T21:29:56 INFO car11 OBD snapshot speed=9 km/h rpm=1019 coolant=94 C
+2017-09-14T21:32:36 INFO car11 OBD snapshot speed=5 km/h rpm=713 coolant=93 C
+2017-09-14T21:35:16 INFO car11 OBD snapshot speed=6 km/h rpm=652 coolant=93 C
+2017-09-15T12:37:38 INFO car11 OBD snapshot speed=19 km/h rpm=1083 coolant=95 C
+2017-09-15T12:40:18 INFO car11 OBD snapshot speed=8 km/h rpm=916 coolant=86 C
+2017-09-15T12:42:58 INFO car11 OBD snapshot speed=3 km/h rpm=836 coolant=86 C
