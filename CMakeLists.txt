@@ -68,6 +68,16 @@ if(DIAGNOSTICS_BUILD_TESTS)
     if(POLICY CMP0135)
         cmake_policy(SET CMP0135 NEW)
     endif()
+        # Component tests drive the built executable from Python.
+    find_package(Python3 3.8 REQUIRED COMPONENTS Interpreter)
+    add_test(
+        NAME component_tests
+        COMMAND Python3::Interpreter -m unittest discover
+                -s ${CMAKE_CURRENT_SOURCE_DIR}/tests/component -v
+    )
+    set_tests_properties(component_tests PROPERTIES
+        ENVIRONMENT "DIAGNOSTIC_ANALYZER_BIN=$<TARGET_FILE:diagnostic_analyzer>"
+    )
     FetchContent_Declare(
         googletest
         URL https://github.com/google/googletest/archive/refs/tags/v1.15.2.tar.gz
