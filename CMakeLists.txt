@@ -33,9 +33,17 @@ if(DIAGNOSTICS_ENABLE_SANITIZERS)
         -fsanitize=address,undefined -fno-omit-frame-pointer)
     target_link_options(diagnostics_compile_options INTERFACE -fsanitize=address,undefined)
 endif()
+# ---------------------------------------------------------------------------
+# Libraries: one per module, so dependencies between modules are explicit.
+# ---------------------------------------------------------------------------
+add_library(diagnostics_core STATIC
+    src/core/log_entry.cpp
+)
+target_include_directories(diagnostics_core PUBLIC include)
+target_link_libraries(diagnostics_core PUBLIC diagnostics_compile_options)
 
 # ---------------------------------------------------------------------------
 # Executable
 # ---------------------------------------------------------------------------
 add_executable(diagnostic_analyzer src/main.cpp)
-target_link_libraries(diagnostic_analyzer PRIVATE diagnostics_compile_options)
+target_link_libraries(diagnostic_analyzer PRIVATE diagnostics_core)
