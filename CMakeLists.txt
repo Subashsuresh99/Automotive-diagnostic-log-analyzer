@@ -40,6 +40,7 @@ endif()
 add_library(diagnostics_core STATIC
     src/core/log_entry.cpp
     src/core/log_parser.cpp
+    src/core/log_analyzer.cpp
 )
 target_include_directories(diagnostics_core PUBLIC include)
 target_link_libraries(diagnostics_core PUBLIC diagnostics_compile_options)
