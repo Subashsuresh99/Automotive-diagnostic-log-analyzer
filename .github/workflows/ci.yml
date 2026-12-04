@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build-and-test:
+    name: Build and test (${{ matrix.compiler }})
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        compiler: [g++, clang++]
+
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      # Ubuntu 24.04 runners use a memory layout that can break AddressSanitizer;
+      # this restores the setting ASan expects.
+      - name: Prepare AddressSanitizer
+        run: sudo sysctl -w vm.mmap_rnd_bits=28
+
+      - name: Configure
+        run: >
+          cmake -S . -B build
+          -DCMAKE_BUILD_TYPE=Debug
+          -DCMAKE_CXX_COMPILER=${{ matrix.compiler }}
+          -DDIAGNOSTICS_WARNINGS_AS_ERRORS=ON
+          -DDIAGNOSTICS_ENABLE_SANITIZERS=ON
+
+      - name: Build
+        run: cmake --build build --parallel
+
+      - name: Run unit and component tests
+        run: ctest --test-dir build --output-on-failure
