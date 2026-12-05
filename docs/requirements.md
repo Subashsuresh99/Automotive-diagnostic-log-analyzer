@@ -137,7 +137,7 @@ The initial release is considered complete when:
 | Malformed entries are handled without crashing. | Met: malformed fixture, binary garbage, sanitizer build. |
 | Missing files and invalid arguments produce meaningful errors. | Met: exit codes 1 and 2 tested. |
 | C++ unit tests and Python component tests pass. | Met: 49 unit tests and 27 component tests, locally and in CI. |
-| User and contributor documentation is complete. | In progress: README.md, CONTRIBUTING.md and ROADMAP.md (Steps 17–19). |
+| User and contributor documentation is complete. | In progress: README.md, CONTRIBUTING.md and ROADMAP.md. |
 | Build and usage instructions are independently reproducible. | CI builds from a clean checkout on every push. |
 
 ## 10. Scope Management
