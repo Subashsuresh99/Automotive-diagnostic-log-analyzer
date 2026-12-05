@@ -105,18 +105,19 @@ An enumerated type prevents unsupported severity values from entering the core a
 
 Represents aggregated analysis results, including:
 
-- Total lines processed.
+- The filters and the recurrence threshold that were used.
 - Valid and malformed entry counts.
 - Number of entries matching the selected filters.
 - Severity counts for matching entries.
-- Recurring errors.
+- Recurring errors, each with its count and first and last timestamp.
+- Line number and reason for up to 10 malformed lines.
 
 ## 5. Data Flow
 
 1. The user provides an input file and optional filters.
 2. The CLI module validates the arguments.
 3. The application opens the input file.
-4. Each line is passed to the log parser.
+4. Blank lines are skipped; every other line is passed to the log parser.
 5. Valid entries are passed to the analyzer.
 6. Malformed lines are counted and processing continues.
 7. The completed analysis summary is passed to the report formatter.
@@ -133,7 +134,8 @@ Represents aggregated analysis results, including:
 | `tests/unit/` | C++ unit tests |
 | `tests/component/` | Python component tests |
 | `tests/fixtures/` | Controlled test input files |
-| `data/` | Example input files for users |
+| `data/` | Sample log for users and a sample converted from real OBD-II data |
+| `tools/` | Converter for the real OBD-II dataset (data preparation, not part of the application) |
 | `docs/` | Requirements and design documentation |
 | `.github/workflows/` | Continuous integration configuration |
 
@@ -180,8 +182,12 @@ Python component tests execute the compiled application and verify:
 - File-processing behavior.
 - Error messages.
 - Exit codes.
+- Conversion of the real OBD-II dataset and analysis of the converted sample.
 
 Tests should cover normal, boundary and failure scenarios.
+
+In CI, all tests run with GCC and Clang, with warnings treated as errors and with
+AddressSanitizer and UndefinedBehaviorSanitizer enabled.
 
 ## 10. Maintainability Guidelines
 
