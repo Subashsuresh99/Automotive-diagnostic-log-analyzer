@@ -249,4 +249,6 @@ docs/                  Requirements and architecture
 | [docs/architecture.md](docs/architecture.md) | Modules and their responsibilities |
 | [data/README.md](data/README.md) | Data sources, license and conversion of the real dataset |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Development setup, code structure, conventions, testing and pull requests |
+| [ROADMAP.md](ROADMAP.md) | Planned features, known limitations and engineering improvements |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Development setup, code structure, conventions, testing and pull requests |
+| [ROADMAP.md](ROADMAP.md) | Planned features, known limitations and engineering improvements |
