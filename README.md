@@ -248,3 +248,5 @@ docs/                  Requirements and architecture
 | [docs/requirements.md](docs/requirements.md) | Scope, functional and non-functional requirements, exit codes, traceability to tests |
 | [docs/architecture.md](docs/architecture.md) | Modules and their responsibilities |
 | [data/README.md](data/README.md) | Data sources, license and conversion of the real dataset |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Development setup, code structure, conventions, testing and pull requests |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Development setup, code structure, conventions, testing and pull requests |
