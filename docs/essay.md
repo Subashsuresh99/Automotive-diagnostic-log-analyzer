@@ -32,7 +32,7 @@ can be tested with plain values, without files or a terminal.
 For testing I asked myself where this program is most likely to go wrong. The answer was the parser,
 because it reads input I don't control. So the 49 unit tests focus on boundaries and bad input:
 23:59:59 against 24:00, leap years, exactly one against exactly two occurrences, unknown severities,
-missing fields. The 27 Python component tests run the finished program from the outside and check
+missing fields. The 25 Python component tests run the finished program from the outside and check
 what a script would rely on: the report, the error messages on standard error, and the exit codes.
 They also feed it random binary data and a 200,000-line file. I used two kinds of data on purpose.
 Small hand-written files give exact expected answers, which is what makes a test meaningful. The
