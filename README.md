@@ -250,5 +250,4 @@ docs/                  Requirements and architecture
 | [data/README.md](data/README.md) | Data sources, license and conversion of the real dataset |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Development setup, code structure, conventions, testing and pull requests |
 | [ROADMAP.md](ROADMAP.md) | Planned features, known limitations and engineering improvements |
-| [CONTRIBUTING.md](CONTRIBUTING.md) | Development setup, code structure, conventions, testing and pull requests |
-| [ROADMAP.md](ROADMAP.md) | Planned features, known limitations and engineering improvements |
+| [docs/essay.md](docs/essay.md) | Reflection on the project, its organization and the technical decisions |
